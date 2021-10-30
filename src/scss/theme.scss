@@ -1,0 +1,106 @@
+@function color-yiq($color, $dark: $yiq-text-dark, $light: $yiq-text-light) {
+  $r: red($color);
+  $g: green($color);
+  $b: blue($color);
+
+  $yiq: (($r * 299) + ($g * 587) + ($b * 114)) / 1000;
+
+  @if ($yiq >= $yiq-contrasted-threshold) {
+    @return $dark;
+  } @else {
+    @return $light;
+  }
+}
+
+body {
+  color: #000;
+}
+
+.bg-content {
+  background-color: $colour-bg-content !important;
+}
+
+.bg-light {
+  background-color: $colour-light !important;
+}
+
+.text-secondary {
+  color: $colour-secondary !important;
+}
+
+.text-primary {
+  color: $colour-primary !important;
+}
+
+.bg-primary {
+  background-color: $colour-primary !important;
+}
+
+.text-success {
+  color: $colour-success !important;
+}
+
+.bg-success {
+  background-color: $colour-success !important;
+}
+
+.text-warning {
+  color: $colour-warning !important;
+}
+
+.text-danger {
+  color: $colour-danger !important;
+}
+
+.btn-primary {
+  background-color: $colour-primary !important;
+  border-color: $colour-primary !important;
+}
+
+.btn-outline-primary {
+  background-color: transparent !important;
+  border-color: $colour-primary !important;
+  color: $colour-primary !important;
+
+  &:hover {
+    background-color: $colour-primary !important;
+    color: #fff !important;
+  }
+}
+
+.border-primary {
+  border-color: $colour-primary !important;
+}
+
+.border-input {
+  border-color: $colour-border-input !important;
+}
+
+.bg-input {
+  background-color: $colour-bg-input;
+
+  &.highlight {
+    background-color: $colour-bg-input-highlight;
+  }
+}
+
+.bg-active {
+  .active,
+  &.active {
+    background-color: $colour-active !important;
+  }
+}
+
+::placeholder {
+  color: $colour-muted !important;
+}
+
+.btn-theme {
+  background-color: $colour-primary;
+  background-image: $gradient-x;
+  color: #fff;
+
+  &:hover {
+    color: #fff;
+  }
+}

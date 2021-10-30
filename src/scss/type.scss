@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+
+html {
+  font-size: 1rem;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  font-weight: $normal;
+  font-size: 1rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.font-weight-medium {
+  font-weight: $medium;
+}
+
+.font-weight-bold,
+.bold,
+b,
+strong {
+  font-weight: $strong;
+}
+
+.form-control {
+  font-size: $size-input;
+  height: auto;
+}
+
+.font-size-input {
+  font-size: $size-input;
+}

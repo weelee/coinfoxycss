@@ -1,0 +1,45 @@
+$yiq-contrasted-threshold:  150 !default;
+$yiq-text-dark: #000 !default;
+$yiq-text-light: #fff !default;
+
+$spacer: 1rem !default;
+
+$normal: 400;
+$medium: 500;
+$strong: 700;
+
+$grid-breakpoints: (
+  xs: 0,
+  xm: 576px,
+  sm: 768px,
+  md: 992px,
+  lg: 1200px
+) !default;
+
+$colour-secondary: #23CACA;
+$colour-primary: #18DD96;
+$colour-info: #4F86FF;
+$colour-success: #3DD224;
+$colour-warning: #F29D1E;
+$colour-danger: #FF7474;
+$colour-muted: #979797;
+$colour-light: #F1F1F1;
+$colour-inactive: #DFDFDF;
+$colour-border-input: #E3E3E3;
+$colour-bg-input: rgba(136, 136, 136, 0.05);
+$colour-bg-input-highlight: rgba(24, 221, 150, 0.05);
+$colour-active: #C6FFEB;
+$colour-bg-content: #F3F6F8;
+
+$gradient-x: linear-gradient(115.01deg, #18DD96 5.94%, #0FA3A3 63.14%, #23CACA 110%);
+
+$radius-normal: .3215rem;
+$radius-md: .625rem;
+$radius-pill: 50rem;
+$radius-circle: 50%;
+
+$size-h1: 4rem; /* 64 */
+$size-h2: 2.25rem; /* 36 */
+$size-h5: 1.3125rem; /* 21 */
+$size-h6: 1.125rem; /* 18 */
+$size-input: .9375rem; /* 15 */
