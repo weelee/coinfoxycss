@@ -1,0 +1,16 @@
+{
+  "name": "coinfoxycss",
+  "version": "0.0.1",
+  "description": "CSS source for Coin Foxy",
+  "main": "index.js",
+  "scripts": {
+    "build-css": "node-sass --include-path scss src/scss/style.scss css/style.css",
+    "watch-css": "nodemon -e scss -x \"npm run build-css\""
+  },
+  "author": "wLee",
+  "license": "ISC",
+  "dependencies": {
+    "node-sass": "^6.0.1",
+    "nodemon": "^2.0.14"
+  }
+}
