@@ -16,6 +16,14 @@ body {
   color: #000;
 }
 
+.bg-white {
+  background-color: #fff !important;
+}
+
+.bg-transparent {
+  background-color: transparent !important;
+}
+
 .bg-content {
   background-color: $colour-bg-content !important;
 }
@@ -26,6 +34,10 @@ body {
 
 .text-secondary {
   color: $colour-secondary !important;
+}
+
+a {
+  color: $colour-primary;
 }
 
 .text-primary {

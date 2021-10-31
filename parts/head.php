@@ -12,3 +12,4 @@
 <link href="css/bootstrap.css" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <script src="js/chart.js"></script>
+<script src="js/togglecss.js"></script>

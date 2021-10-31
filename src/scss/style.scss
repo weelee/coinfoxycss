@@ -1,18 +1,82 @@
 @import "variables";
 @import "type";
 @import "theme";
+@import "position";
+@import "display";
+@import "flex";
 @import "spacing";
+@import "sizing";
 @import "border";
 @import "specific";
-
-.d-grid {
-  display: grid;
-}
 
 .opacity-05 {
   opacity: .5;
 }
 
+.shadow {
+  box-shadow: 6px 7px 12px 5px rgba(0, 0, 0, 0.07);
+}
+
 .shadow-none {
   box-shadow: none !important;
+}
+
+.shadow-md-none {
+  @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
+    box-shadow: none !important;
+  }
+}
+
+.wh-logo {
+  height: 2.5rem;
+  width: auto;
+}
+
+.wh-brandname {
+  height: 1.75rem;
+  width: auto;
+}
+
+.wh-menu {
+  width: 2rem;
+  height: 2rem;
+}
+
+.xy-0 {
+  top: 0;
+  left: 0;
+}
+
+.grid-navbar {
+  grid-template-columns: min-content auto min-content;
+  grid-template-rows: auto;
+  grid-template-areas: 
+    "area-brand . area-toggle"
+    "area-menu area-menu area-menu"
+  ;
+
+  .area-brand {
+    grid-area: area-brand;
+  }
+
+  .area-toggle {
+    grid-area: area-toggle;
+  }
+
+  .area-menu {
+    grid-area: area-menu;
+  }
+
+  @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
+    grid-template-columns: 30% 70%;
+    grid-template-areas: "area-brand area-menu";
+  }
+}
+
+.toggle-md-open {
+  @media (max-width:#{map-get($grid-breakpoints, 'md') - 1}) {
+    &:not(.open) {
+      display: none !important;
+    }
+  }
 }
