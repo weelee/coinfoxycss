@@ -9,6 +9,18 @@
 @import "border";
 @import "specific";
 
+.pt-menu {
+  padding-top: 3.5rem;
+
+  @media (min-width:#{map-get($grid-breakpoints, 'sm')}) {
+    padding-top: 4.5rem;
+  }
+
+  @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
+    padding-top: 5.5rem;
+  }
+}
+
 .opacity-05 {
   opacity: .5;
 }
@@ -37,7 +49,7 @@
   width: auto;
 }
 
-.wh-menu {
+.wh-toggle {
   width: 2rem;
   height: 2rem;
 }
@@ -77,6 +89,27 @@
   @media (max-width:#{map-get($grid-breakpoints, 'md') - 1}) {
     &:not(.open) {
       display: none !important;
+    }
+  }
+}
+
+.bars {
+  .bar {
+    transition: all .3s;
+    transform-origin: 50% 50%;
+    opacity: 1;
+  }
+
+  .open & {
+    .top {
+      transform: translate(20%, 20%) rotate(-45deg);
+    }
+    .bottom {
+      transform: translate(20%, -20%) rotate(45deg);
+    }
+    .mid {
+      transform: rotate(360deg);
+      opacity: 0;
     }
   }
 }

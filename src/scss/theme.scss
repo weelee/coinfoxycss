@@ -20,6 +20,10 @@ body {
   background-color: #fff !important;
 }
 
+.bg-gradient-y-white {
+  background-image: $gradient-y-white;
+}
+
 .bg-transparent {
   background-color: transparent !important;
 }
@@ -38,6 +42,10 @@ body {
 
 a {
   color: $colour-primary;
+}
+
+.text-info {
+  color: $colour-info !important;
 }
 
 .text-primary {
@@ -84,8 +92,16 @@ a {
   border-color: $colour-primary !important;
 }
 
+.border-secondary {
+  border-color: $colour-secondary !important;
+}
+
 .border-input {
   border-color: $colour-border-input !important;
+}
+
+.border-box {
+  border-color: $colour-border-box !important;
 }
 
 .bg-input {
@@ -99,12 +115,17 @@ a {
 .bg-active {
   .active,
   &.active {
-    background-color: $colour-active !important;
+    background-color: $colour-bg-active !important;
   }
 }
 
+.text-muted,
 ::placeholder {
   color: $colour-muted !important;
+}
+
+.text-inactive {
+  color: $colour-inactive !important;
 }
 
 .btn-theme {

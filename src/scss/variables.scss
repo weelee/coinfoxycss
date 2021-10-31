@@ -4,7 +4,7 @@ $yiq-text-light: #fff !default;
 
 $spacer: 1rem !default;
 
-$positions: static, relative, absolute !default;
+$positions: static, relative, absolute, fixed !default;
 
 $normal: 400;
 $medium: 500;
@@ -28,12 +28,15 @@ $colour-muted: #979797;
 $colour-light: #F1F1F1;
 $colour-inactive: #DFDFDF;
 $colour-border-input: #E3E3E3;
+$colour-border-box: #EFEFEF;
 $colour-bg-input: rgba(136, 136, 136, 0.05);
 $colour-bg-input-highlight: rgba(24, 221, 150, 0.05);
+$colour-bg-active: #F2FFFA;
 $colour-active: #C6FFEB;
 $colour-bg-content: #F3F6F8;
 
 $gradient-x: linear-gradient(115.01deg, #18DD96 5.94%, #0FA3A3 63.14%, #23CACA 110%);
+$gradient-y-white: linear-gradient(180deg, #fff 0%, #fff 85%, rgba(255,255,255,0) 100%);
 
 $radius-normal: .3215rem;
 $radius-md: .625rem;

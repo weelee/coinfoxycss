@@ -17,3 +17,19 @@
 .border-0 {
   border-style: none !important;
 }
+
+.border {
+  border-style: solid;
+  border-width: 1px;
+  border-color: $colour-border-box;
+}
+
+.border-bottom {
+  border-bottom-style: solid;
+  border-bottom-width: 1px;
+  border-bottom-color: $colour-border-box;
+}
+
+.border-width-md {
+  border-width: 3px;
+}
