@@ -56,7 +56,7 @@ include ('./parts/head.php');
               <h5 class="text-secondary border-bottom border-secondary border-width-md">Item Active</h5>
             </div>
             <div class="px-3">
-              <h5 class="text-inactive border-bottom border-inactive border-width-md">Item Inactive</h5>
+              <h5 class="text-inactive">Item Inactive</h5>
             </div>
           </div>
         </div>

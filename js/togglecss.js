@@ -6,8 +6,7 @@
     toggles = document.querySelectorAll ('[data-toggle="classname"]');
   }
 
-  function onClickElement (e) {
-    var element = e.currentTarget;
+  function doToggleClassName (element, reset = false) {
     var selectorTarget = element.getAttribute ('data-target');
     if (selectorTarget) {
       var targets = document.querySelectorAll (selectorTarget);
@@ -16,12 +15,22 @@
         if (!classname) { classname = "open"; }
         targets.forEach (
           function (target) {
-            target.classList.toggle (classname);
-            element.classList.toggle (classname);
+            if (!reset) {
+              target.classList.toggle (classname);
+              element.classList.toggle (classname);
+            }
+            else {
+              target.classList.remove (classname);
+              element.classList.remove (classname);
+            }
           }
         );
       }
     }
+  }
+
+  function onClickElement (e) {
+    doToggleClassName (e.currentTarget);
   }
 
   function processElements () {
@@ -35,12 +44,27 @@
     );
   }
 
+  function resetElements () {
+    toggles.forEach (
+      function (toggle) {
+        if (!toggle.getAttribute ('aria-ignorewindowresize')) {
+          doToggleClassName (toggle, true);
+        }
+      }
+    );
+  }
+
   document.addEventListener (
     "DOMContentLoaded",
     function (e) {
       selectElements ();
       processElements ();
     }
+  );
+
+  window.addEventListener (
+    "resize",
+    resetElements
   );
 
 })();
