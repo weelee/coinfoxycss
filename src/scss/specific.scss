@@ -2,3 +2,100 @@ $gradient-btc: linear-gradient(180deg, #FEC567 -134.78%, rgba(254, 197, 103, 0) 
 $gradient-ethereum: linear-gradient(180deg, #2B7AFF -173.72%, rgba(43, 122, 255, 0) 100%);
 $gradient-usdt: linear-gradient(180deg, #26A17B -73.25%, rgba(38, 161, 123, 0) 100%);
 $gradient-curr: linear-gradient(90deg, #18DD96 0%, rgba(24, 221, 150, 0) 100%);
+
+.grid-navbar {
+  grid-template-columns: min-content auto min-content;
+  grid-template-rows: auto;
+  grid-template-areas: 
+    "area-brand . area-toggle"
+    "area-menu area-menu area-menu"
+  ;
+
+  .area-brand {
+    grid-area: area-brand;
+  }
+
+  .area-toggle {
+    grid-area: area-toggle;
+  }
+
+  .area-menu {
+    grid-area: area-menu;
+  }
+
+  @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
+    grid-template-columns: 30% 70%;
+    grid-template-areas: "area-brand area-menu";
+  }
+}
+
+.toggle-md-open {
+  @media (max-width:#{map-get($grid-breakpoints, 'md') - 1}) {
+    &:not(.open) {
+      display: none !important;
+    }
+  }
+}
+
+.bars {
+  .bar {
+    transition: all .3s;
+    transform-origin: 50% 50%;
+    opacity: 1;
+  }
+
+  .open & {
+    .top {
+      transform: translate(20%, 20%) rotate(-45deg);
+    }
+    .bottom {
+      transform: translate(20%, -20%) rotate(45deg);
+    }
+    .mid {
+      transform: rotate(360deg);
+      opacity: 0;
+    }
+  }
+}
+
+.h-banner-hero {
+
+  min-height: 75vw;
+
+  @media (min-width:#{map-get($grid-breakpoints, 'sm')}) {
+    min-height: 49vw;
+  }
+
+  @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
+    min-height: 48.5vw;
+  }
+  
+}
+
+.pb-hero-banner {
+  @media (min-width:#{map-get($grid-breakpoints, 'sm')}) {
+    padding-bottom: 9vw;
+  }
+}
+
+.mb-n-hero-banner {
+  
+  @media (min-width:#{map-get($grid-breakpoints, 'sm')}) {
+    margin-bottom: -9vw;
+  }
+}
+
+.max-w-hero-text {
+  @media (min-width:#{map-get($grid-breakpoints, 'sm')}) {
+    max-width: 60%;
+  }
+
+  @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
+    max-width: 65%;
+  }
+}
+
+.wh-coin {
+  width: 1.75rem;
+  height: 1.75rem;
+}

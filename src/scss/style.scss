@@ -9,6 +9,28 @@
 @import "border";
 @import "specific";
 
+.bg-size-cover {
+  background-size: cover;
+}
+
+.bg-size-contain {
+  background-size: contain;
+}
+
+.bg-repeat-none {
+  background-repeat: no-repeat;
+}
+
+.bg-xy-topright {
+  background-position-x: 100%;
+  background-position-y: 0;
+}
+
+.py-btn-sm {
+  padding-top: .125rem;
+  padding-bottom: .125rem;
+}
+
 .pt-menu {
   padding-top: 3.5rem;
 
@@ -59,57 +81,16 @@
   left: 0;
 }
 
-.grid-navbar {
-  grid-template-columns: min-content auto min-content;
-  grid-template-rows: auto;
-  grid-template-areas: 
-    "area-brand . area-toggle"
-    "area-menu area-menu area-menu"
-  ;
-
-  .area-brand {
-    grid-area: area-brand;
-  }
-
-  .area-toggle {
-    grid-area: area-toggle;
-  }
-
-  .area-menu {
-    grid-area: area-menu;
-  }
-
-  @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
-    grid-template-columns: 30% 70%;
-    grid-template-areas: "area-brand area-menu";
-  }
+.xy-top-right {
+  top: 0;
+  right: 0;
+  left: auto;
+  bottom: auto;
 }
 
-.toggle-md-open {
-  @media (max-width:#{map-get($grid-breakpoints, 'md') - 1}) {
-    &:not(.open) {
-      display: none !important;
-    }
-  }
-}
-
-.bars {
-  .bar {
-    transition: all .3s;
-    transform-origin: 50% 50%;
-    opacity: 1;
-  }
-
-  .open & {
-    .top {
-      transform: translate(20%, 20%) rotate(-45deg);
-    }
-    .bottom {
-      transform: translate(20%, -20%) rotate(45deg);
-    }
-    .mid {
-      transform: rotate(360deg);
-      opacity: 0;
-    }
-  }
+.img-wh-auto {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 100%;
 }

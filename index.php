@@ -8,12 +8,22 @@ include ('./parts/head.php');
   </head>
   <body>
 
+    <!-- top nav bar -->
     <div class="position-fixed w-100 xy-0 z-1 bg-white">
       <?php include ('parts/navbar.php'); ?>
     </div>
+    <!-- /top nav bar -->
 
+    <!-- page content: -->
     <div class="position-relative pt-menu z-0">
-      <div class="container">
+
+      <?php include ('parts/hero_banner.php'); ?>
+
+      <div class="container position-relative mb-4">
+        <?php include ('parts/table_stocks.php'); ?>
+      </div>
+
+      <div class="container position-relative">
 
         <div class="mb-4">
           <h6 class="text-secondary">Button</h6>
@@ -77,5 +87,7 @@ include ('./parts/head.php');
 
       </div>
     </div>
+    <!-- /page content -->
+
   </body>
 </html>

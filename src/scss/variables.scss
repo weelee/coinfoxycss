@@ -8,6 +8,7 @@ $positions: static, relative, absolute, fixed !default;
 
 $normal: 400;
 $medium: 500;
+$headweight: 600;
 $strong: 700;
 
 $grid-breakpoints: (
@@ -44,6 +45,7 @@ $radius-pill: 50rem;
 $radius-circle: 50%;
 
 $size-h1: 4rem; /* 64 */
+$size-h1-sm: 3rem; /* 48 */
 $size-h2: 2.25rem; /* 36 */
 $size-h3: 1.75rem; /* 32 */
 $size-h4: 1.5rem; /* 24 */

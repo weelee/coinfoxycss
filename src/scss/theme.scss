@@ -64,12 +64,22 @@ a {
   background-color: $colour-success !important;
 }
 
+.btn-success {
+  background-color: $colour-success !important;
+  border-color: $colour-success;
+}
+
 .text-warning {
   color: $colour-warning !important;
 }
 
 .text-danger {
   color: $colour-danger !important;
+}
+
+.btn-danger {
+  background-color: $colour-danger !important;
+  border-color: $colour-danger;
 }
 
 .btn-primary {
