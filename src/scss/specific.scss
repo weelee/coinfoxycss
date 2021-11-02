@@ -209,3 +209,15 @@ $gradient-curr: linear-gradient(90deg, #18DD96 0%, rgba(24, 221, 150, 0) 100%);
   width: 4rem;
   height: 4rem;
 }
+
+.wh-icon-btn {
+  width: 2rem;
+  height: 2rem;
+}
+
+.input-border-bottom {
+  border-style: none;
+  border-bottom-style: solid;
+  border-bottom-width: 1px;
+  border-bottom-color: $colour-border-input-dark;
+}

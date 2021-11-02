@@ -165,3 +165,24 @@ a {
     color: #fff;
   }
 }
+
+.fill-white {
+  path, polygon, rect, circle, ellipse {
+    fill: #fff;
+  }
+}
+
+.fill-hover-white {
+  &:hover {
+    path, polygon, rect, circle, ellipse {
+      fill: #fff;
+    }
+  }
+}
+
+
+.fill-primary {
+  path, polygon, rect, circle, ellipse {
+    fill: $colour-primary;
+  }
+}

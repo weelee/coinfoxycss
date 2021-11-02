@@ -34,3 +34,13 @@
 .flex-basis-050 {
   flex-basis: 50%;
 }
+
+.flex-basis-025 {
+  flex-basis: 25%;
+}
+
+.flex-basis-md-040 {
+  @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
+    flex-basis: 40%;
+  }
+}

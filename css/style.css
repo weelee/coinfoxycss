@@ -202,6 +202,15 @@ a {
   .btn-theme:hover {
     color: #fff; }
 
+.fill-white path, .fill-white polygon, .fill-white rect, .fill-white circle, .fill-white ellipse {
+  fill: #fff; }
+
+.fill-hover-white:hover path, .fill-hover-white:hover polygon, .fill-hover-white:hover rect, .fill-hover-white:hover circle, .fill-hover-white:hover ellipse {
+  fill: #fff; }
+
+.fill-primary path, .fill-primary polygon, .fill-primary rect, .fill-primary circle, .fill-primary ellipse {
+  fill: #18DD96; }
+
 .position-static {
   position: static !important; }
 
@@ -2521,6 +2530,13 @@ a {
 .flex-basis-050 {
   flex-basis: 50%; }
 
+.flex-basis-025 {
+  flex-basis: 25%; }
+
+@media (min-width: 992px) {
+  .flex-basis-md-040 {
+    flex-basis: 40%; } }
+
 .rounded-xs {
   border-radius: 0.125rem; }
 
@@ -2695,6 +2711,16 @@ a {
 .wh-emblem {
   width: 4rem;
   height: 4rem; }
+
+.wh-icon-btn {
+  width: 2rem;
+  height: 2rem; }
+
+.input-border-bottom {
+  border-style: none;
+  border-bottom-style: solid;
+  border-bottom-width: 1px;
+  border-bottom-color: #8E8E8E; }
 
 .bg-size-cover {
   background-size: cover; }

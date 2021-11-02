@@ -6,28 +6,28 @@
       <div class="px-3 mx-auto ml-md-0 w-container-half">
 
         <h2 class="text-secondary text-center text-md-left">Services that we Continue to Improve</h2>
-        <p class="text-muted text-center text-md-left">CoinFoxy provides the best and secure platform for you exchange your coin.</p>
+        <p class="text-muted text-center text-md-left">CoinFoxy provides the best and secure platform for you to trade your crypto.</p>
 
         <div class="d-sm-flex mx-n3 my-5 flex-wrap text-center text-md-left">
           <div class="flex-basis-050 p-3">
             <img class="wh-emblem" src="/img/emblem_customerservice.svg">
             <h5>24/7 Support</h5>
-            <p class="text-muted">CoinFoxy provide the best and secure platform for you exchange your coin.</p>
+            <p class="text-muted">CoinFoxy provide the best and secure platform for you to trade your crypto.</p>
           </div>
           <div class="flex-basis-050 p-3">
             <img class="wh-emblem" src="/img/emblem_security.svg">
             <h5>Strong Security</h5>
-            <p class="text-muted">CoinFoxy provide the best and secure platform for you exchange your coin.</p>
+            <p class="text-muted">CoinFoxy provide the best and secure platform for you to trade your crypto.</p>
           </div>
           <div class="flex-basis-050 p-3">
             <img class="wh-emblem" src="/img/emblem_blog.svg">
             <h5>CoinFoxy Blog</h5>
-            <p class="text-muted">CoinFoxy provide the best and secure platform for you exchange your coin.</p>
+            <p class="text-muted">CoinFoxy provide the best and secure platform for you to trade your crypto.</p>
           </div>
           <div class="flex-basis-050 p-3">
             <img class="wh-emblem" src="/img/emblem_community.svg">
             <h5>Community</h5>
-            <p class="text-muted">CoinFoxy provide the best and secure platform for you exchange your coin.</p>
+            <p class="text-muted">CoinFoxy provide the best and secure platform for you to trade your crypto.</p>
           </div>
         </div>
 

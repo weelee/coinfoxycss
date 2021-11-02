@@ -1,0 +1,22 @@
+
+<!-- custom dropdown underline: -->
+<div class="position-relative d-inline-block">
+  <div class="position-absolute w-100 h-100 xy-0 z-0 input-border-bottom d-flex align-items-center">
+    <?php if ($cdata['svg']): ?>
+    <div class="px-2">
+      <img class="wh-coin" src="/img/<?php echo $cdata['svg']; ?>">
+    </div>
+    <?php endif; ?>
+    <div class="flex-grow-1 size-dec text-truncate">
+      <span><!-- replace label with selected value --><?php echo $cdata['label']; ?></span>
+    </div>
+  </div>
+  <select class="form-control px-4 opacity-0 position-relative z-1 cursor-pointer">
+    <?php 
+      foreach ($cdata['options'] as $option):
+    ?>
+      <option><?php echo $option ?></option>
+    <?php endforeach; ?>
+  </select>
+</div>
+<!-- /custom dropdown underline -->

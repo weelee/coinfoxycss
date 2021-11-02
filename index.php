@@ -27,6 +27,8 @@ include ('./parts/head.php');
 
       <?php include ('parts/improve.php'); ?>
 
+      <?php include ('parts/calculator.php'); ?>
+
     </div>
     <!-- /area:page content -->
 
