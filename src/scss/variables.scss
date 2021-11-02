@@ -35,10 +35,13 @@ $colour-bg-input-highlight: rgba(24, 221, 150, 0.05);
 $colour-bg-active: #F2FFFA;
 $colour-active: #C6FFEB;
 $colour-bg-content: #F3F6F8;
+$colour-header: #737272;
 
 $gradient-x: linear-gradient(115.01deg, #18DD96 5.94%, #0FA3A3 63.14%, #23CACA 110%);
 $gradient-y-white: linear-gradient(180deg, #fff 0%, #fff 85%, rgba(255,255,255,0) 100%);
 
+$radius-xs: .125rem;
+$radius-sm: .25rem;
 $radius-normal: .3215rem;
 $radius-md: .625rem;
 $radius-pill: 50rem;

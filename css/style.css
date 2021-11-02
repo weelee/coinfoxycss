@@ -167,6 +167,9 @@ a {
 ::placeholder {
   color: #979797 !important; }
 
+.text-header {
+  color: #737272; }
+
 .text-inactive {
   color: #DFDFDF !important; }
 
@@ -2035,6 +2038,12 @@ a {
   .container-sm-max {
     width: 100%; } }
 
+.rounded-xs {
+  border-radius: 0.125rem; }
+
+.rounded-sm {
+  border-radius: 0.25rem; }
+
 .rounded {
   border-radius: 0.3215rem !important; }
 
@@ -2126,6 +2135,10 @@ a {
   width: 1.75rem;
   height: 1.75rem; }
 
+.wh-caret {
+  width: .625rem;
+  height: .4375rem; }
+
 .bg-size-cover {
   background-size: cover; }
 
@@ -2158,7 +2171,8 @@ a {
 .shadow {
   box-shadow: 6px 7px 12px 5px rgba(0, 0, 0, 0.07); }
 
-.shadow-none {
+.shadow-none,
+.shadow-0 {
   box-shadow: none !important; }
 
 @media (min-width: 992px) {
