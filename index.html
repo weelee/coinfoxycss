@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<html>
+  <head>
+<title>Building Blocks - CoinFoxy</title>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="theme-color" content="#ffffff">
+<link href="css/bootstrap.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/chart.js"></script>
+<script src="js/togglecss.js"></script>
+  </head>
+  <body>
+
+    <!-- area:top nav bar -->
+    <div class="position-fixed w-100 xy-0 z-1 bg-white">
+      <!--------- navbar: --------->
+<div class="container">
+  <div class="d-grid align-items-center grid-navbar py-2 py-sm-3 py-md-4 mx-n2">
+    
+    <div class="area-brand px-2">
+      <div class="d-flex align-items-center mx-n1">
+        <div class="px-1">
+          <img class="wh-logo" src="/img/logo.svg">
+        </div>
+        <div class="px-1">
+        <img class="wh-brandname" src="/img/brandname.svg">
+        </div>
+      </div>
+    </div>
+
+    <div class="area-toggle px-2 d-md-none">
+      <button data-toggle="classname" data-target="#navmenu" data-classname="open" class="border-0 p-0 bg-transparent">
+        <svg class="wh-toggle bars" id="bars" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 64 64">
+          <defs>
+            <linearGradient id="linear-gradient" x1="22.97" y1="45.78" x2="44.3" y2="13.24"
+              gradientTransform="matrix(1, 0, 0, -1, 0, 64)" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#18dd96" />
+              <stop offset="0.55" stop-color="#0fa3a3" />
+              <stop offset="1" stop-color="#23caca" />
+            </linearGradient>
+            <linearGradient id="linear-gradient-2" x1="22.97" y1="27.77" x2="44.3" y2="-4.76" xlink:href="#linear-gradient" />
+            <linearGradient id="linear-gradient-3" x1="22.97" y1="63.78" x2="44.3" y2="31.24" xlink:href="#linear-gradient" />
+          </defs>
+          <path class="bar mid" id="mid" d="M12,27H52a5,5,0,0,1,5,5h0a5,5,0,0,1-5,5H12a5,5,0,0,1-5-5H7A5,5,0,0,1,12,27Z" style="fill:url(#linear-gradient)" />
+          <path class="bar bottom" id="bottom" d="M12,45H52a5,5,0,0,1,5,5h0a5,5,0,0,1-5,5H12a5,5,0,0,1-5-5H7A5,5,0,0,1,12,45Z" style="fill:url(#linear-gradient-2)" />
+          <path class="bar top" id="top" d="M12,9H52a5,5,0,0,1,5,5h0a5,5,0,0,1-5,5H12a5,5,0,0,1-5-5H7A5,5,0,0,1,12,9Z" style="fill:url(#linear-gradient-3)" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="area-menu mx-n1 position-relative">
+      <div id="navmenu" class="toggle-md-open position-absolute w-100 xy-0 mt-2 mt-sm-3 mt-md-0 position-md-relative px-3 px-md-2 bg-white shadow shadow-md-none">
+        <div class="d-md-flex align-items-center mx-n3 mx-md-n2 py-4 py-md-0">
+
+          <div class="px-4 px-md-2">
+            <div class="d-md-flex align-items-center justify-content-between mx-n3 mx-md-n4">
+              <div class="px-3 px-md-4 my-2 my-md-0">
+                <a href="">Buy & Sell Crypto</a>
+              </div>
+              <div class="px-3 px-md-4 my-2 my-md-0">
+                <a href="">Market</a>
+              </div>
+              <div class="px-3 px-md-4 my-2 my-md-0">
+                <a href="">Trade</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex-grow-1">&nbsp;</div>
+
+          <div class="px-4 px-md-2">
+            <div class="d-md-flex align-items-center justify-content-between mx-n3 mx-md-n4">
+              <div class="px-3 px-md-4 my-2 my-md-0">
+                <a href="">login</a>
+              </div>
+              <div class="px-3 px-md-4 my-2 my-md-0">
+                <a class="btn btn-theme rounded-pill px-4" href="">Sign Up</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+<!--------- /navbar --------->
+    </div>
+    <!-- /area:top nav bar -->
+
+    <!-- area:page content: -->
+    <div class="position-relative pt-menu z-0">
+
+      
+<!--------- hero banner: --------->
+<div class="position-relative h-banner-hero mb-n-hero-banner">
+
+  <div class="container position-relative z-1 pb-hero-banner">
+    <div class="max-w-hero-text mb-4 my-md-5 text-center text-sm-left">
+      <h1 class="text-secondary mb-4 my-md-5">Buy & Sell Crypto Securely</h1>
+      <h6 class="text-muted mb-4 my-md-5 font-weight-normal">Your trusted Marketplace to Buy or Sell your Crypto</h6>
+
+      <div class="mb-4 my-md-5">
+        <button class="btn btn-lg btn-theme rounded-pill px-4">
+          <span>Trade Now</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="position-relative position-sm-absolute z-0 xy-top-right w-auto h-100 text-right">
+    <img class="img-wh-auto" src="/img/image01.png">
+  </div>
+
+</div>
+<!--------- /hero banner --------->
+
+      
+<!--------- price table: --------->
+<div class="container position-relative mb-7">
+  <div class="p-3 p-md-4 bg-white border rounded shadow">
+    <div class="table-responsive border-0">
+      <table class="table align-middle text-muted text-nowrap">
+        <thead class="text-header">
+          <tr>
+            <th>
+              <span>#</span>
+            </th>
+            <th>
+              <span>Name</span>
+            </th>
+            <th class="text-right">
+              <span>Price</span>
+            </th>
+            <th>
+              
+<!-- custom dropdown compact size: -->
+<div class="position-relative d-inline-block">
+  <div class="position-absolute w-100 h-100 xy-0 z-0 border bg-input rounded d-flex align-items-center">
+    <div class="px-1">
+          </div>
+    <div class="flex-grow-1 size-dec text-truncate">
+      <span><!-- replace label with selected value -->MYR</span>
+    </div>
+    <div class="px-1">
+      <img class="wh-caret-dropdown" src="/img/caret_dropdown.svg">
+    </div>
+  </div>
+  <select class="opacity-0 px-2 position-relative w-auto z-1 cursor-pointer">
+          <option>MYR</option>
+          <option>USD</option>
+          <option>GBP</option>
+          <option>SGD</option>
+          <option>AUD</option>
+          <option>JPY</option>
+          <option>HKD</option>
+      </select>
+</div>
+<!-- /custom dropdown compact size -->
+            </th>
+            <th class="text-right">
+              <span>Change</span>
+            </th>
+            <th></th>
+            <th>
+              <span>Chart</span>
+            </th>
+            <th>
+              <span>Trade</span>
+            </th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+  <td>
+    <span>1</span>
+  </td>
+  <td>
+    <span><div class="d-flex mx-n2">
+  <div class="px-2">
+    <img src="/img/btc.svg" class="wh-coin">
+  </div>
+  <div class="px-2">
+    <span class="ml-2">Bitcoin (BTC)</span>
+  </div>
+</div>
+</span>
+  </td>
+  <td class="text-right">
+    <span>180,087.03</span>
+  </td>
+  <td></td>
+  <td class="text-right">
+    <span>+2.98%</span>
+    <img class="wh-caret" src="/img/caret_up.svg">      </td>
+  <td></td>
+  <td>
+    <div id="chart-line-btc"></div>
+  </td>
+  <td>
+    <div class="d-inline-flex mx-n2 mx-md-n3">
+  <div class="px-2 px-md-3">
+    <button class="btn btn-sm btn-success px-md-4 py-btn-sm">Buy</button>
+  </div>
+  <div class="px-2 px-md-3">
+    <button class="btn btn-sm btn-danger px-md-4 py-btn-sm">Sell</button>
+  </div>
+</div>
+  </td>
+</tr>
+
+          <tr>
+  <td>
+    <span>2</span>
+  </td>
+  <td>
+    <span><div class="d-flex mx-n2">
+  <div class="px-2">
+    <img src="/img/eth.svg" class="wh-coin">
+  </div>
+  <div class="px-2">
+    <span class="ml-2">Etherium (ETH)</span>
+  </div>
+</div>
+</span>
+  </td>
+  <td class="text-right">
+    <span>12,426.05</span>
+  </td>
+  <td></td>
+  <td class="text-right">
+    <span>+5.27%</span>
+    <img class="wh-caret" src="/img/caret_up.svg">      </td>
+  <td></td>
+  <td>
+    <div id="chart-line-eth"></div>
+  </td>
+  <td>
+    <div class="d-inline-flex mx-n2 mx-md-n3">
+  <div class="px-2 px-md-3">
+    <button class="btn btn-sm btn-success px-md-4 py-btn-sm">Buy</button>
+  </div>
+  <div class="px-2 px-md-3">
+    <button class="btn btn-sm btn-danger px-md-4 py-btn-sm">Sell</button>
+  </div>
+</div>
+  </td>
+</tr>
+          
+          <tr>
+  <td>
+    <span>3</span>
+  </td>
+  <td>
+    <span><div class="d-flex mx-n2">
+  <div class="px-2">
+    <img src="/img/usdt.svg" class="wh-coin">
+  </div>
+  <div class="px-2">
+    <span class="ml-2">Teather (USDT)</span>
+  </div>
+</div>
+</span>
+  </td>
+  <td class="text-right">
+    <span>4.17</span>
+  </td>
+  <td></td>
+  <td class="text-right">
+    <span>0.00</span>
+        <span>&nbsp;&nbsp;</span>  </td>
+  <td></td>
+  <td>
+    <div id="chart-line-usdt"></div>
+  </td>
+  <td>
+    <div class="d-inline-flex mx-n2 mx-md-n3">
+  <div class="px-2 px-md-3">
+    <button class="btn btn-sm btn-success px-md-4 py-btn-sm">Buy</button>
+  </div>
+  <div class="px-2 px-md-3">
+    <button class="btn btn-sm btn-danger px-md-4 py-btn-sm">Sell</button>
+  </div>
+</div>
+  </td>
+</tr>
+
+          <tr>
+  <td>
+    <span>4</span>
+  </td>
+  <td>
+    <span><div class="d-flex mx-n2">
+  <div class="px-2">
+    <img src="/img/bch.svg" class="wh-coin">
+  </div>
+  <div class="px-2">
+    <span class="ml-2">Bitcoin Cash (BCH)</span>
+  </div>
+</div>
+</span>
+  </td>
+  <td class="text-right">
+    <span>2,055.34</span>
+  </td>
+  <td></td>
+  <td class="text-right">
+    <span>0.00</span>
+        <span>&nbsp;&nbsp;</span>  </td>
+  <td></td>
+  <td>
+    <div id="chart-line-bch"></div>
+  </td>
+  <td>
+    <div class="d-inline-flex mx-n2 mx-md-n3">
+  <div class="px-2 px-md-3">
+    <button class="btn btn-sm btn-success px-md-4 py-btn-sm">Buy</button>
+  </div>
+  <div class="px-2 px-md-3">
+    <button class="btn btn-sm btn-danger px-md-4 py-btn-sm">Sell</button>
+  </div>
+</div>
+  </td>
+</tr>
+
+          <tr>
+  <td>
+    <span>5</span>
+  </td>
+  <td>
+    <span><div class="d-flex mx-n2">
+  <div class="px-2">
+    <img src="/img/eth.svg" class="wh-coin">
+  </div>
+  <div class="px-2">
+    <span class="ml-2">Litecoin (LTC)</span>
+  </div>
+</div>
+</span>
+  </td>
+  <td class="text-right">
+    <span>623.85</span>
+  </td>
+  <td></td>
+  <td class="text-right">
+    <span>-7.54%</span>
+    <img class="wh-caret" src="/img/caret_down.svg">      </td>
+  <td></td>
+  <td>
+    <div id="chart-line-ltc"></div>
+  </td>
+  <td>
+    <div class="d-inline-flex mx-n2 mx-md-n3">
+  <div class="px-2 px-md-3">
+    <button class="btn btn-sm btn-success px-md-4 py-btn-sm">Buy</button>
+  </div>
+  <div class="px-2 px-md-3">
+    <button class="btn btn-sm btn-danger px-md-4 py-btn-sm">Sell</button>
+  </div>
+</div>
+  </td>
+</tr>
+
+          <tr>
+  <td>
+    <span>6</span>
+  </td>
+  <td>
+    <span><div class="d-flex mx-n2">
+  <div class="px-2">
+    <img src="/img/xrp.svg" class="wh-coin">
+  </div>
+  <div class="px-2">
+    <span class="ml-2">Ripple (XRP)</span>
+  </div>
+</div>
+</span>
+  </td>
+  <td class="text-right">
+    <span>3.89</span>
+  </td>
+  <td></td>
+  <td class="text-right">
+    <span>-5.49%</span>
+    <img class="wh-caret" src="/img/caret_down.svg">      </td>
+  <td></td>
+  <td>
+    <div id="chart-line-xrp"></div>
+  </td>
+  <td>
+    <div class="d-inline-flex mx-n2 mx-md-n3">
+  <div class="px-2 px-md-3">
+    <button class="btn btn-sm btn-success px-md-4 py-btn-sm">Buy</button>
+  </div>
+  <div class="px-2 px-md-3">
+    <button class="btn btn-sm btn-danger px-md-4 py-btn-sm">Sell</button>
+  </div>
+</div>
+  </td>
+</tr>
+          
+          <tr>
+  <td>
+    <span>7</span>
+  </td>
+  <td>
+    <span><div class="d-flex mx-n2">
+  <div class="px-2">
+    <img src="/img/bnb.svg" class="wh-coin">
+  </div>
+  <div class="px-2">
+    <span class="ml-2">Binance Coin (BNB)</span>
+  </div>
+</div>
+</span>
+  </td>
+  <td class="text-right">
+    <span>1,116.57</span>
+  </td>
+  <td></td>
+  <td class="text-right">
+    <span>0.00</span>
+        <span>&nbsp;&nbsp;</span>  </td>
+  <td></td>
+  <td>
+    <div id="chart-line-bnb"></div>
+  </td>
+  <td>
+    <div class="d-inline-flex mx-n2 mx-md-n3">
+  <div class="px-2 px-md-3">
+    <button class="btn btn-sm btn-success px-md-4 py-btn-sm">Buy</button>
+  </div>
+  <div class="px-2 px-md-3">
+    <button class="btn btn-sm btn-danger px-md-4 py-btn-sm">Sell</button>
+  </div>
+</div>
+  </td>
+</tr>
+
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+<!--------- /price table --------->
+      
+      
+<!--------- market trend: --------->
+<div class="position-relative mb-7">
+  <div class="container">
+    <h2 class="text-secondary">Market Trend</h2>
+  </div>
+
+  <div class="overflow-auto scrollbar-0 mt-4">
+    <div class="container mb-3">
+      <div class="d-flex mx-n3 flex-nowrap">
+
+        <div class="px-3 flex-shrink-0">
+  <div class="d-grid grid-trend w-item-trend p-3 bg-white border rounded shadow-sm">
+    <div class="area-name small">
+      <span>ADA/BUSD</span>
+    </div>
+    <div class="area-change small">
+      <span class="text-muted">+0.56%</span> 
+      <img class="wh-caret" src="/img/caret_up.svg">    </div>
+    <div class="area-value font-weight-medium">
+      <span>375.46</span>
+    </div>
+    <div class="area-chart">
+      <div id="trend-chart-01"></div>
+    </div>
+    <div class="area-curr small">
+      <span class="text-success">382,12 MYR</span>
+    </div>
+  </div>
+</div>
+
+        <div class="px-3 flex-shrink-0">
+  <div class="d-grid grid-trend w-item-trend p-3 bg-white border rounded shadow-sm">
+    <div class="area-name small">
+      <span>ADA/BUSD</span>
+    </div>
+    <div class="area-change small">
+      <span class="text-muted">-0.62%</span> 
+      <img class="wh-caret" src="/img/caret_down.svg">    </div>
+    <div class="area-value font-weight-medium">
+      <span>821.92</span>
+    </div>
+    <div class="area-chart">
+      <div id="trend-chart-02"></div>
+    </div>
+    <div class="area-curr small">
+      <span class="text-danger">214,55 MYR</span>
+    </div>
+  </div>
+</div>
+
+        <div class="px-3 flex-shrink-0">
+  <div class="d-grid grid-trend w-item-trend p-3 bg-white border rounded shadow-sm">
+    <div class="area-name small">
+      <span>ADA/BUSD</span>
+    </div>
+    <div class="area-change small">
+      <span class="text-muted">0.00%</span> 
+          </div>
+    <div class="area-value font-weight-medium">
+      <span>123.45</span>
+    </div>
+    <div class="area-chart">
+      <div id="trend-chart-03"></div>
+    </div>
+    <div class="area-curr small">
+      <span class="text-muted">678,90 MYR</span>
+    </div>
+  </div>
+</div>
+
+        <div class="px-3 flex-shrink-0">
+  <div class="d-grid grid-trend w-item-trend p-3 bg-white border rounded shadow-sm">
+    <div class="area-name small">
+      <span>ADA/BUSD</span>
+    </div>
+    <div class="area-change small">
+      <span class="text-muted">+0.56%</span> 
+      <img class="wh-caret" src="/img/caret_up.svg">    </div>
+    <div class="area-value font-weight-medium">
+      <span>375.46</span>
+    </div>
+    <div class="area-chart">
+      <div id="trend-chart-04"></div>
+    </div>
+    <div class="area-curr small">
+      <span class="text-success">382,12 MYR</span>
+    </div>
+  </div>
+</div>
+
+        <div class="px-3 flex-shrink-0">
+  <div class="d-grid grid-trend w-item-trend p-3 bg-white border rounded shadow-sm">
+    <div class="area-name small">
+      <span>ADA/BUSD</span>
+    </div>
+    <div class="area-change small">
+      <span class="text-muted">-0.62%</span> 
+      <img class="wh-caret" src="/img/caret_down.svg">    </div>
+    <div class="area-value font-weight-medium">
+      <span>821.92</span>
+    </div>
+    <div class="area-chart">
+      <div id="trend-chart-05"></div>
+    </div>
+    <div class="area-curr small">
+      <span class="text-danger">214,55 MYR</span>
+    </div>
+  </div>
+</div>
+
+        <div class="px-3 flex-shrink-0">
+  <div class="d-grid grid-trend w-item-trend p-3 bg-white border rounded shadow-sm">
+    <div class="area-name small">
+      <span>ADA/BUSD</span>
+    </div>
+    <div class="area-change small">
+      <span class="text-muted">0.00%</span> 
+          </div>
+    <div class="area-value font-weight-medium">
+      <span>123.45</span>
+    </div>
+    <div class="area-chart">
+      <div id="trend-chart-06"></div>
+    </div>
+    <div class="area-curr small">
+      <span class="text-muted">678,90 MYR</span>
+    </div>
+  </div>
+</div>
+
+        <div class="px-3 flex-shrink-0">
+  <div class="d-grid grid-trend w-item-trend p-3 bg-white border rounded shadow-sm">
+    <div class="area-name small">
+      <span>ADA/BUSD</span>
+    </div>
+    <div class="area-change small">
+      <span class="text-muted">+0.56%</span> 
+      <img class="wh-caret" src="/img/caret_up.svg">    </div>
+    <div class="area-value font-weight-medium">
+      <span>375.46</span>
+    </div>
+    <div class="area-chart">
+      <div id="trend-chart-07"></div>
+    </div>
+    <div class="area-curr small">
+      <span class="text-success">382,12 MYR</span>
+    </div>
+  </div>
+</div>
+
+        <div class="px-3 flex-shrink-0">
+  <div class="d-grid grid-trend w-item-trend p-3 bg-white border rounded shadow-sm">
+    <div class="area-name small">
+      <span>ADA/BUSD</span>
+    </div>
+    <div class="area-change small">
+      <span class="text-muted">-0.62%</span> 
+      <img class="wh-caret" src="/img/caret_down.svg">    </div>
+    <div class="area-value font-weight-medium">
+      <span>821.92</span>
+    </div>
+    <div class="area-chart">
+      <div id="trend-chart-08"></div>
+    </div>
+    <div class="area-curr small">
+      <span class="text-danger">214,55 MYR</span>
+    </div>
+  </div>
+</div>
+
+        <div class="px-3 flex-shrink-0">
+  <div class="d-grid grid-trend w-item-trend p-3 bg-white border rounded shadow-sm">
+    <div class="area-name small">
+      <span>ADA/BUSD</span>
+    </div>
+    <div class="area-change small">
+      <span class="text-muted">0.00%</span> 
+          </div>
+    <div class="area-value font-weight-medium">
+      <span>123.45</span>
+    </div>
+    <div class="area-chart">
+      <div id="trend-chart-09"></div>
+    </div>
+    <div class="area-curr small">
+      <span class="text-muted">678,90 MYR</span>
+    </div>
+  </div>
+</div>
+
+        <div class="px-3 flex-shrink-0">
+  <div class="d-grid grid-trend w-item-trend p-3 bg-white border rounded shadow-sm">
+    <div class="area-name small">
+      <span>ADA/BUSD</span>
+    </div>
+    <div class="area-change small">
+      <span class="text-muted">-3.21%</span> 
+      <img class="wh-caret" src="/img/caret_down.svg">    </div>
+    <div class="area-value font-weight-medium">
+      <span>987.65</span>
+    </div>
+    <div class="area-chart">
+      <div id="trend-chart-10"></div>
+    </div>
+    <div class="area-curr small">
+      <span class="text-danger">432,10 MYR</span>
+    </div>
+  </div>
+</div>
+
+      </div>
+    </div>
+  </div>
+</div>
+<!--------- /market trend --------->
+
+      
+<!--------- ads list: --------->
+<div class="position-relative mb-7">
+  <div class="container">
+
+    <div class="d-sm-flex align-items-center mx-n3 mb-4">
+      <div class="flex-shrink-0 px-3 mb-4 mb-sm-0">
+        <!-- tab nav: -->
+<div class="d-inline-flex mx-n3">
+  <div class="px-3">
+    <!-- active -->
+    <h5 class="cursor-pointer my-0 pb-1 text-secondary border-bottom border-secondary border-width-md">Buying Bitcoin</h5>
+  </div>
+  <div class="px-3">
+    <!-- inactive -->
+    <h5 class="cursor-pointer my-0 pb-1 text-inactive">Selling Bitcoin</h5>
+  </div>
+</div>
+<!-- tab nav: -->
+      </div>
+
+      <div class="flex-grow-1 px-3 mb-4 mb-sm-0"><!-- spacer --></div>
+
+      <div class="flex-shrnk-0 px-3 mb-4 mb-sm-0">
+
+        
+<!-- custom dropdown standard size: -->
+<div class="position-relative d-inline-block">
+  <div class="position-absolute w-100 h-100 xy-0 z-0 border bg-input rounded d-flex align-items-center">
+    <div class="px-2">
+      <img class="wh-coin" src="/img/btc.svg">    </div>
+    <div class="flex-grow-1 size-dec text-truncate">
+      <span><!-- replace label with selected value -->Etherium Coin (USDT)</span>
+    </div>
+    <div class="px-2">
+      <img class="wh-caret-dropdown" src="/img/caret_dropdown.svg">
+    </div>
+  </div>
+  <select class="form-control px-4 opacity-0 position-relative z-1 cursor-pointer">
+          <option>Bitcoin (BTC)</option>
+          <option>Etherium (ETH)</option>
+          <option>Teather (USDT)</option>
+          <option>Bitcoin Cash (BCH)</option>
+          <option>Litecoin (LTC)</option>
+          <option>Ripple (XRP)</option>
+          <option>Binance Coin (BNB)</option>
+      </select>
+</div>
+<!-- /custom dropdown standard size -->
+
+      </div>
+    </div>
+
+    <div class="mb-5">
+      <!-- ad item: -->
+<div class="d-grid grid-item-ad align-items-center mb-4 bg-item bg-hover-active shadow-hover py-3 py-md-4 rounded">
+
+  <div class="area-coin mb-3 mb-sm-0 px-3 px-md-4">
+    <div>
+      <span class="font-weight-medium">186,225.23</span> <span class="text-muted size-dec">MYR/BTC</span>
+    </div>
+    <div>
+      <small class="text-muted">Maximum: 0.0033244 BTC</small>
+    </div>
+  </div>
+
+  <div class="area-wallet mb-3 mb-sm-0 px-3 px-md-4">
+    <div>
+      <span>MYR Wallet</span>
+    </div>
+    <div>
+      <small class="text-muted">Completion time: ~2m 49s</small>
+    </div>
+  </div>
+
+  <div class="area-user mb-3 mb-sm-0 px-3 px-md-4">
+    <div class="d-flex align-items-center mx-n1">
+      <div class="px-1"><div class="wh-orb rounded-circle bg-success"></div></div>
+      <div class="px-1">Naqiu168</div>
+    </div>
+  </div>
+
+  <div class="area-action mb-3 mb-sm-0 px-3 px-md-4">
+    <div class="text-right">
+      <button class="btn btn-success px-4">Buy</button>
+    </div>
+  </div>
+
+</div>
+<!-- /ad item -->
+
+      <!-- ad item: -->
+<div class="d-grid grid-item-ad align-items-center mb-4 bg-item bg-hover-active shadow-hover py-3 py-md-4 rounded">
+
+  <div class="area-coin mb-3 mb-sm-0 px-3 px-md-4">
+    <div>
+      <span class="font-weight-medium">186,225.23</span> <span class="text-muted size-dec">MYR/BTC</span>
+    </div>
+    <div>
+      <small class="text-muted">Maximum: 0.0033244 BTC</small>
+    </div>
+  </div>
+
+  <div class="area-wallet mb-3 mb-sm-0 px-3 px-md-4">
+    <div>
+      <span>MYR Wallet</span>
+    </div>
+    <div>
+      <small class="text-muted">Completion time: ~2m 49s</small>
+    </div>
+  </div>
+
+  <div class="area-user mb-3 mb-sm-0 px-3 px-md-4">
+    <div class="d-flex align-items-center mx-n1">
+      <div class="px-1"><div class="wh-orb rounded-circle bg-success"></div></div>
+      <div class="px-1">Naqiu168</div>
+    </div>
+  </div>
+
+  <div class="area-action mb-3 mb-sm-0 px-3 px-md-4">
+    <div class="text-right">
+      <button class="btn btn-success px-4">Buy</button>
+    </div>
+  </div>
+
+</div>
+<!-- /ad item -->
+
+      <!-- ad item: -->
+<div class="d-grid grid-item-ad align-items-center mb-4 bg-item bg-hover-active shadow-hover py-3 py-md-4 rounded">
+
+  <div class="area-coin mb-3 mb-sm-0 px-3 px-md-4">
+    <div>
+      <span class="font-weight-medium">186,225.23</span> <span class="text-muted size-dec">MYR/BTC</span>
+    </div>
+    <div>
+      <small class="text-muted">Maximum: 0.0033244 BTC</small>
+    </div>
+  </div>
+
+  <div class="area-wallet mb-3 mb-sm-0 px-3 px-md-4">
+    <div>
+      <span>MYR Wallet</span>
+    </div>
+    <div>
+      <small class="text-muted">Completion time: ~2m 49s</small>
+    </div>
+  </div>
+
+  <div class="area-user mb-3 mb-sm-0 px-3 px-md-4">
+    <div class="d-flex align-items-center mx-n1">
+      <div class="px-1"><div class="wh-orb rounded-circle bg-success"></div></div>
+      <div class="px-1">Naqiu168</div>
+    </div>
+  </div>
+
+  <div class="area-action mb-3 mb-sm-0 px-3 px-md-4">
+    <div class="text-right">
+      <button class="btn btn-success px-4">Buy</button>
+    </div>
+  </div>
+
+</div>
+<!-- /ad item -->
+
+      <!-- ad item: -->
+<div class="d-grid grid-item-ad align-items-center mb-4 bg-item bg-hover-active shadow-hover py-3 py-md-4 rounded">
+
+  <div class="area-coin mb-3 mb-sm-0 px-3 px-md-4">
+    <div>
+      <span class="font-weight-medium">186,225.23</span> <span class="text-muted size-dec">MYR/BTC</span>
+    </div>
+    <div>
+      <small class="text-muted">Maximum: 0.0033244 BTC</small>
+    </div>
+  </div>
+
+  <div class="area-wallet mb-3 mb-sm-0 px-3 px-md-4">
+    <div>
+      <span>MYR Wallet</span>
+    </div>
+    <div>
+      <small class="text-muted">Completion time: ~2m 49s</small>
+    </div>
+  </div>
+
+  <div class="area-user mb-3 mb-sm-0 px-3 px-md-4">
+    <div class="d-flex align-items-center mx-n1">
+      <div class="px-1"><div class="wh-orb rounded-circle bg-success"></div></div>
+      <div class="px-1">Naqiu168</div>
+    </div>
+  </div>
+
+  <div class="area-action mb-3 mb-sm-0 px-3 px-md-4">
+    <div class="text-right">
+      <button class="btn btn-success px-4">Buy</button>
+    </div>
+  </div>
+
+</div>
+<!-- /ad item -->
+
+      <!-- ad item: -->
+<div class="d-grid grid-item-ad align-items-center mb-4 bg-item bg-hover-active shadow-hover py-3 py-md-4 rounded">
+
+  <div class="area-coin mb-3 mb-sm-0 px-3 px-md-4">
+    <div>
+      <span class="font-weight-medium">186,225.23</span> <span class="text-muted size-dec">MYR/BTC</span>
+    </div>
+    <div>
+      <small class="text-muted">Maximum: 0.0033244 BTC</small>
+    </div>
+  </div>
+
+  <div class="area-wallet mb-3 mb-sm-0 px-3 px-md-4">
+    <div>
+      <span>MYR Wallet</span>
+    </div>
+    <div>
+      <small class="text-muted">Completion time: ~2m 49s</small>
+    </div>
+  </div>
+
+  <div class="area-user mb-3 mb-sm-0 px-3 px-md-4">
+    <div class="d-flex align-items-center mx-n1">
+      <div class="px-1"><div class="wh-orb rounded-circle bg-success"></div></div>
+      <div class="px-1">Naqiu168</div>
+    </div>
+  </div>
+
+  <div class="area-action mb-3 mb-sm-0 px-3 px-md-4">
+    <div class="text-right">
+      <button class="btn btn-success px-4">Buy</button>
+    </div>
+  </div>
+
+</div>
+<!-- /ad item -->
+    </div>
+
+    <div class="d-sm-flex align-items-center mx-n2">
+      <div class="px-2 mb-3 mb-sm-0">
+        <button class="btn btn-lg btn-theme rounded-pill px-4">Create Your Ad</button>
+      </div>
+      <div class="flex-grow-1"><!-- spacer --></div>
+      <div class="px-2 mb-3 mb-sm-0">
+        <!-- pagination: -->
+<div class="d-flex align-items-center mx-n2">
+  <div class="px-2">
+    <ul class="list-inline text-inactive my-0 bg-active">
+      <li>
+        <span class="cursor-pointer"><img class="wh-caret-pagination" src="/img/caret_left.svg"></span>
+      </li>
+      <li>
+        <span class="cursor-pointer">1</span>
+      </li>
+      <li class="active text-muted">
+        <span class="cursor-pointer">2</span>
+      </li>
+      <li>
+        <span class="cursor-pointer">3</span>
+      </li>
+      <li>
+        <span class="cursor-pointer">&hellip;</span>
+      </li>
+      <li>
+        <span class="cursor-pointer"><img class="wh-caret-pagination" src="/img/caret_right.svg"></span>
+      </li>
+    </ul>
+  </div>
+  <div class="px-2">
+    <a class="size-dec cursor-pointer">View all</a>
+  </div>
+</div>
+<!-- /pagination -->
+      </div>
+    </div>
+
+  </div>
+</div>
+<!--------- /ads list --------->
+
+      <!--------- improve: --------->
+<div class="position-relative mb-7">
+  <div class="d-grid grid-improve">
+
+    <div class="area-content">
+      <div class="px-3 mx-auto ml-md-0 w-container-half">
+
+        <h2 class="text-secondary text-center text-md-left">Services that we Continue to Improve</h2>
+        <p class="text-muted text-center text-md-left">CoinFoxy provides the best and secure platform for you to trade your crypto.</p>
+
+        <div class="d-sm-flex mx-n3 my-5 flex-wrap text-center text-md-left">
+          <div class="flex-basis-050 p-3">
+            <img class="wh-emblem" src="/img/emblem_customerservice.svg">
+            <h5>24/7 Support</h5>
+            <p class="text-muted">CoinFoxy provide the best and secure platform for you to trade your crypto.</p>
+          </div>
+          <div class="flex-basis-050 p-3">
+            <img class="wh-emblem" src="/img/emblem_security.svg">
+            <h5>Strong Security</h5>
+            <p class="text-muted">CoinFoxy provide the best and secure platform for you to trade your crypto.</p>
+          </div>
+          <div class="flex-basis-050 p-3">
+            <img class="wh-emblem" src="/img/emblem_blog.svg">
+            <h5>CoinFoxy Blog</h5>
+            <p class="text-muted">CoinFoxy provide the best and secure platform for you to trade your crypto.</p>
+          </div>
+          <div class="flex-basis-050 p-3">
+            <img class="wh-emblem" src="/img/emblem_community.svg">
+            <h5>Community</h5>
+            <p class="text-muted">CoinFoxy provide the best and secure platform for you to trade your crypto.</p>
+          </div>
+        </div>
+
+        <p class="text-center text-md-left"><button class="btn btn-lg px-4 btn-theme rounded-pill">Trade Now</button></p>
+
+      </div>
+    </div>
+
+    <div class="area-image align-self-center">
+      <img class="img-wh-auto" src="/img/image03.png">
+    </div>
+
+  </div>
+</div>
+<!--------- /improve --------->
+
+      <!--------- calculator: --------->
+<div class="position-relative mb-7">
+  <div class="container">
+    <div class="d-md-flex mx-n3 align-items-center">
+
+      <div class="px-3 flex-basis-md-040 text-center text-md-left">
+        <div class="mb-5">
+          <h2 class="text-secondary">CoinFoxy Currency Calculator</h2>
+          <p class="text-muted">CoinFoxy provides the best and secure platform to convert your crypto.</p>
+        </div>
+
+        <p><button class="btn btn-lg px-4 btn-theme rounded-pill">Trade Now</button></p>
+      </div>
+
+      <div class="px-3 flex-grow-1">
+        <div class="d-flex align-items-center ml-md-5 mx-n3">
+          <div class="px-3 flex-grow-1">
+
+            <div class="mb-5">
+              <div><span class="text-muted">You have</span></div>
+              <div class="d-flex mx-n3">
+                <div class="px-3 flex-grow-1">
+                  <input class="input-border-bottom py-2 w-100" value="10000">
+                </div>
+                <div class="px-3 flex-shrink-0 flex-basis-025">
+                  
+<!-- custom dropdown underline: -->
+<div class="position-relative d-inline-block">
+  <div class="position-absolute w-100 h-100 xy-0 z-0 input-border-bottom d-flex align-items-center">
+        <div class="flex-grow-1 size-dec text-truncate">
+      <span><!-- replace label with selected value -->MYR</span>
+    </div>
+  </div>
+  <select class="form-control px-4 opacity-0 position-relative z-1 cursor-pointer">
+          <option>MYR</option>
+          <option>USD</option>
+          <option>SGD</option>
+          <option>JPY</option>
+          <option>AUD</option>
+          <option>GBP</option>
+          <option>HKD</option>
+      </select>
+</div>
+<!-- /custom dropdown underline -->
+              </div>
+              </div>
+            </div>
+
+            <div class="mb-5">
+              <div><span class="text-muted">You get</span></div>
+              <div class="d-flex mx-n3">
+                <div class="px-3 flex-grow-1">
+                  <input class="input-border-bottom py-2 w-100" value="0.36">
+                </div>
+                <div class="px-3 flex-shrink-0 flex-basis-025">
+                  
+<!-- custom dropdown underline: -->
+<div class="position-relative d-inline-block">
+  <div class="position-absolute w-100 h-100 xy-0 z-0 input-border-bottom d-flex align-items-center">
+        <div class="flex-grow-1 size-dec text-truncate">
+      <span><!-- replace label with selected value -->BTC</span>
+    </div>
+  </div>
+  <select class="form-control px-4 opacity-0 position-relative z-1 cursor-pointer">
+          <option>BTC</option>
+          <option>ETH</option>
+          <option>USDT</option>
+          <option>BCH</option>
+          <option>LTC</option>
+          <option>XRP</option>
+          <option>BNB</option>
+      </select>
+</div>
+<!-- /custom dropdown underline -->
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="px-3 flex-shrink-0">
+            <button class="btn btn-outline-primary btn-lg px-1 fill-primary fill-hover-white">
+              <svg class="d-block wh-icon-btn" id="exchange" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 36 36">
+                <defs>
+                  <clipPath id="clip-path">
+                    <rect x="1.5" y="1.5" width="33" height="33" style="fill:none" />
+                  </clipPath>
+                </defs>
+                <g style="clip-path:url(#clip-path)">
+                  <g id="arrows">
+                    <path d="M22.59,4.23A3.44,3.44,0,0,1,26,7.67v22.5l-4.5-4.53-1.62,1.62,6.5,6.5a1.14,1.14,0,0,0,1.61,0h0l6.5-6.5-1.62-1.62-4.54,4.53V7.67a5.76,5.76,0,0,0-5.75-5.74H18v2.3Z" />
+                    <path d="M13.41,31.8A3.45,3.45,0,0,1,10,28.35V5.85l4.54,4.54,1.62-1.62-6.5-6.5a1.14,1.14,0,0,0-1.61,0L8,2.27,1.5,8.77l1.62,1.62L7.66,5.85v22.5a5.76,5.76,0,0,0,5.75,5.74H18V31.8Z" />
+                  </g>
+                </g>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+<!--------- /calculator --------->
+
+      <!--------- applaystore: --------->
+<div 
+  class="py-5 bg-primary text-white bg-size-contain bg-repeat-none bg-xy-motif"
+  style="background-image:url('/img/motifoxy.svg');"
+>
+  <div class="container">
+    <div class="d-md-flex align-items-center mx-n3 text-center text-md-left">
+      <div class="px-3 flex-basis-050 mb-5 mb-md-0">
+        <h2>Install the CoinFoxy App today</h2>
+        <p>CoinFoxy provides the best and secure platform for on-the-go crypto trading.</p>
+      </div>
+      <div class="px-3 pl-md-5 flex-basis-050 mb-4 mb-md-0">
+        <div class="d-inline-flex align-items-center mx-n2">
+          <div class="px-2 flex-basis-050">
+            <a href="">
+              <img class="w-100 h-auto" src="/img/appstore.svg">
+            </a>
+          </div>
+          <div class="px-2 flex-basis-050">
+            <a href="">
+              <img class="w-100 h-auto" src="/img/playstore.svg">
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--------- /applaystore --------->
+
+      <!--------- footer: --------->
+<div class="py-6 bg-light">
+  <div class="container">
+
+    <div class="d-grid grid-footer mx-n3">
+
+      <div class="px-3 px-md-4 mb-4 mb-md-0 area-corp">
+        <div class="d-inline-block text-center mb-3">
+          <img class="wh-logo" src="/img/logo.svg">
+          <br />
+          <img class="wh-brandname" src="/img/brandname.svg">
+        </div>
+        <p class="small text-muted mb-4">CoinFoxy provides the best and secure platform for you to trade your crypto.</p>
+        <p class="small text-muted mb-4"><a class="text-muted" href="mailto:contact@coinfoxy.com">contact@coinfoxy.com</a></p>
+        <p class="small mb-4">&copy; 2021 CoinFoxy</p>
+      </div>
+
+      <div class="px-3 px-md-4 mb-4 mb-md-0 area-about">
+        <p class="text-primary mb-4">
+          <b>About Us</b>
+        </p>
+        <p class="small">
+          <a class="text-muted" href="">CoinFoxy</a>
+        </p>
+        <p class="small">
+          <a class="text-muted" href="">Careers</a>
+        </p>
+        <p class="small">
+          <a class="text-muted" href="">Escrowed Trade</a>
+        </p>
+        <p class="small">
+          <a class="text-muted" href="">Press</a>
+        </p>
+        <p class="small">
+          <a class="text-muted" href="">Mission</a>
+        </p>
+        <p class="small">
+          <a class="text-muted" href="">CoinFoxy Payment Gateway</a>
+        </p>
+      </div>
+
+      <div class="px-3 px-md-4 mb-4 mb-md-0 area-help">
+        <p class="text-primary mb-4">
+          <b>Help Center</b>
+        </p>
+        <p class="small">
+          <a class="text-muted" href="">FAQ</a>
+        </p>
+        <p class="small">
+          <a class="text-muted" href="">System Status</a>
+        </p>
+        <p class="small">
+          <a class="text-muted" href="">API Reference</a>
+        </p>
+        <p class="small">
+          <a class="text-muted" href="">Security Bug Bounty</a>
+        </p>
+        <p class="small">
+          <a class="text-muted" href="">Feature Requests</a>
+        </p>
+        <p class="small">
+          <a class="text-muted" href="">Our outbound phone number is +61386588805</a>
+        </p>
+      </div>
+
+      <div class="px-3 px-md-4  mb-4 mb-md-0area-news">
+        <p class="text-primary mb-4">
+          <b>Subscribe to Our Newsletter</b>
+        </p>
+        <div class="mb-4 d-flex mx-n1">
+          <div class="px-1 flex-grow-1">
+            <input type="email" placeholder="Your email..." class="form-control h-100 bg-white border-primary">
+          </div>
+          <div class="px-1 flex-shrink-0">
+            <button class="btn btn-sm btn-outline-primary fill-primary fill-hover-white">
+              <svg class="d-block wh-coin" id="send" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+                <path d="M18.33,2.46a1.69,1.69,0,0,0-1.11-.3L2.53,3.23A1.73,1.73,0,0,0,.91,5.08v0a1.71,1.71,0,0,0,.66,1.25L6.45,10.2l.88,6.14a1.77,1.77,0,0,0,2,1.49,1.69,1.69,0,0,0,.62-.21,1.87,1.87,0,0,0,.58-.54L18.8,4.9A1.76,1.76,0,0,0,18.33,2.46Zm-8.77,14a.59.59,0,0,1-.82.16h0a.68.68,0,0,1-.25-.41l-.86-6L17.75,4.35ZM7,9.18,2.3,5.44a.55.55,0,0,1-.2-.63.58.58,0,0,1,.52-.41L17.17,3.33Z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+<!--------- /footer --------->
+
+    </div>
+    <!-- /area:page content -->
+
+  </body>
+</html>
