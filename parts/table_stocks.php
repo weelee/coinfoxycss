@@ -57,7 +57,7 @@ function datarow ($data) {
 
 ?>
 
-<!-- price table: -->
+<!--------- price table: --------->
 <div class="container position-relative mb-5">
   <div class="p-3 p-md-4 bg-white border rounded shadow">
     <div class="table-responsive border-0">
@@ -169,4 +169,4 @@ function datarow ($data) {
     </div>
   </div>
 </div>
-<!-- /price table -->
+<!--------- /price table --------->

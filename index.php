@@ -8,13 +8,13 @@ include ('./parts/head.php');
   </head>
   <body>
 
-    <!-- top nav bar -->
+    <!-- area:top nav bar -->
     <div class="position-fixed w-100 xy-0 z-1 bg-white">
       <?php include ('parts/navbar.php'); ?>
     </div>
-    <!-- /top nav bar -->
+    <!-- /area:top nav bar -->
 
-    <!-- page content: -->
+    <!-- area:page content: -->
     <div class="position-relative pt-menu z-0">
 
       <?php include ('parts/hero_banner.php'); ?>
@@ -22,6 +22,8 @@ include ('./parts/head.php');
       <?php include ('parts/table_stocks.php'); ?>
       
       <?php include ('parts/market_trend.php'); ?>
+
+      <?php include ('parts/list_ads.php'); ?>
 
       <div class="container position-relative">
 
@@ -87,7 +89,7 @@ include ('./parts/head.php');
 
       </div>
     </div>
-    <!-- /page content -->
+    <!-- /area:page content -->
 
   </body>
 </html>

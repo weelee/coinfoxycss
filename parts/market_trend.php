@@ -27,6 +27,7 @@ function item_trend ($data) {
 
 ?>
 
+<!--------- market trend: --------->
 <div class="position-relative mb-5">
   <div class="container">
     <h2 class="text-secondary">Market Trend</h2>
@@ -123,7 +124,18 @@ function item_trend ($data) {
           'currclass' => "text-muted",
         ]); ?>
 
+        <?php item_trend ([
+          'id' => "10",
+          'name' => "ADA/BUSD",
+          'change' => "-3.21%",
+          'caret' => "caret_down.svg",
+          'value' => "987.65",
+          'curr' => "432,10 MYR",
+          'currclass' => "text-danger",
+        ]); ?>
+
       </div>
     </div>
   </div>
 </div>
+<!--------- /market trend --------->

@@ -1,4 +1,4 @@
-<!-- navbar: -->
+<!--------- navbar: --------->
 <div class="container">
   <div class="d-grid align-items-center grid-navbar py-2 py-sm-3 py-md-4 mx-n2">
     
@@ -70,4 +70,4 @@
 
   </div>
 </div>
-<!-- /navbar -->
+<!--------- /navbar --------->
