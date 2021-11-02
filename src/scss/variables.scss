@@ -55,8 +55,11 @@ $size-h4: 1.5rem; /* 24 */
 $size-h5: 1.3125rem; /* 21 */
 $size-h6: 1.125rem; /* 18 */
 $size-input: .9375rem; /* 15 */
+$size-small: .75rem; /* 12 */
 
 $displays: none, inline, inline-block, block, flex, inline-flex, grid !default;
+
+$overflows: hidden, visible, auto !default;
 
 @function breakpoint-min($name, $breakpoints: $grid-breakpoints) {
   $min: map-get($breakpoints, $name);

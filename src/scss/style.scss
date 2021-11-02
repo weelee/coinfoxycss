@@ -51,6 +51,10 @@
   box-shadow: 6px 7px 12px 5px rgba(0, 0, 0, 0.07);
 }
 
+.shadow-sm {
+  box-shadow: 0px 4px 9px 1px rgba(0, 0, 0, 0.08);
+}
+
 .shadow-none,
 .shadow-0 {
   box-shadow: none !important;
@@ -94,4 +98,32 @@
   max-width: 100%;
   height: auto;
   max-height: 100%;
+}
+
+@each $breakpoint in map-keys($grid-breakpoints) {
+  @include media-breakpoint-up($breakpoint) {
+    $infix: breakpoint-infix($breakpoint, $grid-breakpoints);
+
+    @each $overflow in $overflows {
+      .overflow#{$infix}-#{$overflow} { overflow: $overflow !important; }
+    }
+
+  }
+}
+
+.overflow-auto {
+  -webkit-overflow-scrolling: touch;
+}
+
+.scrollbar-autohide {
+  -ms-overflow-style: -ms-autohiding-scrollbar;
+}
+
+.scrollbar-0 {
+  &::-webkit-scrollbar {
+    display: none;
+  } /* WK */
+
+  -ms-overflow-style: none; /* MS */
+  scrollbar-width: none; /* FF */
 }

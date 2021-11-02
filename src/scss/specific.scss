@@ -104,3 +104,23 @@ $gradient-curr: linear-gradient(90deg, #18DD96 0%, rgba(24, 221, 150, 0) 100%);
   width: .625rem;
   height: .4375rem;
 }
+
+.w-item-trend {
+  width: 14.5rem;
+}
+
+.grid-trend {
+  grid-template-columns: 50% 10% 40%;
+  grid-template-rows: auto;
+  grid-template-areas: 
+    "name . change"
+    "value . chart"
+    "curr . chart"
+  ;
+
+  .area-name { grid-area: name; }
+  .area-change { grid-area: change; }
+  .area-value { grid-area: value; }
+  .area-chart { grid-area: chart; }
+  .area-curr { grid-area: curr; }
+}

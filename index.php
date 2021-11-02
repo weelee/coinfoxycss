@@ -19,9 +19,9 @@ include ('./parts/head.php');
 
       <?php include ('parts/hero_banner.php'); ?>
 
-      <div class="container position-relative mb-4">
-        <?php include ('parts/table_stocks.php'); ?>
-      </div>
+      <?php include ('parts/table_stocks.php'); ?>
+      
+      <?php include ('parts/market_trend.php'); ?>
 
       <div class="container position-relative">
 

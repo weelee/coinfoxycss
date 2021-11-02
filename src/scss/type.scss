@@ -48,6 +48,11 @@ h6, .h6 {
   font-size: $size-h6 !important; 
 }
 
+.small,
+small {
+  font-size: $size-small;
+}
+
 .font-weight-normal {
   font-weight: $normal;
 }

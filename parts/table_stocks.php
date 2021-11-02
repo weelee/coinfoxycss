@@ -58,113 +58,115 @@ function datarow ($data) {
 ?>
 
 <!-- price table: -->
-<div class="p-3 p-md-4 bg-white border rounded shadow">
-  <div class="table-responsive border-0">
-    <table class="table align-middle text-muted text-nowrap">
-      <thead class="text-header">
-        <tr>
-          <th>
-            <span>#</span>
-          </th>
-          <th>
-            <span>Name</span>
-          </th>
-          <th class="text-right">
-            <span>Price</span>
-          </th>
-          <th>
-            <select class="bg-input border border-input rounded-xs shadow-0 w-auto">
-              <option>MYR</option>
-              <option>USD</option>
-              <option>GBP</option>
-              <option>SGD</option>
-              <option>AUD</option>
-            </select>
-          </th>
-          <th class="text-right">
-            <span>Change</span>
-          </th>
-          <th></th>
-          <th>
-            <span>Chart</span>
-          </th>
-          <th>
-            <span>Trade</span>
-          </th>
-        </tr>
-      </thead>
+<div class="container position-relative mb-5">
+  <div class="p-3 p-md-4 bg-white border rounded shadow">
+    <div class="table-responsive border-0">
+      <table class="table align-middle text-muted text-nowrap">
+        <thead class="text-header">
+          <tr>
+            <th>
+              <span>#</span>
+            </th>
+            <th>
+              <span>Name</span>
+            </th>
+            <th class="text-right">
+              <span>Price</span>
+            </th>
+            <th>
+              <select class="bg-input border border-input rounded-xs shadow-0 w-auto">
+                <option>MYR</option>
+                <option>USD</option>
+                <option>GBP</option>
+                <option>SGD</option>
+                <option>AUD</option>
+              </select>
+            </th>
+            <th class="text-right">
+              <span>Change</span>
+            </th>
+            <th></th>
+            <th>
+              <span>Chart</span>
+            </th>
+            <th>
+              <span>Trade</span>
+            </th>
+          </tr>
+        </thead>
 
-      <tbody>
+        <tbody>
 
-        <?php datarow ([
-          'id' => "btc",
-          'count' => 1,
-          'crypto' => "Bitcoin (BTC)",
-          'svg' => 'btc.svg',
-          'price' => "180,087.03",
-          'change' => "+2.98%",
-          'caret' => "caret_up.svg",
-        ]); ?>
+          <?php datarow ([
+            'id' => "btc",
+            'count' => 1,
+            'crypto' => "Bitcoin (BTC)",
+            'svg' => 'btc.svg',
+            'price' => "180,087.03",
+            'change' => "+2.98%",
+            'caret' => "caret_up.svg",
+          ]); ?>
 
-        <?php datarow ([
-          'id' => "eth",
-          'count' => 2,
-          'crypto' => "Etherium (ETH)",
-          'svg' => 'eth.svg',
-          'price' => "12,426.05",
-          'change' => "+5.27%",
-          'caret' => "caret_up.svg",
-        ]); ?>
-        
-        <?php datarow ([
-          'id' => "usdt",
-          'count' => 3,
-          'crypto' => "Teather (USDT)",
-          'svg' => 'usdt.svg',
-          'price' => "4.17",
-          'change' => "0.00",
-        ]); ?>
+          <?php datarow ([
+            'id' => "eth",
+            'count' => 2,
+            'crypto' => "Etherium (ETH)",
+            'svg' => 'eth.svg',
+            'price' => "12,426.05",
+            'change' => "+5.27%",
+            'caret' => "caret_up.svg",
+          ]); ?>
+          
+          <?php datarow ([
+            'id' => "usdt",
+            'count' => 3,
+            'crypto' => "Teather (USDT)",
+            'svg' => 'usdt.svg',
+            'price' => "4.17",
+            'change' => "0.00",
+          ]); ?>
 
-        <?php datarow ([
-          'id' => "bch",
-          'count' => 4,
-          'crypto' => "Bitcoin Cash (BCH)",
-          'svg' => 'bch.svg',
-          'price' => "2,055.34",
-          'change' => "0.00",
-        ]); ?>
+          <?php datarow ([
+            'id' => "bch",
+            'count' => 4,
+            'crypto' => "Bitcoin Cash (BCH)",
+            'svg' => 'bch.svg',
+            'price' => "2,055.34",
+            'change' => "0.00",
+          ]); ?>
 
-        <?php datarow ([
-          'id' => "ltc",
-          'count' => 5,
-          'crypto' => "Litecoin (LTC)",
-          'svg' => 'eth.svg',
-          'price' => "623.85",
-          'change' => "-7.54%",
-          'caret' => "caret_down.svg",
-        ]); ?>
+          <?php datarow ([
+            'id' => "ltc",
+            'count' => 5,
+            'crypto' => "Litecoin (LTC)",
+            'svg' => 'eth.svg',
+            'price' => "623.85",
+            'change' => "-7.54%",
+            'caret' => "caret_down.svg",
+          ]); ?>
 
-        <?php datarow ([
-          'id' => "xrp",
-          'count' => 6,
-          'crypto' => "Ripple (XRP)",
-          'svg' => 'xrp.svg',
-          'price' => "3.89",
-          'change' => "-5.49%",
-          'caret' => "caret_down.svg",
-        ]); ?>
-        
-        <?php datarow ([
-          'id' => "bnb",
-          'count' => 7,
-          'crypto' => "Binance Coin (BNB)",
-          'svg' => 'bnb.svg',
-          'price' => "1,116.57",
-          'change' => "0.00",
-        ]); ?>
+          <?php datarow ([
+            'id' => "xrp",
+            'count' => 6,
+            'crypto' => "Ripple (XRP)",
+            'svg' => 'xrp.svg',
+            'price' => "3.89",
+            'change' => "-5.49%",
+            'caret' => "caret_down.svg",
+          ]); ?>
+          
+          <?php datarow ([
+            'id' => "bnb",
+            'count' => 7,
+            'crypto' => "Binance Coin (BNB)",
+            'svg' => 'bnb.svg',
+            'price' => "1,116.57",
+            'change' => "0.00",
+          ]); ?>
 
-      </tbody>
-    </table>
+        </tbody>
+      </table>
+    </div>
   </div>
 </div>
 <!-- /price table -->

@@ -6,6 +6,7 @@
 /* 21 */
 /* 18 */
 /* 15 */
+/* 12 */
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
 html {
   font-size: 1rem; }
@@ -47,6 +48,10 @@ h5, .h5 {
 
 h6, .h6 {
   font-size: 1.125rem !important; }
+
+.small,
+small {
+  font-size: 0.75rem; }
 
 .font-weight-normal {
   font-weight: 400; }
@@ -2139,6 +2144,24 @@ a {
   width: .625rem;
   height: .4375rem; }
 
+.w-item-trend {
+  width: 14.5rem; }
+
+.grid-trend {
+  grid-template-columns: 50% 10% 40%;
+  grid-template-rows: auto;
+  grid-template-areas: "name . change" "value . chart" "curr . chart"; }
+  .grid-trend .area-name {
+    grid-area: name; }
+  .grid-trend .area-change {
+    grid-area: change; }
+  .grid-trend .area-value {
+    grid-area: value; }
+  .grid-trend .area-chart {
+    grid-area: chart; }
+  .grid-trend .area-curr {
+    grid-area: curr; }
+
 .bg-size-cover {
   background-size: cover; }
 
@@ -2170,6 +2193,9 @@ a {
 
 .shadow {
   box-shadow: 6px 7px 12px 5px rgba(0, 0, 0, 0.07); }
+
+.shadow-sm {
+  box-shadow: 0px 4px 9px 1px rgba(0, 0, 0, 0.08); }
 
 .shadow-none,
 .shadow-0 {
@@ -2206,3 +2232,59 @@ a {
   max-width: 100%;
   height: auto;
   max-height: 100%; }
+
+.overflow-hidden {
+  overflow: hidden !important; }
+
+.overflow-visible {
+  overflow: visible !important; }
+
+.overflow-auto {
+  overflow: auto !important; }
+
+@media (min-width: 576px) {
+  .overflow-xm-hidden {
+    overflow: hidden !important; }
+  .overflow-xm-visible {
+    overflow: visible !important; }
+  .overflow-xm-auto {
+    overflow: auto !important; } }
+
+@media (min-width: 768px) {
+  .overflow-sm-hidden {
+    overflow: hidden !important; }
+  .overflow-sm-visible {
+    overflow: visible !important; }
+  .overflow-sm-auto {
+    overflow: auto !important; } }
+
+@media (min-width: 992px) {
+  .overflow-md-hidden {
+    overflow: hidden !important; }
+  .overflow-md-visible {
+    overflow: visible !important; }
+  .overflow-md-auto {
+    overflow: auto !important; } }
+
+@media (min-width: 1200px) {
+  .overflow-lg-hidden {
+    overflow: hidden !important; }
+  .overflow-lg-visible {
+    overflow: visible !important; }
+  .overflow-lg-auto {
+    overflow: auto !important; } }
+
+.overflow-auto {
+  -webkit-overflow-scrolling: touch; }
+
+.scrollbar-autohide {
+  -ms-overflow-style: -ms-autohiding-scrollbar; }
+
+.scrollbar-0 {
+  /* WK */
+  -ms-overflow-style: none;
+  /* MS */
+  scrollbar-width: none;
+  /* FF */ }
+  .scrollbar-0::-webkit-scrollbar {
+    display: none; }
