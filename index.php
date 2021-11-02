@@ -29,6 +29,10 @@ include ('./parts/head.php');
 
       <?php include ('parts/calculator.php'); ?>
 
+      <?php include ('parts/applaystore.php'); ?>
+
+      <?php include ('parts/footer.php'); ?>
+
     </div>
     <!-- /area:page content -->
 

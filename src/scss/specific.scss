@@ -221,3 +221,52 @@ $gradient-curr: linear-gradient(90deg, #18DD96 0%, rgba(24, 221, 150, 0) 100%);
   border-bottom-width: 1px;
   border-bottom-color: $colour-border-input-dark;
 }
+
+.bg-xy-motif {
+  background-position-x: calc(100% + 7vw);
+  background-position-y: 50%;
+}
+
+.grid-footer {
+
+  grid-template-columns: 100%;
+  grid-template-rows: auto;
+  grid-template-areas: 
+    "news"
+    "about"
+    "help"
+    "corp"
+  ;
+
+  @media (min-width:#{map-get($grid-breakpoints, 'sm')}) {
+    grid-template-columns: 50% 50%;
+    grid-template-areas: 
+      "about news"
+      "corp help"
+    ;
+  }
+
+  @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
+    grid-template-columns: 25% 22.5% 22.5% 30%;
+    grid-template-areas: 
+      "corp about help news"
+    ;
+  }
+
+  .area-corp {
+    grid-area: corp;
+  }
+
+  .area-about {
+    grid-area: about;
+  }
+
+  .area-help {
+    grid-area: help;
+  }
+
+  .area-news {
+    grid-area: news;
+  }
+
+}

@@ -31,7 +31,7 @@
           </div>
         </div>
 
-        <p><button class="btn btn-lg px-4 btn-theme rounded-pill">Trade Now</button></p>
+        <p class="text-center text-md-left"><button class="btn btn-lg px-4 btn-theme rounded-pill">Trade Now</button></p>
 
       </div>
     </div>

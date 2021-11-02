@@ -2722,6 +2722,31 @@ a {
   border-bottom-width: 1px;
   border-bottom-color: #8E8E8E; }
 
+.bg-xy-motif {
+  background-position-x: calc(100% + 7vw);
+  background-position-y: 50%; }
+
+.grid-footer {
+  grid-template-columns: 100%;
+  grid-template-rows: auto;
+  grid-template-areas: "news" "about" "help" "corp"; }
+  @media (min-width: 768px) {
+    .grid-footer {
+      grid-template-columns: 50% 50%;
+      grid-template-areas: "about news" "corp help"; } }
+  @media (min-width: 992px) {
+    .grid-footer {
+      grid-template-columns: 25% 22.5% 22.5% 30%;
+      grid-template-areas: "corp about help news"; } }
+  .grid-footer .area-corp {
+    grid-area: corp; }
+  .grid-footer .area-about {
+    grid-area: about; }
+  .grid-footer .area-help {
+    grid-area: help; }
+  .grid-footer .area-news {
+    grid-area: news; }
+
 .bg-size-cover {
   background-size: cover; }
 
