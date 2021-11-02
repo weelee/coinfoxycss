@@ -19,3 +19,18 @@
     width: 100%;
   }
 }
+
+.w-container-half {
+
+  @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
+    width: calc((#{map-get($grid-breakpoints, 'md')} - (#{$spacer} * 2)) / 2);
+  }
+
+  @media (min-width:#{map-get($grid-breakpoints, 'lg')}) {
+    width: calc((#{map-get($grid-breakpoints, 'lg')} - (#{$spacer} * 2)) / 2);
+  }
+}
+
+.flex-basis-050 {
+  flex-basis: 50%;
+}

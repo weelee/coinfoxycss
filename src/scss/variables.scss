@@ -33,6 +33,7 @@ $colour-border-box: #EFEFEF;
 $colour-bg-input: rgba(136, 136, 136, 0.05);
 $colour-bg-input-highlight: rgba(24, 221, 150, 0.05);
 $colour-bg-active: #F2FFFA;
+$colour-bg-item: #FCFCFC;
 $colour-active: #C6FFEB;
 $colour-bg-content: #F3F6F8;
 $colour-header: #737272;
@@ -55,6 +56,7 @@ $size-h4: 1.5rem; /* 24 */
 $size-h5: 1.3125rem; /* 21 */
 $size-h6: 1.125rem; /* 18 */
 $size-input: .9375rem; /* 15 */
+$size-dec: .875rem; /* 14 */
 $size-small: .75rem; /* 12 */
 
 $displays: none, inline, inline-block, block, flex, inline-flex, grid !default;

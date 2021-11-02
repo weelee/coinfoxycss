@@ -58,7 +58,7 @@ function datarow ($data) {
 ?>
 
 <!--------- price table: --------->
-<div class="container position-relative mb-5">
+<div class="container position-relative mb-7">
   <div class="p-3 p-md-4 bg-white border rounded shadow">
     <div class="table-responsive border-0">
       <table class="table align-middle text-muted text-nowrap">
@@ -74,13 +74,21 @@ function datarow ($data) {
               <span>Price</span>
             </th>
             <th>
-              <select class="bg-input border border-input rounded-xs shadow-0 w-auto">
-                <option>MYR</option>
-                <option>USD</option>
-                <option>GBP</option>
-                <option>SGD</option>
-                <option>AUD</option>
-              </select>
+              <?php 
+$cdata = [
+  'label' => "MYR",
+  'options' => [
+    "MYR",
+    "USD",
+    "GBP",
+    "SGD",
+    "AUD",
+    "JPY",
+    "HKD",
+  ],
+]; 
+include ('./parts/dropdown_compact.php');
+              ?>
             </th>
             <th class="text-right">
               <span>Change</span>

@@ -59,7 +59,7 @@
                 <a href="">login</a>
               </div>
               <div class="px-3 px-md-4 my-2 my-md-0">
-                <a class="btn btn-theme rounded-pill" href="">Sign Up</a>
+                <a class="btn btn-theme rounded-pill px-4" href="">Sign Up</a>
               </div>
             </div>
           </div>

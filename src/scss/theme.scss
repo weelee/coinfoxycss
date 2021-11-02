@@ -42,6 +42,10 @@ body {
 
 a {
   color: $colour-primary;
+
+  &:hover {
+    color: $colour-secondary;
+  }
 }
 
 .text-info {
@@ -122,9 +126,19 @@ a {
   }
 }
 
+.bg-item {
+  background-color: $colour-bg-item;
+}
+
 .bg-active {
   .active,
   &.active {
+    background-color: $colour-active !important;
+  }
+}
+
+.bg-hover-active {
+  &:hover {
     background-color: $colour-bg-active !important;
   }
 }

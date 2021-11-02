@@ -73,6 +73,16 @@ strong {
   font-size: $size-input;
 }
 
+.size-dec {
+  font-size: $size-dec;
+}
+
+.text-truncate {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
 .text-sm-left {
   @media (min-width:#{map-get($grid-breakpoints, 'sm')}) {
     text-align: left;

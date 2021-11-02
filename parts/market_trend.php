@@ -28,7 +28,7 @@ function item_trend ($data) {
 ?>
 
 <!--------- market trend: --------->
-<div class="position-relative mb-5">
+<div class="position-relative mb-7">
   <div class="container">
     <h2 class="text-secondary">Market Trend</h2>
   </div>

@@ -1,0 +1,23 @@
+
+<!-- custom dropdown standard size: -->
+<div class="position-relative d-inline-block">
+  <div class="position-absolute w-100 h-100 xy-0 z-0 border bg-input rounded d-flex align-items-center">
+    <div class="px-2">
+      <?php if ($cdata['svg']): ?><img class="wh-coin" src="/img/<?php echo $cdata['svg']; ?>"><?php endif; ?>
+    </div>
+    <div class="flex-grow-1 size-dec text-truncate">
+      <span><!-- replace label with selected value --><?php echo $cdata['label']; ?></span>
+    </div>
+    <div class="px-2">
+      <img class="wh-caret-dropdown" src="/img/caret_dropdown.svg">
+    </div>
+  </div>
+  <select class="form-control px-4 opacity-0 position-relative z-1 cursor-pointer">
+    <?php 
+      foreach ($cdata['options'] as $option):
+    ?>
+      <option><?php echo $option ?></option>
+    <?php endforeach; ?>
+  </select>
+</div>
+<!-- /custom dropdown standard size -->

@@ -1,21 +1,63 @@
 
 <!--------- ads list: --------->
-<div class="position-relative mb-5">
+<div class="position-relative mb-7">
   <div class="container">
 
-    <div class="d-sm-flex align-items-center mx-n3">
+    <div class="d-sm-flex align-items-center mx-n3 mb-4">
       <div class="flex-shrink-0 px-3 mb-4 mb-sm-0">
-        <div class="d-flex mx-n3">
-          <div class="px-3">
-            <h5 class="cursor-pointer my-0 pb-1 text-secondary border-bottom border-secondary border-width-md">Buying Bitcoin</h5>
-          </div>
-          <div class="px-3">
-            <h5 class="cursor-pointer my-0 pb-1 text-inactive">Selling Bitcoin</h5>
-          </div>
-        </div>
+        <?php 
+$datab = [
+  'active' => "Buying Bitcoin",
+  'inactive' => "Selling Bitcoin",
+];
+include ('./parts/tab_nav.php');
+        ?>
       </div>
-      <div class="flex-grow-1 px-3 mb-4 mb-sm-0"></div>
-      <div class="flex-shrnk-0 px-3 mb-4 mb-sm-0"></div>
+
+      <div class="flex-grow-1 px-3 mb-4 mb-sm-0"><!-- spacer --></div>
+
+      <div class="flex-shrnk-0 px-3 mb-4 mb-sm-0">
+
+        <?php 
+$cdata = [
+  'svg' => "btc.svg",
+  'label' => "Etherium Coin (USDT)",
+  'options' => [
+    "Bitcoin (BTC)",
+    "Etherium (ETH)",
+    "Teather (USDT)",
+    "Bitcoin Cash (BCH)",
+    "Litecoin (LTC)",
+    "Ripple (XRP)",
+    "Binance Coin (BNB)",
+  ],
+]; 
+include ('./parts/dropdown.php');
+        ?>
+
+      </div>
+    </div>
+
+    <div class="mb-5">
+      <?php include ('./parts/item_ad.php'); ?>
+
+      <?php include ('./parts/item_ad.php'); ?>
+
+      <?php include ('./parts/item_ad.php'); ?>
+
+      <?php include ('./parts/item_ad.php'); ?>
+
+      <?php include ('./parts/item_ad.php'); ?>
+    </div>
+
+    <div class="d-sm-flex align-items-center mx-n2">
+      <div class="px-2 mb-3 mb-sm-0">
+        <button class="btn btn-lg btn-theme rounded-pill px-4">Create Your Ad</button>
+      </div>
+      <div class="flex-grow-1"><!-- spacer --></div>
+      <div class="px-2 mb-3 mb-sm-0">
+        <?php include ('./parts/pagination.php'); ?>
+      </div>
     </div>
 
   </div>
