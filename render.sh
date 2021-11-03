@@ -9,6 +9,7 @@
 php index.php > index.html
 php login.php > login.html
 php signup.php > signup.html
+php dashboard.php > dashboard.html
 
 cp *.html ./dump/.
 cp -R css js img ./dump
