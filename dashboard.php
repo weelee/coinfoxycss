@@ -60,7 +60,7 @@ include ('./parts/tab_nav.php');
 
         <div class="mb-4 d-grid grid-dashboard mx-n3">
 
-          <div class="area-trans px-3">
+          <div class="area-trans py-2 px-3">
             <div class="d-sm-flex mx-n2">
 
               <div class="p-2 mb-2 mb-sm-0">
@@ -102,15 +102,17 @@ include ('./parts/card_trans.php');
             </div>
           </div>
 
-          <div class="area-stat px-3">
-            chart
+          <div class="area-stat py-2 px-3">
+            <div class="p-3 bg-white rounded">
+              chart
+            </div>
           </div>
 
-          <div class="area-vol px-3">
-            volume
+          <div class="area-vol py-2 px-3">
+            volume transactions
           </div>
 
-          <div class="area-port px-3">
+          <div class="area-port py-2 px-3">
             portfolio
           </div>
 
