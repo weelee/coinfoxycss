@@ -48,6 +48,10 @@ a {
   }
 }
 
+.text-input {
+  color: $colour-input;
+}
+
 .text-info {
   color: $colour-info !important;
 }
@@ -113,6 +117,25 @@ a {
 .form-control,
 .border-input {
   border-color: $colour-border-input !important;
+
+  &.check-custom {
+    .check-label {
+      &::before {
+        border-color: $colour-border-input;
+      }
+    }
+
+    .check-input {
+      &:checked {
+        ~ .check-label {
+          &::before {
+            background-image: $gradient-x;
+            border-color: darken($colour-primary, 7%);
+          }
+        }
+      }
+    }
+  }
 }
 
 .border-box {
@@ -143,6 +166,30 @@ a {
   &:focus,
   &:active {
     background-color: $colour-bg-active !important;
+  }
+}
+
+.bg-has-hover-active {
+  &:hover,
+  &:focus,
+  &:active {
+    .item-hover-active {
+      background-color: $colour-bg-active !important;
+    }
+  }
+
+  &.check-custom {
+    .check-input {
+      &:not(:checked) {
+        &:hover {
+          ~ .check-label {
+            &::before {
+              background-color: $colour-bg-active;
+            }
+          }
+        }
+      }
+    }
   }
 }
 

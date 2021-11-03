@@ -17,7 +17,7 @@ include ('./parts/head.php');
     <!-- area:page content: -->
     <div class="position-relative pt-menu z-0">
 
-      <?php include ('parts/content_login.php'); ?>
+      <?php include ('parts/content_signup.php'); ?>
 
       <?php include ('parts/footer.php'); ?>
 

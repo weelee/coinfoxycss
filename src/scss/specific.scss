@@ -295,3 +295,55 @@ $gradient-curr: linear-gradient(90deg, #18DD96 0%, rgba(24, 221, 150, 0) 100%);
   }
 
 }
+
+.check-custom {
+  position: relative;
+
+  .check-input {
+    opacity: 0;
+    visibility: hidden;
+    margin-top: 0;
+    margin-right: .5rem;
+
+    &:checked {
+      ~ .check-label {
+        &::after {
+          content: "";
+          position: absolute;
+          top: .125em;
+          left: .375em;
+          width: .4em;
+          height: .7em;
+          border-bottom-style: solid;
+          border-bottom-width: .185em;
+          border-bottom-color: #fff;
+          border-right-style: solid;
+          border-right-width: .185em;
+          border-right-color: #fff;
+          transform: rotate(45deg);
+        }
+      }
+    }
+  }
+
+  .check-label {
+    cursor: pointer;
+    font-weight: inherit;
+    font-size: inherit;
+    color: inherit;
+    margin-bottom: 0;
+
+    &::before {
+      position: absolute;
+      top: 0;
+      left: 0;
+      content: "";
+      border-radius: .25em;
+      border-style: solid;
+      border-width: 1.5px;
+      border-color: inherit;
+      width: 1.125em;
+      height: 1.125em;
+    }
+  }
+}
