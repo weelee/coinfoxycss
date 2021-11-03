@@ -13,11 +13,11 @@ function flex_btn () {
 <?php
 }
 
-function coin ($label, $svg) {
+function coin ($label, $svg, $base) {
 ?>
 <div class="d-flex mx-n2">
   <div class="px-2">
-    <img src="/img/<?php echo $svg; ?>" class="wh-coin">
+    <img src="<?php echo $base; ?>/img/<?php echo $svg; ?>" class="wh-coin">
   </div>
   <div class="px-2">
     <span class="ml-2"><?php echo $label; ?></span>
@@ -26,14 +26,14 @@ function coin ($label, $svg) {
 <?php
 }
 
-function datarow ($data) {
+function datarow ($data, $base) {
 ?>
 <tr>
   <td>
     <span><?php echo $data['count']; ?></span>
   </td>
   <td>
-    <span><?php coin ($data['crypto'], $data['svg']); ?></span>
+    <span><?php coin ($data['crypto'], $data['svg'], $base); ?></span>
   </td>
   <td class="text-right">
     <span><?php echo $data['price']; ?></span>
@@ -41,7 +41,7 @@ function datarow ($data) {
   <td></td>
   <td class="text-right">
     <span><?php echo $data['change']; ?></span>
-    <?php if ($data['caret']): ?><img class="wh-caret" src="/img/<?php echo $data['caret']; ?>"><?php endif; ?>
+    <?php if ($data['caret']): ?><img class="wh-caret" src="<?php echo $base; ?>/img/<?php echo $data['caret']; ?>"><?php endif; ?>
     <?php if (!isset ($data['caret'])): ?><span>&nbsp;&nbsp;</span><?php endif; ?>
   </td>
   <td></td>
@@ -113,7 +113,7 @@ include ('./parts/dropdown_compact.php');
             'price' => "180,087.03",
             'change' => "+2.98%",
             'caret' => "caret_up.svg",
-          ]); ?>
+          ], $base); ?>
 
           <?php datarow ([
             'id' => "eth",
@@ -123,7 +123,7 @@ include ('./parts/dropdown_compact.php');
             'price' => "12,426.05",
             'change' => "+5.27%",
             'caret' => "caret_up.svg",
-          ]); ?>
+          ], $base); ?>
           
           <?php datarow ([
             'id' => "usdt",
@@ -132,7 +132,7 @@ include ('./parts/dropdown_compact.php');
             'svg' => 'usdt.svg',
             'price' => "4.17",
             'change' => "0.00",
-          ]); ?>
+          ], $base); ?>
 
           <?php datarow ([
             'id' => "bch",
@@ -141,7 +141,7 @@ include ('./parts/dropdown_compact.php');
             'svg' => 'bch.svg',
             'price' => "2,055.34",
             'change' => "0.00",
-          ]); ?>
+          ], $base); ?>
 
           <?php datarow ([
             'id' => "ltc",
@@ -151,7 +151,7 @@ include ('./parts/dropdown_compact.php');
             'price' => "623.85",
             'change' => "-7.54%",
             'caret' => "caret_down.svg",
-          ]); ?>
+          ], $base); ?>
 
           <?php datarow ([
             'id' => "xrp",
@@ -161,7 +161,7 @@ include ('./parts/dropdown_compact.php');
             'price' => "3.89",
             'change' => "-5.49%",
             'caret' => "caret_down.svg",
-          ]); ?>
+          ], $base); ?>
           
           <?php datarow ([
             'id' => "bnb",
@@ -170,7 +170,7 @@ include ('./parts/dropdown_compact.php');
             'svg' => 'bnb.svg',
             'price' => "1,116.57",
             'change' => "0.00",
-          ]); ?>
+          ], $base); ?>
 
         </tbody>
       </table>

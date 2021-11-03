@@ -96,6 +96,12 @@ strong {
   }
 }
 
+.text-md-right {
+  @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
+    text-align: right;
+  }
+}
+
 .table {
   th {
     font-weight: $headweight;

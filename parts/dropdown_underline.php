@@ -4,7 +4,7 @@
   <div class="position-absolute w-100 h-100 xy-0 z-0 input-border-bottom d-flex align-items-center">
     <?php if ($cdata['svg']): ?>
     <div class="px-2">
-      <img class="wh-coin" src="/img/<?php echo $cdata['svg']; ?>">
+      <img class="wh-coin" src="<?php echo $base; ?>/img/<?php echo $cdata['svg']; ?>">
     </div>
     <?php endif; ?>
     <div class="flex-grow-1 text-truncate">

@@ -5,10 +5,10 @@
     <div class="area-brand px-2">
       <div class="d-flex align-items-center mx-n1">
         <div class="px-1">
-          <img class="wh-logo" src="/img/logo.svg">
+          <img class="wh-logo" src="<?php echo $base; ?>/img/logo.svg">
         </div>
         <div class="px-1">
-        <img class="wh-brandname" src="/img/brandname.svg">
+        <img class="wh-brandname" src="<?php echo $base; ?>/img/brandname.svg">
         </div>
       </div>
     </div>
@@ -56,7 +56,7 @@
           <div class="px-4 px-md-2">
             <div class="d-md-flex align-items-center justify-content-between mx-n3 mx-md-n4">
               <div class="px-3 px-md-4 my-2 my-md-0">
-                <a href="">login</a>
+                <a href="<?php echo "login" . (strlen ($base) > 0 ? ".html" : ".php"); ?>">login</a>
               </div>
               <div class="px-3 px-md-4 my-2 my-md-0">
                 <a class="btn btn-theme rounded-pill px-4" href="">Sign Up</a>

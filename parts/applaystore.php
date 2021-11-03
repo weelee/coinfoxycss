@@ -1,7 +1,7 @@
 <!--------- applaystore: --------->
 <div 
   class="py-5 bg-primary text-white bg-size-contain bg-repeat-none bg-xy-motif"
-  style="background-image:url('/img/motifoxy.svg');"
+  style="background-image:url('<?php echo $base; ?>/img/motifoxy.svg');"
 >
   <div class="container">
     <div class="d-md-flex align-items-center mx-n3 text-center text-md-left">
@@ -13,12 +13,12 @@
         <div class="d-inline-flex align-items-center mx-n2">
           <div class="px-2 flex-basis-050">
             <a href="">
-              <img class="w-100 h-auto" src="/img/appstore.svg">
+              <img class="w-100 h-auto" src="<?php echo $base; ?>/img/appstore.svg">
             </a>
           </div>
           <div class="px-2 flex-basis-050">
             <a href="">
-              <img class="w-100 h-auto" src="/img/playstore.svg">
+              <img class="w-100 h-auto" src="<?php echo $base; ?>/img/playstore.svg">
             </a>
           </div>
         </div>

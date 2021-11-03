@@ -16,7 +16,7 @@
   </div>
 
   <div class="position-relative position-sm-absolute z-0 xy-top-right w-auto h-100 text-right">
-    <img class="img-wh-auto" src="/img/image01.png">
+    <img class="img-wh-auto" src="<?php echo $base; ?>/img/image01.png">
   </div>
 
 </div>

@@ -1,6 +1,6 @@
 <?php 
 
-function item_trend ($data) {
+function item_trend ($data, $base) {
 ?>
 <div class="px-3 flex-shrink-0">
   <div class="d-grid grid-trend w-item-trend p-3 bg-white border rounded shadow-sm">
@@ -9,7 +9,7 @@ function item_trend ($data) {
     </div>
     <div class="area-change small">
       <span class="text-muted"><?php echo $data['change']; ?></span> 
-      <?php if (isset ($data['caret'])): ?><img class="wh-caret" src="/img/<?php echo $data['caret']; ?>"><?php endif; ?>
+      <?php if (isset ($data['caret'])): ?><img class="wh-caret" src="<?php echo $base; ?>/img/<?php echo $data['caret']; ?>"><?php endif; ?>
     </div>
     <div class="area-value font-weight-medium">
       <span><?php echo $data['value']; ?></span>
@@ -45,7 +45,7 @@ function item_trend ($data) {
           'value' => "375.46",
           'curr' => "382,12 MYR",
           'currclass' => "text-success",
-        ]); ?>
+        ], $base); ?>
 
         <?php item_trend ([
           'id' => "02",
@@ -55,7 +55,7 @@ function item_trend ($data) {
           'value' => "821.92",
           'curr' => "214,55 MYR",
           'currclass' => "text-danger",
-        ]); ?>
+        ], $base); ?>
 
         <?php item_trend ([
           'id' => "03",
@@ -64,7 +64,7 @@ function item_trend ($data) {
           'value' => "123.45",
           'curr' => "678,90 MYR",
           'currclass' => "text-muted",
-        ]); ?>
+        ], $base); ?>
 
         <?php item_trend ([
           'id' => "04",
@@ -74,7 +74,7 @@ function item_trend ($data) {
           'value' => "375.46",
           'curr' => "382,12 MYR",
           'currclass' => "text-success",
-        ]); ?>
+        ], $base); ?>
 
         <?php item_trend ([
           'id' => "05",
@@ -84,7 +84,7 @@ function item_trend ($data) {
           'value' => "821.92",
           'curr' => "214,55 MYR",
           'currclass' => "text-danger",
-        ]); ?>
+        ], $base); ?>
 
         <?php item_trend ([
           'id' => "06",
@@ -93,7 +93,7 @@ function item_trend ($data) {
           'value' => "123.45",
           'curr' => "678,90 MYR",
           'currclass' => "text-muted",
-        ]); ?>
+        ], $base); ?>
 
         <?php item_trend ([
           'id' => "07",
@@ -103,7 +103,7 @@ function item_trend ($data) {
           'value' => "375.46",
           'curr' => "382,12 MYR",
           'currclass' => "text-success",
-        ]); ?>
+        ], $base); ?>
 
         <?php item_trend ([
           'id' => "08",
@@ -113,7 +113,7 @@ function item_trend ($data) {
           'value' => "821.92",
           'curr' => "214,55 MYR",
           'currclass' => "text-danger",
-        ]); ?>
+        ], $base); ?>
 
         <?php item_trend ([
           'id' => "09",
@@ -122,7 +122,7 @@ function item_trend ($data) {
           'value' => "123.45",
           'curr' => "678,90 MYR",
           'currclass' => "text-muted",
-        ]); ?>
+        ], $base); ?>
 
         <?php item_trend ([
           'id' => "10",
@@ -132,7 +132,7 @@ function item_trend ($data) {
           'value' => "987.65",
           'curr' => "432,10 MYR",
           'currclass' => "text-danger",
-        ]); ?>
+        ], $base); ?>
 
       </div>
     </div>

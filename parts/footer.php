@@ -6,9 +6,9 @@
 
       <div class="px-3 px-md-4 mb-4 mb-md-0 area-corp">
         <div class="d-inline-block text-center mb-3">
-          <img class="wh-logo" src="/img/logo.svg">
+          <img class="wh-logo" src="<?php echo $base; ?>/img/logo.svg">
           <br />
-          <img class="wh-brandname" src="/img/brandname.svg">
+          <img class="wh-brandname" src="<?php echo $base; ?>/img/brandname.svg">
         </div>
         <p class="small text-muted mb-4">CoinFoxy provides the best and secure platform for you to trade your crypto.</p>
         <p class="small text-muted mb-4"><a class="text-muted" href="mailto:contact@coinfoxy.com">contact@coinfoxy.com</a></p>
@@ -69,7 +69,7 @@
         </p>
         <div class="mb-4 d-flex mx-n1">
           <div class="px-1 flex-grow-1">
-            <input type="email" placeholder="Your email..." class="form-control h-100 bg-white border-primary">
+            <input type="email" placeholder="Your email..." class="form-control h-100 bg-white border-primary shadow-0">
           </div>
           <div class="px-1 flex-shrink-0">
             <button class="btn btn-sm btn-outline-primary fill-primary fill-hover-white">

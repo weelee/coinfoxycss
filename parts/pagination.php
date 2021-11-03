@@ -3,7 +3,7 @@
   <div class="px-2">
     <ul class="list-inline text-inactive my-0 bg-active">
       <li>
-        <span class="cursor-pointer"><img class="wh-caret-pagination" src="/img/caret_left.svg"></span>
+        <span class="cursor-pointer"><img class="wh-caret-pagination" src="<?php echo $base; ?>/img/caret_left.svg"></span>
       </li>
       <li>
         <span class="cursor-pointer">1</span>
@@ -18,7 +18,7 @@
         <span class="cursor-pointer">&hellip;</span>
       </li>
       <li>
-        <span class="cursor-pointer"><img class="wh-caret-pagination" src="/img/caret_right.svg"></span>
+        <span class="cursor-pointer"><img class="wh-caret-pagination" src="<?php echo $base; ?>/img/caret_right.svg"></span>
       </li>
     </ul>
   </div>

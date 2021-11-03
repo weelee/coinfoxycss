@@ -1,8 +1,8 @@
-<!DOCTYPE html>
+<?php include ('./parts/prep.php'); ?><!DOCTYPE html>
 <html>
   <head>
 <?php 
-$title = "Building Blocks - CoinFoxy"; 
+$title = "Home - CoinFoxy"; 
 include ('./parts/head.php'); 
 ?>
   </head>

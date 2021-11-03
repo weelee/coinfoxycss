@@ -1,0 +1,1 @@
+<?php $base = (isset ($argv) && count ($argv) > 0) ? "." : ""; ?>

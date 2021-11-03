@@ -3,6 +3,31 @@ $gradient-ethereum: linear-gradient(180deg, #2B7AFF -173.72%, rgba(43, 122, 255,
 $gradient-usdt: linear-gradient(180deg, #26A17B -73.25%, rgba(38, 161, 123, 0) 100%);
 $gradient-curr: linear-gradient(90deg, #18DD96 0%, rgba(24, 221, 150, 0) 100%);
 
+.wh-logo {
+  height: 2.5rem;
+  width: auto;
+
+  &.lg {
+    height: 4rem;
+    width: auto;
+  }
+}
+
+.wh-brandname {
+  height: 1.75rem;
+  width: auto;
+
+  &.lg {
+    height: 3.5rem;
+    width: auto;
+  }
+}
+
+.wh-toggle {
+  width: 2rem;
+  height: 2rem;
+}
+
 .grid-navbar {
   grid-template-columns: min-content auto min-content;
   grid-template-rows: auto;

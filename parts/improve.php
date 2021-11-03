@@ -10,22 +10,22 @@
 
         <div class="d-sm-flex mx-n3 my-5 flex-wrap text-center text-md-left">
           <div class="flex-basis-050 p-3">
-            <img class="wh-emblem" src="/img/emblem_customerservice.svg">
+            <img class="wh-emblem" src="<?php echo $base; ?>/img/emblem_customerservice.svg">
             <h5>24/7 Support</h5>
             <p class="text-muted">CoinFoxy provide the best and secure platform for you to trade your crypto.</p>
           </div>
           <div class="flex-basis-050 p-3">
-            <img class="wh-emblem" src="/img/emblem_security.svg">
+            <img class="wh-emblem" src="<?php echo $base; ?>/img/emblem_security.svg">
             <h5>Strong Security</h5>
             <p class="text-muted">CoinFoxy provide the best and secure platform for you to trade your crypto.</p>
           </div>
           <div class="flex-basis-050 p-3">
-            <img class="wh-emblem" src="/img/emblem_blog.svg">
+            <img class="wh-emblem" src="<?php echo $base; ?>/img/emblem_blog.svg">
             <h5>CoinFoxy Blog</h5>
             <p class="text-muted">CoinFoxy provide the best and secure platform for you to trade your crypto.</p>
           </div>
           <div class="flex-basis-050 p-3">
-            <img class="wh-emblem" src="/img/emblem_community.svg">
+            <img class="wh-emblem" src="<?php echo $base; ?>/img/emblem_community.svg">
             <h5>Community</h5>
             <p class="text-muted">CoinFoxy provide the best and secure platform for you to trade your crypto.</p>
           </div>
@@ -37,7 +37,7 @@
     </div>
 
     <div class="area-image align-self-center">
-      <img class="img-wh-auto" src="/img/image03.png">
+      <img class="img-wh-auto" src="<?php echo $base; ?>/img/image03.png">
     </div>
 
   </div>

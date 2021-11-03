@@ -110,6 +110,7 @@ a {
   border-color: $colour-secondary !important;
 }
 
+.form-control,
 .border-input {
   border-color: $colour-border-input !important;
 }
@@ -138,7 +139,9 @@ a {
 }
 
 .bg-hover-active {
-  &:hover {
+  &:hover,
+  &:focus,
+  &:active {
     background-color: $colour-bg-active !important;
   }
 }

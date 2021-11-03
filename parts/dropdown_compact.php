@@ -3,13 +3,13 @@
 <div class="position-relative d-inline-block">
   <div class="position-absolute w-100 h-100 xy-0 z-0 border bg-input rounded d-flex align-items-center">
     <div class="px-1">
-      <?php if ($cdata['svg']): ?><img class="wh-coin" src="/img/<?php echo $cdata['svg']; ?>"><?php endif; ?>
+      <?php if ($cdata['svg']): ?><img class="wh-coin" src="<?php echo $base; ?>/img/<?php echo $cdata['svg']; ?>"><?php endif; ?>
     </div>
     <div class="flex-grow-1 size-dec text-truncate">
       <span><!-- replace label with selected value --><?php echo $cdata['label']; ?></span>
     </div>
     <div class="px-1">
-      <img class="wh-caret-dropdown" src="/img/caret_dropdown.svg">
+      <img class="wh-caret-dropdown" src="<?php echo $base; ?>/img/caret_dropdown.svg">
     </div>
   </div>
   <select class="opacity-0 px-2 position-relative w-auto z-1 cursor-pointer">
