@@ -56,10 +56,10 @@
           <div class="px-4 px-md-2">
             <div class="d-md-flex align-items-center justify-content-between mx-n3 mx-md-n4">
               <div class="px-3 px-md-4 my-2 my-md-0">
-                <a href="<?php echo "login" . (strlen ($base) > 0 ? ".html" : ".php"); ?>">login</a>
+                <a href="login.<?php echo (strlen ($base) > 0 ? "html" : "php"); ?>">login</a>
               </div>
               <div class="px-3 px-md-4 my-2 my-md-0">
-                <a class="btn btn-theme rounded-pill px-4" href="">Sign Up</a>
+                <a class="btn btn-theme rounded-pill px-4" href="signup.<?php echo (strlen ($base) > 0 ? "html" : "php"); ?>">Sign Up</a>
               </div>
             </div>
           </div>
