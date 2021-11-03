@@ -1,13 +1,13 @@
 
 <!-- custom dropdown underline: -->
-<div class="position-relative d-inline-block">
+<div class="position-relative d-inline-block<?php if (isset ($cdata['classname_label'])) echo " " . $cdata['classname_label']; ?>">
   <div class="position-absolute w-100 h-100 xy-0 z-0 input-border-bottom d-flex align-items-center">
     <?php if ($cdata['svg']): ?>
     <div class="px-2">
       <img class="wh-coin" src="/img/<?php echo $cdata['svg']; ?>">
     </div>
     <?php endif; ?>
-    <div class="flex-grow-1 size-dec text-truncate">
+    <div class="flex-grow-1 text-truncate">
       <span><!-- replace label with selected value --><?php echo $cdata['label']; ?></span>
     </div>
   </div>

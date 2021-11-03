@@ -18,15 +18,16 @@
 
             <div class="mb-5">
               <div><span class="text-muted">You have</span></div>
-              <div class="d-flex mx-n3">
+              <div class="d-flex align-items-end mx-n3">
                 <div class="px-3 flex-grow-1">
-                  <input class="input-border-bottom py-2 w-100" value="10000">
+                  <input class="input-border-bottom py-2 w-100 size-h6" value="10000">
                 </div>
                 <div class="px-3 flex-shrink-0 flex-basis-025">
                   <?php 
 $cdata = [
   'label' => "MYR",
   'options' => [ "MYR", "USD", "SGD", "JPY", "AUD", "GBP", "HKD", ],
+  'classname_label' => "size-h6",
 ];
 include ('./parts/dropdown_underline.php');
                   ?>
@@ -36,15 +37,16 @@ include ('./parts/dropdown_underline.php');
 
             <div class="mb-5">
               <div><span class="text-muted">You get</span></div>
-              <div class="d-flex mx-n3">
+              <div class="d-flex align-items-end mx-n3">
                 <div class="px-3 flex-grow-1">
-                  <input class="input-border-bottom py-2 w-100" value="0.36">
+                  <input class="input-border-bottom py-2 w-100 size-h6" value="0.36">
                 </div>
                 <div class="px-3 flex-shrink-0 flex-basis-025">
                   <?php 
 $cdata = [
   'label' => "BTC",
   'options' => [ "BTC", "ETH", "USDT", "BCH", "LTC", "XRP", "BNB", ],
+  'classname_label' => "size-h6",
 ];
 include ('./parts/dropdown_underline.php');
                   ?>
