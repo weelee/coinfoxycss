@@ -1,12 +1,10 @@
 <!-- tab nav: -->
-<div class="d-inline-flex mx-n3">
-  <div class="px-3">
-    <!-- active -->
-    <h5 class="cursor-pointer my-0 pb-1 text-secondary border-bottom border-secondary border-width-md"><?php echo $datab['active']; ?></h5>
+<div class="d-inline-flex mx-n3 mx-md-n4">
+  <?php foreach ($datab as $key => $tab): ?>
+  <div class="px-3 px-md-4">
+    <!-- <?php echo isset ($tab['active']) ? "active" : "inactive" ?> -->
+    <span class="cursor-pointer my-0 pb-1 <?php if (isset ($tab['classname'])) { echo $tab['classname']; } ?> <?php if (isset ($tab['active']) && $tab['active']) { echo "text-secondary border-bottom border-secondary border-width-md"; } else if (isset ($tab['classname'])) { echo $tab['classname']; } else { echo  "text-muted font-weight-normal"; } ?>"><?php echo $tab['label']; ?></span>
   </div>
-  <div class="px-3">
-    <!-- inactive -->
-    <h5 class="cursor-pointer my-0 pb-1 text-inactive"><?php echo $datab['inactive']; ?></h5>
-  </div>
+  <?php endforeach; ?>
 </div>
-<!-- tab nav: -->
+<!-- /tab nav -->

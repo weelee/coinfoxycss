@@ -7,8 +7,16 @@
       <div class="flex-shrink-0 px-3 mb-4 mb-sm-0">
         <?php 
 $datab = [
-  'active' => "Buying Bitcoin",
-  'inactive' => "Selling Bitcoin",
+  0 => [
+    'label' => "Buying Bitcoin",
+    'classname' => "h5",
+    'active' => true,
+  ],
+  1 => [
+    'label' => "Selling Bitcoin",
+    'classname' => "h5 text-inactive",
+    'active' => false,
+  ],
 ];
 include ('./parts/tab_nav.php');
         ?>

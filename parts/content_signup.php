@@ -1,4 +1,4 @@
-<!--------- login content: --------->
+<!--------- signup content: --------->
 <div class="position-relative mb-7">
   <div class="d-grid grid-improve">
 
@@ -21,7 +21,7 @@
           </div>
 
           <div class="my-5">
-            <!-- login form: -->
+            <!-- signup form: -->
             <form method="post" action="">
 
               <div class="mb-4">
@@ -89,7 +89,7 @@ include ('./parts/checkbox.php');
               </div>
 
             </form>
-            <!-- /login form -->
+            <!-- /signup form -->
           </div>
 
         </div>
@@ -105,4 +105,4 @@ include ('./parts/checkbox.php');
 
   </div>
 </div>
-<!--------- /login content --------->
+<!--------- /signup content --------->

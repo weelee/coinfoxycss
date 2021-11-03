@@ -77,6 +77,10 @@ strong {
   font-size: $size-dec;
 }
 
+.size-xs {
+  font-size: $size-xs;
+}
+
 .text-truncate {
   white-space: nowrap;
   overflow: hidden;
