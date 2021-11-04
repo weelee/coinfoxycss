@@ -24,7 +24,9 @@
   </div>
 
   <div class="my-2">
-    <span class="size-dec text-inactive">(chart)</span>
+    <div class="wh-chart chart-sm">
+      <span class="size-dec text-inactive">(chart)</span>
+    </div>
   </div>
 </div>
 <!-- /volume card -->

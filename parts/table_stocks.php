@@ -46,7 +46,7 @@ function datarow ($data, $base) {
   </td>
   <td></td>
   <td>
-    <div id="chart-line-<?php echo $data['id']; ?>"></div>
+    <div id="chart-line-<?php echo $data['id']; ?>" class="wh-chart chart-xs"></div>
   </td>
   <td>
     <?php flex_btn (); ?>

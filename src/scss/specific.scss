@@ -376,7 +376,7 @@ $gradient-curr: linear-gradient(90deg, #18DD96 0%, rgba(24, 221, 150, 0) 100%);
   }
 
   @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
-    grid-template-columns: 70% 30%;
+    grid-template-columns: 72.5% 27.5%;
     grid-template-rows: min-content auto min-content;
     grid-template-areas: "trans port";
   }
@@ -423,5 +423,22 @@ $gradient-curr: linear-gradient(90deg, #18DD96 0%, rgba(24, 221, 150, 0) 100%);
       "value"
       "activity"
     ;
+  }
+}
+
+.wh-chart {
+  &.chart-lg {
+    // height: 13.8vw;
+    min-height: 12.5rem;
+  }
+
+  &.chart-sm {
+    // height: 5vw;
+    min-height: 4.375rem;
+  }
+
+  &.chart-xs {
+    // height: 1.4vw;
+    min-height: 2rem;
   }
 }

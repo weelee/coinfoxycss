@@ -2887,7 +2887,7 @@ a {
     grid-area: port; }
   @media (min-width: 992px) {
     .grid-dashboard {
-      grid-template-columns: 70% 30%;
+      grid-template-columns: 72.5% 27.5%;
       grid-template-rows: min-content auto min-content;
       grid-template-areas: "trans port"; } }
   @media (min-width: 1200px) {
@@ -2912,6 +2912,15 @@ a {
     .grid-port {
       grid-template-columns: 100%;
       grid-template-areas: "profile" "value" "activity"; } }
+
+.wh-chart.chart-lg {
+  min-height: 12.5rem; }
+
+.wh-chart.chart-sm {
+  min-height: 4.375rem; }
+
+.wh-chart.chart-xs {
+  min-height: 2rem; }
 
 .bg-size-cover {
   background-size: cover; }
