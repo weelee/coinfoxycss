@@ -44,17 +44,7 @@ include ('./parts/tab_nav.php');
           <div class="d-none d-sm-block flex-grow-1"><!-- spacer --></div>
 
           <div class="px-3 px-md-4 mb-4 mb-sm-0 flex-shrink-0 text-center">
-            <div class="d-inline-flex align-items-center">
-              <div class="px-3">
-                <div 
-                  class="wh-img-profile rounded-circle bg-repeat-none bg-size-cover"
-                  style="background-image:url('<?php echo $base; ?>/img/sample-profile-pic.png');"
-                ></div>
-              </div>
-              <div class="px-3">
-                <span class="text-muted">Louglas Dim</span>
-              </div>
-            </div>
+            <?php include ('./parts/userprofile.php'); ?>
           </div>
         </div>
 
