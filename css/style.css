@@ -127,6 +127,14 @@ body {
 .bg-dark {
   background-color: #595959 !important; }
 
+.btn-outline-muted {
+  background-color: transparent;
+  border-color: #979797;
+  color: #979797; }
+  .btn-outline-muted:hover, .btn-outline-muted:active {
+    background-color: #979797;
+    color: #fff; }
+
 .text-secondary {
   color: #23CACA !important; }
 
@@ -157,6 +165,14 @@ a {
   background-color: #3DD224 !important;
   border-color: #3DD224; }
 
+.btn-outline-success {
+  background-color: transparent;
+  border-color: #3DD224;
+  color: #3DD224; }
+  .btn-outline-success:hover, .btn-outline-success:active {
+    background-color: #3DD224;
+    color: #fff; }
+
 .text-warning {
   color: #F29D1E !important; }
 
@@ -172,6 +188,14 @@ a {
 .btn-danger {
   background-color: #FF7474 !important;
   border-color: #FF7474; }
+
+.btn-outline-danger {
+  background-color: transparent;
+  border-color: #FF7474;
+  color: #FF7474; }
+  .btn-outline-danger:hover, .btn-outline-danger:active {
+    background-color: #FF7474;
+    color: #fff; }
 
 .btn-primary {
   background-color: #18DD96 !important;

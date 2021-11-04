@@ -7,13 +7,13 @@
     ],
     1 => [
       'label' => "Pending",
+      'active' => true,
     ],
     2 => [
       'label' => "Cancelled",
     ],
     3 => [
       'label' => "Advertisement",
-      'active' => true,
     ],
   ];
 include ('./parts/tab_nav.php');
@@ -21,7 +21,7 @@ include ('./parts/tab_nav.php');
   </div>
 </div>
 
-<div class="p-2 p-sm-3 p-md-4 bg-white rounded">
+<div class="p-2 p-sm-3 p-md-4 bg-white rounded mb-3">
 
   <table class="w-100 border-0">
     <tbody>

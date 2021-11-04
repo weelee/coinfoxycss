@@ -44,6 +44,18 @@ body {
   background-color: $colour-dark !important;
 }
 
+.btn-outline-muted {
+  background-color: transparent;
+  border-color: $colour-muted;
+  color: $colour-muted;
+
+  &:hover,
+  &:active {
+    background-color: $colour-muted;
+    color: #fff;
+  }
+}
+
 .text-secondary {
   color: $colour-secondary !important;
 }
@@ -85,6 +97,18 @@ a {
   border-color: $colour-success;
 }
 
+.btn-outline-success {
+  background-color: transparent;
+  border-color: $colour-success;
+  color: $colour-success;
+
+  &:hover,
+  &:active {
+    background-color: $colour-success;
+    color: #fff;
+  }
+}
+
 .text-warning {
   color: $colour-warning !important;
 }
@@ -104,6 +128,18 @@ a {
 .btn-danger {
   background-color: $colour-danger !important;
   border-color: $colour-danger;
+}
+
+.btn-outline-danger {
+  background-color: transparent;
+  border-color: $colour-danger;
+  color: $colour-danger;
+
+  &:hover,
+  &:active {
+    background-color: $colour-danger;
+    color: #fff;
+  }
 }
 
 .btn-primary {
