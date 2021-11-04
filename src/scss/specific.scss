@@ -214,11 +214,16 @@ $gradient-curr: linear-gradient(90deg, #18DD96 0%, rgba(24, 221, 150, 0) 100%);
 
 .grid-improve {
   grid-template-columns: 100%;
-  grid-template-rows: auto 100vw;
+  grid-template-rows: 100vw auto auto;
   grid-template-areas:
-    "writeup"
     "banner"
+    "title"
+    "writeup"
   ;
+
+  .area-title {
+    grid-area: title;
+  }
 
   .area-content {
     grid-area: writeup;
@@ -228,10 +233,20 @@ $gradient-curr: linear-gradient(90deg, #18DD96 0%, rgba(24, 221, 150, 0) 100%);
     grid-area: banner;
   }
 
-  @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
+  @media (min-width:#{map-get($grid-breakpoints, 'sm')}) {
     grid-template-columns: 50% 50%;
     grid-template-rows: auto;
-    grid-template-areas: "banner writeup";
+    grid-template-areas: 
+      "banner title"
+      "writeup writeup"
+    ;
+  }
+
+  @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
+    grid-template-areas: 
+      "banner title"
+      "banner writeup"
+    ;
   }
 }
 
@@ -363,8 +378,8 @@ $gradient-curr: linear-gradient(90deg, #18DD96 0%, rgba(24, 221, 150, 0) 100%);
   grid-template-columns: 100%;
   grid-template-rows: auto;
   grid-template-areas: 
-    "port"
     "trans"
+    "port"
   ;
 
   .area-trans {

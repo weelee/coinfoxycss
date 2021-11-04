@@ -46,7 +46,7 @@ include ('./parts/dropdown.php');
       </div>
     </div>
 
-    <div class="mb-5">
+    <div class="mb-4 mb-md-5">
       <?php include ('./parts/item_ad.php'); ?>
 
       <?php include ('./parts/item_ad.php'); ?>
@@ -59,11 +59,11 @@ include ('./parts/dropdown.php');
     </div>
 
     <div class="d-sm-flex align-items-center mx-n2">
-      <div class="px-2 mb-3 mb-sm-0">
+      <div class="px-2 mb-5 mb-sm-0 text-center text-sm-left">
         <button class="btn btn-lg btn-theme rounded-pill px-4">Create Your Ad</button>
       </div>
       <div class="flex-grow-1"><!-- spacer --></div>
-      <div class="px-2 mb-3 mb-sm-0">
+      <div class="px-2 text-center">
         <?php include ('./parts/pagination.php'); ?>
       </div>
     </div>

@@ -22,7 +22,7 @@
 
           <div class="my-5">
             <!-- login form: -->
-            <form method="post" action="">
+            <form method="post" action="dashboard.<?php echo (strlen ($base) > 0 ? "html" : "php"); ?>">
 
               <div class="mb-4">
                 <input type="text" class="form-control input-lg shadow-0 size-h6 h-auto bg-hover-active" placeholder="Username">

@@ -1,10 +1,10 @@
 <!--------- calculator: --------->
-<div class="position-relative mb-7">
+<div class="position-relative mb-5 mb-sm-7">
   <div class="container">
-    <div class="d-md-flex mx-n3 align-items-center">
+    <div class="d-sm-flex mx-n3 align-items-center">
 
-      <div class="px-3 flex-basis-md-040 text-center text-md-left">
-        <div class="mb-5">
+      <div class="px-3 flex-basis-sm-050 text-center text-sm-left mb-5 mb-sm-0">
+        <div class="mb-4 mb-sm-5">
           <h2 class="text-secondary">CoinFoxy Currency Calculator</h2>
           <p class="text-muted">CoinFoxy provides the best and secure platform to convert your crypto.</p>
         </div>
@@ -12,7 +12,7 @@
         <p><button class="btn btn-lg px-4 btn-theme rounded-pill">Trade Now</button></p>
       </div>
 
-      <div class="px-3 flex-grow-1">
+      <div class="px-3 flex-grow-1 mb-5 mb-sm-0">
         <div class="d-flex align-items-center ml-md-5 mx-n3">
           <div class="px-3 flex-grow-1">
 

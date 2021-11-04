@@ -1,5 +1,5 @@
 <!-- pagination: -->
-<div class="d-flex align-items-center mx-n2">
+<div class="d-inline-flex align-items-center mx-n2">
   <div class="px-2">
     <ul class="list-inline text-inactive my-0 bg-active">
       <li>

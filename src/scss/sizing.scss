@@ -36,6 +36,13 @@
   max-width: 50%;
 }
 
+.flex-basis-sm-050 {
+  @media (min-width:#{map-get($grid-breakpoints, 'sm')}) {
+    flex-basis: 50%;
+    max-width: 50%;
+  }
+}
+
 .flex-basis-040 {
   flex-basis: 40%;
   max-width: 40%;

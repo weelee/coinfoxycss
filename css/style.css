@@ -2598,6 +2598,11 @@ a {
   flex-basis: 50%;
   max-width: 50%; }
 
+@media (min-width: 768px) {
+  .flex-basis-sm-050 {
+    flex-basis: 50%;
+    max-width: 50%; } }
+
 .flex-basis-040 {
   flex-basis: 40%;
   max-width: 40%; }
@@ -2807,17 +2812,22 @@ a {
 
 .grid-improve {
   grid-template-columns: 100%;
-  grid-template-rows: auto 100vw;
-  grid-template-areas: "writeup" "banner"; }
+  grid-template-rows: 100vw auto auto;
+  grid-template-areas: "banner" "title" "writeup"; }
+  .grid-improve .area-title {
+    grid-area: title; }
   .grid-improve .area-content {
     grid-area: writeup; }
   .grid-improve .area-image {
     grid-area: banner; }
-  @media (min-width: 992px) {
+  @media (min-width: 768px) {
     .grid-improve {
       grid-template-columns: 50% 50%;
       grid-template-rows: auto;
-      grid-template-areas: "banner writeup"; } }
+      grid-template-areas: "banner title" "writeup writeup"; } }
+  @media (min-width: 992px) {
+    .grid-improve {
+      grid-template-areas: "banner title" "banner writeup"; } }
 
 .wh-emblem {
   width: 4rem;
@@ -2904,7 +2914,7 @@ a {
 .grid-dashboard {
   grid-template-columns: 100%;
   grid-template-rows: auto;
-  grid-template-areas: "port" "trans"; }
+  grid-template-areas: "trans" "port"; }
   .grid-dashboard .area-trans {
     grid-area: trans; }
   .grid-dashboard .area-port {
@@ -3083,3 +3093,7 @@ a {
 
 .cursor-pointer {
   cursor: pointer; }
+
+.container {
+  padding-right: 1rem;
+  padding-left: 1rem; }
