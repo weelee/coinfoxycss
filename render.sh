@@ -11,6 +11,7 @@ php login.php > login.html
 php signup.php > signup.html
 php dashboard.php > dashboard.html
 php accountsecurity.php > accountsecurity.html
+php trades.php > trades.html
 
 cp *.html ./dump/.
 cp -R css js img ./dump

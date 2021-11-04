@@ -1,4 +1,4 @@
-<div class="p-2 p-sm-3 p-md-4 p-md-5 bg-white rounded h-100">
+<div class="p-2 p-sm-3 p-md-4 p-md-5 bg-white rounded">
 
   <table class="w-100 border-0">
     <tbody>
