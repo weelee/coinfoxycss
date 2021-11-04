@@ -45,7 +45,7 @@ h3, .h3 {
 h4, .h4 {
   font-size: 1.5rem !important; }
 
-h5, .h5 {
+h5, .h5, .size-h5 {
   font-size: 1.3125rem !important; }
 
 h6, .h6, .size-h6 {
@@ -121,6 +121,12 @@ body {
 .bg-light {
   background-color: #F1F1F1 !important; }
 
+.text-dark {
+  color: #595959 !important; }
+
+.bg-dark {
+  background-color: #595959 !important; }
+
 .text-secondary {
   color: #23CACA !important; }
 
@@ -154,8 +160,14 @@ a {
 .text-warning {
   color: #F29D1E !important; }
 
+.bg-warning {
+  background-color: #F29D1E !important; }
+
 .text-danger {
   color: #FF7474 !important; }
+
+.bg-danger {
+  background-color: #FF7474 !important; }
 
 .btn-danger {
   background-color: #FF7474 !important;
@@ -200,6 +212,9 @@ a {
 
 .bg-item {
   background-color: #FCFCFC; }
+
+.has-text-active .active {
+  color: #18DD96; }
 
 .bg-active .active, .bg-active.active {
   background-color: #C6FFEB !important; }
@@ -2556,14 +2571,31 @@ a {
     width: calc((1200px - (1rem * 2)) / 2); } }
 
 .flex-basis-050 {
-  flex-basis: 50%; }
+  flex-basis: 50%;
+  max-width: 50%; }
+
+.flex-basis-040 {
+  flex-basis: 40%;
+  max-width: 40%; }
 
 .flex-basis-025 {
-  flex-basis: 25%; }
+  flex-basis: 25%;
+  max-width: 25%; }
 
 @media (min-width: 992px) {
   .flex-basis-md-040 {
-    flex-basis: 40%; } }
+    flex-basis: 40%;
+    max-width: 40%; } }
+
+@media (min-width: 768px) {
+  .flex-basis-sm-033 {
+    flex-basis: 33.333%;
+    max-width: 33.333%; } }
+
+@media (min-width: 992px) {
+  .flex-basis-md-033 {
+    flex-basis: 33.333%;
+    max-width: 33.333%; } }
 
 .rounded-xs {
   border-radius: 0.125rem; }
@@ -2590,6 +2622,11 @@ a {
   border-style: solid;
   border-width: 1px;
   border-color: #EFEFEF; }
+
+.border-right {
+  border-right-style: solid;
+  border-right-width: 1px;
+  border-right-color: #EFEFEF; }
 
 .border-bottom {
   border-bottom-style: solid;
@@ -2675,6 +2712,10 @@ a {
 @media (min-width: 992px) {
   .max-w-hero-text {
     max-width: 65%; } }
+
+.wh-icon-activity {
+  width: 1.5rem;
+  height: 1.5rem; }
 
 .wh-coin {
   width: 1.75rem;
@@ -2839,19 +2880,38 @@ a {
 .grid-dashboard {
   grid-template-columns: 100%;
   grid-template-rows: auto;
-  grid-template-areas: "trans" "stat" "vol" "port"; }
+  grid-template-areas: "port" "trans"; }
   .grid-dashboard .area-trans {
     grid-area: trans; }
-  .grid-dashboard .area-stat {
-    grid-area: stat; }
-  .grid-dashboard .area-vol {
-    grid-area: vol; }
   .grid-dashboard .area-port {
     grid-area: port; }
   @media (min-width: 992px) {
     .grid-dashboard {
-      grid-template-columns: 75% 25%;
-      grid-template-areas: "trans port" "stat port" "vol port"; } }
+      grid-template-columns: 70% 30%;
+      grid-template-rows: min-content auto min-content;
+      grid-template-areas: "trans port"; } }
+  @media (min-width: 1200px) {
+    .grid-dashboard {
+      grid-template-columns: 75% 25%; } }
+
+.grid-port {
+  grid-template-columns: 100%;
+  grid-template-rows: auto;
+  grid-template-areas: "profile" "value" "activity"; }
+  .grid-port .area-profile {
+    grid-area: profile; }
+  .grid-port .area-value {
+    grid-area: value; }
+  .grid-port .area-activity {
+    grid-area: activity; }
+  @media (min-width: 768px) {
+    .grid-port {
+      grid-template-columns: 45% 10% 45%;
+      grid-template-areas: "profile . activity" "value . activity"; } }
+  @media (min-width: 992px) {
+    .grid-port {
+      grid-template-columns: 100%;
+      grid-template-areas: "profile" "value" "activity"; } }
 
 .bg-size-cover {
   background-size: cover; }

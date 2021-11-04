@@ -105,22 +105,22 @@
         <div class="d-sm-flex align-items-center mx-n3 mb-4">
           <div class="px-3 mb-4 mb-sm-0 flex-shrink-0">
             <!-- tab nav: -->
-<div class="d-inline-flex mx-n3 mx-md-n4">
-    <div class="px-3 px-md-4">
+<div class="d-inline-flex flex-wrap mx-n3 mx-md-n4">
+    <div class="px-2 px-sm-3 px-md-4">
     <!-- active -->
-    <span class="cursor-pointer my-0 pb-1  text-secondary border-bottom border-secondary border-width-md">Dashboard</span>
+    <div class="cursor-pointer mb-3 mb-sm-0 pb-1  text-secondary border-bottom border-secondary border-width-md">Dashboard</div>
   </div>
-    <div class="px-3 px-md-4">
+    <div class="px-2 px-sm-3 px-md-4">
     <!-- inactive -->
-    <span class="cursor-pointer my-0 pb-1  text-muted font-weight-normal">Account & Security</span>
+    <div class="cursor-pointer mb-3 mb-sm-0 pb-1  text-muted font-weight-normal">Account & Security</div>
   </div>
-    <div class="px-3 px-md-4">
+    <div class="px-2 px-sm-3 px-md-4">
     <!-- inactive -->
-    <span class="cursor-pointer my-0 pb-1  text-muted font-weight-normal">Trades</span>
+    <div class="cursor-pointer mb-3 mb-sm-0 pb-1  text-muted font-weight-normal">Trades</div>
   </div>
-    <div class="px-3 px-md-4">
+    <div class="px-2 px-sm-3 px-md-4">
     <!-- inactive -->
-    <span class="cursor-pointer my-0 pb-1  text-muted font-weight-normal">Wallet</span>
+    <div class="cursor-pointer mb-3 mb-sm-0 pb-1  text-muted font-weight-normal">Wallet</div>
   </div>
   </div>
 <!-- /tab nav -->
@@ -143,13 +143,17 @@
           </div>
         </div>
 
-        <div class="mb-4 d-grid grid-dashboard mx-n3">
+        <div class="mb-4 d-grid grid-dashboard mx-n2">
 
-          <div class="area-trans py-2 px-3">
-            <div class="d-sm-flex mx-n2">
+          <div class="area-trans p-2">
+            <div class="d-flex flex-column h-100">
 
-              <div class="p-2 mb-2 mb-sm-0">
-                <!-- transaction card: -->
+              <div class="flex-shrink-0">
+                <!-- transaction time: -->
+                <div class="d-sm-flex mx-n2 mb-4">
+
+                  <div class="px-2 mb-3 mb-sm-0 flex-basis-sm-033">
+                    <!-- transaction card: -->
 <div class="py-4 px-3 bg-white rounded">
   <div class="d-flex align-items-center mx-n2">
     <div class="px-2 flex-shrink-0">
@@ -165,10 +169,10 @@
   </div>
 </div>
 <!-- /transaction card -->
-              </div>
+                  </div>
 
-              <div class="p-2 mb-2 mb-sm-0">
-                <!-- transaction card: -->
+                  <div class="px-2 mb-3 mb-sm-0 flex-basis-sm-033">
+                    <!-- transaction card: -->
 <div class="py-4 px-3 bg-white rounded">
   <div class="d-flex align-items-center mx-n2">
     <div class="px-2 flex-shrink-0">
@@ -184,10 +188,10 @@
   </div>
 </div>
 <!-- /transaction card -->
-              </div>
+                  </div>
 
-              <div class="p-2 mb-2 mb-sm-0">
-                <!-- transaction card: -->
+                  <div class="px-2 mb-3 mb-sm-0 flex-basis-sm-033">
+                    <!-- transaction card: -->
 <div class="py-4 px-3 bg-white rounded">
   <div class="d-flex align-items-center mx-n2">
     <div class="px-2 flex-shrink-0">
@@ -203,23 +207,380 @@
   </div>
 </div>
 <!-- /transaction card -->
+                  </div>
+
+                </div>
+                <!-- /transaction time -->
+              </div>
+
+              <div class="flex-grow-1 mb-4">
+                <div class="d-flex flex-column h-100">
+                  <div class="flex-shrink-0 mb-3">
+                    <div class="font-weight-medium text-muted">Transactions Statistics</div>
+                  </div>
+                  <div class="flex-grow-1">
+                    <div class="p-3 p-sm-4 bg-white rounded h-100">
+                      <div class="d-sm-flex align-items-center mx-n3">
+                        <div class="px-3 flex-shrink-0">
+                          <span class="size-h5 text-dark font-weight-medium">USD 999,999.99</span>
+                        </div>
+                        <div class="flex-grow-1"></div>
+                        <div class="px-3 flex-shrink-0">
+                          <ul class="list-inline my-0 size-dec text-muted has-text-active">
+                            <li>
+                              <span>1H</span>
+                            </li>
+                            <li>
+                              <span>24H</span>
+                            </li>
+                            <li>
+                              <span>1W</span>
+                            </li>
+                            <li class="active">
+                              <span>1M</span>
+                            </li>
+                            <li>
+                              <span>1Y</span>
+                            </li>
+                            <li>
+                              <span>All</span>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex-shrink-0">
+                <div class="font-weight-medium text-muted">Volume Transactions</div>
+                
+                <div class="d-sm-flex flex-wrap mx-n2">
+
+                  <div class="mt-3 px-2 flex-basis-sm-033">
+                    <!-- volume card: -->
+<div class="p-3 bg-white rounded">
+  <div class="d-flex align-items-center mx-n3 my-2">
+    <div class="px-3 flex-shrink-0">
+      <img class="wh-icon-btn" src="./img/btc.svg">
+    </div>
+    <div class="px-3 flex-grow-1">
+      <div class="font-weight-medium size-dec">Bitcoin</div>
+    </div>
+    <div class="px-3 flex-shrink-0 size-h6">
+      <span class="text-muted size-sm bg-light p-1 rounded">24h</span>
+    </div>
+  </div>
+
+  <div class="d-flex align-items-center mx-n2 my-2">
+    <div class="px-2 flex-shrink-0">
+      <span class="size-sm font-weight-medium">987,654.32 MYR</span>
+    </div>
+    <div class="flex-grow-1"><!-- spacer --></div>
+    <div class="px-2 flex-shrink-0">
+      <span class="text-muted size-sm">+1.23%</span>
+      <img class="wh-caret" src="./img/caret_up.svg">    </div>
+  </div>
+
+  <div class="my-2">
+    <span class="size-dec text-inactive">(chart)</span>
+  </div>
+</div>
+<!-- /volume card -->
+                  </div>
+
+                  <div class="mt-3 px-2 flex-basis-sm-033">
+                    <!-- volume card: -->
+<div class="p-3 bg-white rounded">
+  <div class="d-flex align-items-center mx-n3 my-2">
+    <div class="px-3 flex-shrink-0">
+      <img class="wh-icon-btn" src="./img/eth.svg">
+    </div>
+    <div class="px-3 flex-grow-1">
+      <div class="font-weight-medium size-dec">Etherium</div>
+    </div>
+    <div class="px-3 flex-shrink-0 size-h6">
+      <span class="text-muted size-sm bg-light p-1 rounded">24h</span>
+    </div>
+  </div>
+
+  <div class="d-flex align-items-center mx-n2 my-2">
+    <div class="px-2 flex-shrink-0">
+      <span class="size-sm font-weight-medium">12,345.67 MYR</span>
+    </div>
+    <div class="flex-grow-1"><!-- spacer --></div>
+    <div class="px-2 flex-shrink-0">
+      <span class="text-muted size-sm">-0.98%</span>
+      <img class="wh-caret" src="./img/caret_down.svg">    </div>
+  </div>
+
+  <div class="my-2">
+    <span class="size-dec text-inactive">(chart)</span>
+  </div>
+</div>
+<!-- /volume card -->
+                  </div>
+
+                  <div class="mt-3 px-2 flex-basis-sm-033">
+                    <!-- volume card: -->
+<div class="p-3 bg-white rounded">
+  <div class="d-flex align-items-center mx-n3 my-2">
+    <div class="px-3 flex-shrink-0">
+      <img class="wh-icon-btn" src="./img/usdt.svg">
+    </div>
+    <div class="px-3 flex-grow-1">
+      <div class="font-weight-medium size-dec">Teather</div>
+    </div>
+    <div class="px-3 flex-shrink-0 size-h6">
+      <span class="text-muted size-sm bg-light p-1 rounded">24h</span>
+    </div>
+  </div>
+
+  <div class="d-flex align-items-center mx-n2 my-2">
+    <div class="px-2 flex-shrink-0">
+      <span class="size-sm font-weight-medium">999,999.99 MYR</span>
+    </div>
+    <div class="flex-grow-1"><!-- spacer --></div>
+    <div class="px-2 flex-shrink-0">
+      <span class="text-muted size-sm">+9.99%</span>
+      <img class="wh-caret" src="./img/caret_up.svg">    </div>
+  </div>
+
+  <div class="my-2">
+    <span class="size-dec text-inactive">(chart)</span>
+  </div>
+</div>
+<!-- /volume card -->
+                  </div>
+
+                  <div class="mt-3 px-2 flex-basis-sm-033">
+                    <!-- volume card: -->
+<div class="p-3 bg-white rounded">
+  <div class="d-flex align-items-center mx-n3 my-2">
+    <div class="px-3 flex-shrink-0">
+      <img class="wh-icon-btn" src="./img/ltc.svg">
+    </div>
+    <div class="px-3 flex-grow-1">
+      <div class="font-weight-medium size-dec">Litecoin</div>
+    </div>
+    <div class="px-3 flex-shrink-0 size-h6">
+      <span class="text-muted size-sm bg-light p-1 rounded">24h</span>
+    </div>
+  </div>
+
+  <div class="d-flex align-items-center mx-n2 my-2">
+    <div class="px-2 flex-shrink-0">
+      <span class="size-sm font-weight-medium">99.99 MYR</span>
+    </div>
+    <div class="flex-grow-1"><!-- spacer --></div>
+    <div class="px-2 flex-shrink-0">
+      <span class="text-muted size-sm">0.00%</span>
+          </div>
+  </div>
+
+  <div class="my-2">
+    <span class="size-dec text-inactive">(chart)</span>
+  </div>
+</div>
+<!-- /volume card -->
+                  </div>
+
+                </div>
               </div>
 
             </div>
           </div>
 
-          <div class="area-stat py-2 px-3">
-            <div class="p-3 bg-white rounded">
-              chart
+          <div class="area-port p-2">
+            <div class="p-3 bg-white rounded h-100">
+              <div class="d-grid grid-port mx-n3">
+
+                <div class="area-profile px-3">
+                  <div class="">
+                    <p class="font-weight-medium text-dark">My Portfolio</p>
+                    <p class="size-sm text-warning">999% Completion Rate</p>
+                  </div>
+                </div>
+
+                <div class="area-value px-3">
+                  <div class="">
+
+                    <!-- value row: -->
+                    <div class="d-flex mx-n3 align-items-center my-4">
+                      <div class="px-3 flex-basis-040 border-right">
+                        <span class="text-muted">Value</span>
+                      </div>
+                      <div class="px-3 flex-grow-1 text-right">
+                        <h5 class="text-primary">USD 12,345</h5>
+                      </div>
+                    </div>
+                    <!-- /value row -->
+
+                    <!-- crypto row: -->
+                    <div class="d-flex mx-n3 align-items-center my-4">
+                      <div class="px-3 flex-basis-040 border-right">
+                        <img class="wh-coin" src="./img/btc.svg">
+                      </div>
+                      <div class="px-3 flex-grow-1 text-right">
+                        <div class="text-muted"><span>BTC</span></div>
+                        <h5 class="my-0 text-muted font-weight-medium">23,456</h5>
+                      </div>
+                    </div>
+                    <!-- /crypto row -->
+
+                    <!-- crypto row: -->
+                    <div class="d-flex mx-n3 align-items-center my-4">
+                      <div class="px-3 flex-basis-040 border-right">
+                        <img class="wh-coin" src="./img/eth.svg">
+                      </div>
+                      <div class="px-3 flex-grow-1 text-right">
+                        <div class="text-muted"><span>ETH</span></div>
+                        <h5 class="my-0 text-muted font-weight-medium">34,567</h5>
+                      </div>
+                    </div>
+                    <!-- /crypto row -->
+
+                    <!-- crypto row: -->
+                    <div class="d-flex mx-n3 align-items-center my-4">
+                      <div class="px-3 flex-basis-040 border-right">
+                        <img class="wh-coin" src="./img/usdt.svg">
+                      </div>
+                      <div class="px-3 flex-grow-1 text-right">
+                        <div class="text-muted"><span>USDT</span></div>
+                        <h5 class="my-0 text-muted font-weight-medium">45,678</h5>
+                      </div>
+                    </div>
+                    <!-- /crypto row -->
+
+                    <!-- crypto row: -->
+                    <div class="d-flex mx-n3 align-items-center my-4">
+                      <div class="px-3 flex-basis-040 border-right">
+                        <img class="wh-coin" src="./img/ltc.svg">
+                      </div>
+                      <div class="px-3 flex-grow-1 text-right">
+                        <div class="text-muted"><span>LTC</span></div>
+                        <h5 class="my-0 text-muted font-weight-medium">90,123</h5>
+                      </div>
+                    </div>
+                    <!-- /crypto row -->
+
+                  </div>
+                </div>
+
+                <div class="area-activity px-3">
+                  <div class="mt-4 mt-sm-0 mt-md-4">
+                    <p class="font-weight-medium text-dark">Recent Activity</p>
+
+                    <!-- activity row: -->
+                    <div class="mb-4">
+                      <div class="d-flex align-items-center mx-n3 my-1">
+                        <div class="px-3 flex-shrink-0">
+                          <img class="wh-icon-activity" src="./img/icon_activity.svg">
+                        </div>
+                        <div class="px-3 flex-grow-1 text-right">
+                          <span class="text-muted size-xs">Le Anh Tai | 12 July 21 | 11:30 PM</span>
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-center mx-n3 my-1">
+                        <div class="px-3 flex-basis-050 size-sm">
+                          <div class="text-primary">Bought Etherium</div>
+                          <div>
+                            <div class="d-inline-block wh-orb rounded-circle bg-success"></div> <div class="d-inline-block text-muted">Success</div>
+                          </div>
+                        </div>
+                        <div class="px-3 flex-basis-050 text-right size-sm">
+                          <div class="text-primary">+0,00004591 ETH</div>
+                          <div class="text-muted">MYR 1,567.89</div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- /activity row -->
+
+                    <!-- activity row: -->
+                    <div class="mb-4">
+                      <div class="d-flex align-items-center mx-n3 my-1">
+                        <div class="px-3 flex-shrink-0">
+                          <img class="wh-icon-activity" src="./img/icon_activity.svg">
+                        </div>
+                        <div class="px-3 flex-grow-1 text-right">
+                          <span class="text-muted size-xs">Le Anh Tai | 12 July 21 | 11:30 PM</span>
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-center mx-n3 my-1">
+                        <div class="px-3 flex-basis-050 size-sm">
+                          <div class="text-primary">Sold Elerium</div>
+                          <div>
+                            <div class="d-inline-block wh-orb rounded-circle bg-danger"></div> <div class="d-inline-block text-muted">Failure</div>
+                          </div>
+                        </div>
+                        <div class="px-3 flex-basis-050 text-right size-sm">
+                          <div class="text-primary">+0,00004591 ETH</div>
+                          <div class="text-muted">MYR 1,567.89</div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- /activity row -->
+
+                    <!-- activity row: -->
+                    <div class="mb-4">
+                      <div class="d-flex align-items-center mx-n3 my-1">
+                        <div class="px-3 flex-shrink-0">
+                          <img class="wh-icon-activity" src="./img/icon_activity.svg">
+                        </div>
+                        <div class="px-3 flex-grow-1 text-right">
+                          <span class="text-muted size-xs">Le Anh Tai | 12 July 21 | 11:30 PM</span>
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-center mx-n3 my-1">
+                        <div class="px-3 flex-basis-050 size-sm">
+                          <div class="text-primary">Exchanged Bitcoin</div>
+                          <div>
+                            <div class="d-inline-block wh-orb rounded-circle bg-warning"></div> <div class="d-inline-block text-muted">Pending</div>
+                          </div>
+                        </div>
+                        <div class="px-3 flex-basis-050 text-right size-sm">
+                          <div class="text-primary">+0,00004591 ETH</div>
+                          <div class="text-muted">MYR 1,567.89</div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- /activity row -->
+
+                    <!-- activity row: -->
+                    <div class="mb-4">
+                      <div class="d-flex align-items-center mx-n3 my-1">
+                        <div class="px-3 flex-shrink-0">
+                          <img class="wh-icon-activity" src="./img/icon_activity.svg">
+                        </div>
+                        <div class="px-3 flex-grow-1 text-right">
+                          <span class="text-muted size-xs">Le Anh Tai | 12 July 21 | 11:30 PM</span>
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-center mx-n3 my-1">
+                        <div class="px-3 flex-basis-050 size-sm">
+                          <div class="text-primary">Bought Etherium</div>
+                          <div>
+                            <div class="d-inline-block wh-orb rounded-circle bg-success"></div> <div class="d-inline-block text-muted">Success</div>
+                          </div>
+                        </div>
+                        <div class="px-3 flex-basis-050 text-right size-sm">
+                          <div class="text-primary">+0,00004591 ETH</div>
+                          <div class="text-muted">MYR 1,567.89</div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- /activity row -->
+
+                    <div class="text-center">
+                      <a class="size-sm cursor-pointer">View all</a>
+                    </div>
+
+                  </div>
+                </div>
+
+              </div>
             </div>
-          </div>
-
-          <div class="area-vol py-2 px-3">
-            volume transactions
-          </div>
-
-          <div class="area-port py-2 px-3">
-            portfolio
           </div>
 
         </div>

@@ -32,6 +32,12 @@
   border-color: $colour-border-box;
 }
 
+.border-right {
+  border-right-style: solid;
+  border-right-width: 1px;
+  border-right-color: $colour-border-box;
+}
+
 .border-bottom {
   border-bottom-style: solid;
   border-bottom-width: 1px;

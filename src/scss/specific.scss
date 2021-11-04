@@ -120,6 +120,11 @@ $gradient-curr: linear-gradient(90deg, #18DD96 0%, rgba(24, 221, 150, 0) 100%);
   }
 }
 
+.wh-icon-activity {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
 .wh-coin {
   width: 1.75rem;
   height: 1.75rem;
@@ -358,22 +363,12 @@ $gradient-curr: linear-gradient(90deg, #18DD96 0%, rgba(24, 221, 150, 0) 100%);
   grid-template-columns: 100%;
   grid-template-rows: auto;
   grid-template-areas: 
-    "trans"
-    "stat"
-    "vol"
     "port"
+    "trans"
   ;
 
   .area-trans {
     grid-area: trans;
-  }
-
-  .area-stat {
-    grid-area: stat;
-  }
-
-  .area-vol {
-    grid-area: vol;
   }
 
   .area-port {
@@ -381,12 +376,52 @@ $gradient-curr: linear-gradient(90deg, #18DD96 0%, rgba(24, 221, 150, 0) 100%);
   }
 
   @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
+    grid-template-columns: 70% 30%;
+    grid-template-rows: min-content auto min-content;
+    grid-template-areas: "trans port";
+  }
+
+  @media (min-width:#{map-get($grid-breakpoints, 'lg')}) {
     grid-template-columns: 75% 25%;
+  }
+
+}
+
+.grid-port {
+  grid-template-columns: 100%;
+  grid-template-rows: auto;
+  grid-template-areas: 
+    "profile"
+    "value"
+    "activity"
+  ;
+
+  .area-profile {
+    grid-area: profile;
+  }
+
+  .area-value {
+    grid-area: value;
+  }
+
+  .area-activity {
+    grid-area: activity;
+  }
+
+  @media (min-width:#{map-get($grid-breakpoints, 'sm')}) {
+    grid-template-columns: 45% 10% 45%;
     grid-template-areas: 
-      "trans port"
-      "stat port"
-      "vol port"
+      "profile . activity"
+      "value . activity"
     ;
   }
 
+  @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
+    grid-template-columns: 100%;
+    grid-template-areas: 
+      "profile"
+      "value"
+      "activity"
+    ;
+  }
 }

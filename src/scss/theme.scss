@@ -36,6 +36,14 @@ body {
   background-color: $colour-light !important;
 }
 
+.text-dark {
+  color: $colour-dark !important;
+}
+
+.bg-dark {
+  background-color: $colour-dark !important;
+}
+
 .text-secondary {
   color: $colour-secondary !important;
 }
@@ -81,8 +89,16 @@ a {
   color: $colour-warning !important;
 }
 
+.bg-warning {
+  background-color: $colour-warning !important;
+}
+
 .text-danger {
   color: $colour-danger !important;
+}
+
+.bg-danger {
+  background-color: $colour-danger !important; 
 }
 
 .btn-danger {
@@ -152,6 +168,12 @@ a {
 
 .bg-item {
   background-color: $colour-bg-item;
+}
+
+.has-text-active {
+  .active {
+    color: $colour-primary;
+  }
 }
 
 .bg-active {
