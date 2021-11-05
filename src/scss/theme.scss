@@ -125,6 +125,10 @@ a {
   background-color: $colour-danger !important; 
 }
 
+.border-danger {
+  border-color: $colour-danger !important;
+}
+
 .btn-danger {
   background-color: $colour-danger !important;
   border-color: $colour-danger;
@@ -168,7 +172,7 @@ a {
 
 .form-control,
 .border-input {
-  border-color: $colour-border-input !important;
+  border-color: $colour-border-input;
 
   &.check-custom {
     .check-label {

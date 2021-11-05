@@ -441,6 +441,14 @@ $gradient-curr: linear-gradient(90deg, #18DD96 0%, rgba(24, 221, 150, 0) 100%);
   }
 }
 
+.h-step {
+  height: .4375rem;
+}
+
+.w-step {
+  max-width: 40rem;
+}
+
 .wh-chart {
   &.chart-lg {
     // height: 13.8vw;

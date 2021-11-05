@@ -31,6 +31,12 @@
   }
 }
 
+.w-container-sm {
+  @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
+    width: calc((#{map-get($grid-breakpoints, 'sm')} - (#{$spacer} * 2)));
+  }
+}
+
 .flex-basis-050 {
   flex-basis: 50%;
   max-width: 50%;

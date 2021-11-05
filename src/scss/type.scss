@@ -97,6 +97,11 @@ strong {
   }
 }
 
+.text-sm-right {
+  @media (min-width:#{map-get($grid-breakpoints, 'sm')}) {
+    text-align: right;
+  }
+}
 
 .text-md-left {
   @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
