@@ -12,7 +12,7 @@
       <img class="wh-caret-dropdown" src="<?php echo $base; ?>/img/caret_dropdown.svg">
     </div>
   </div>
-  <select class="opacity-0 px-2 position-relative w-auto z-1 cursor-pointer">
+  <select id="<?php echo (isset ($cdata['id'])) ? $cdata['id'] : ""; ?>" class="opacity-0 px-2 position-relative w-auto z-1 cursor-pointer">
     <?php 
       foreach ($cdata['options'] as $option):
     ?>

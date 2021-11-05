@@ -8,9 +8,10 @@
 
 ls *.php | while read line;
 do
+  echo $line;
   IFS='.' read -ra array <<< "$line"
   php $line > ${array[0]}.html
 done
 
-cp *.html ./dump/.
+mv *.html ./dump/.
 cp -R css js img ./dump

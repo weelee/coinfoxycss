@@ -170,11 +170,17 @@ a {
   border-color: $colour-secondary !important;
 }
 
+.border-input {
+  border-color: $colour-border-input !important;
+}
+
 .form-control,
 .border-input {
   border-color: $colour-border-input;
+  color: $colour-dark;
 
   &.check-custom {
+
     .check-label {
       &::before {
         border-color: $colour-border-input;

@@ -3,14 +3,7 @@
   <div class="d-grid align-items-center grid-navbar py-2 py-sm-3 py-md-4 mx-n2">
     
     <div class="area-brand px-2">
-      <div class="d-flex align-items-center mx-n1">
-        <div class="px-1">
-          <img class="wh-logo" src="<?php echo $base; ?>/img/logo.svg">
-        </div>
-        <div class="px-1">
-        <img class="wh-brandname" src="<?php echo $base; ?>/img/brandname.svg">
-        </div>
-      </div>
+      <?php include ('./parts/nav_brand.php'); ?>
     </div>
 
     <div class="area-toggle px-2 d-md-none">

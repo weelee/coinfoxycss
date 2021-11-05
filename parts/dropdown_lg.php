@@ -12,7 +12,7 @@
       <img class="wh-caret-dropdown" src="<?php echo $base; ?>/img/caret_dropdown.svg">
     </div>
   </div>
-  <select class="form-control opacity-0 position-relative z-1 cursor-pointer<?php if ($cdata['classname_select']) { echo " " . $cdata['classname_select']; } ?>">
+  <select id="<?php echo (isset ($cdata['id'])) ? $cdata['id'] : ""; ?>" class="form-control opacity-0 position-relative z-1 cursor-pointer<?php if ($cdata['classname_select']) { echo " " . $cdata['classname_select']; } ?>">
     <?php 
       foreach ($cdata['options'] as $option):
     ?>
