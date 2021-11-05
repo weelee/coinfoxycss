@@ -2,7 +2,7 @@
 <html>
   <head>
 <?php 
-$title = "Buy - CoinFoxy"; 
+$title = "Buy Amount - CoinFoxy"; 
 include ('./parts/head.php'); 
 ?>
   </head>

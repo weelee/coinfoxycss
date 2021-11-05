@@ -6,6 +6,12 @@
   width: auto;
 }
 
+.w-sm-auto {
+  @media (min-width:#{map-get($grid-breakpoints, 'sm')}) {
+    width: auto;
+  }
+}
+
 .h-100 {
   height: 100%;
 }
@@ -28,6 +34,12 @@
 
   @media (min-width:#{map-get($grid-breakpoints, 'lg')}) {
     width: calc((#{map-get($grid-breakpoints, 'lg')} - (#{$spacer} * 2)) / 2);
+  }
+}
+
+.w-container-xs {
+  @media (min-width:#{map-get($grid-breakpoints, 'xs')}) {
+    width: calc((#{map-get($grid-breakpoints, 'xs')} - (#{$spacer} * 2)));
   }
 }
 

@@ -194,6 +194,12 @@ a {
   }
 }
 
+.form-control {
+  &:disabled {
+    background-color: $colour-bg-input;
+  }
+}
+
 .border-box {
   border-color: $colour-border-box !important;
 }
@@ -221,6 +227,10 @@ a {
   &.active {
     background-color: $colour-active !important;
   }
+}
+
+.bg-colour-active {
+  background-color: $colour-bg-active !important;
 }
 
 .bg-hover-active {
@@ -297,4 +307,8 @@ a {
   path, polygon, rect, circle, ellipse {
     fill: $colour-primary;
   }
+}
+
+.modal {
+  background-color: rgba(0,0,0,.7);
 }

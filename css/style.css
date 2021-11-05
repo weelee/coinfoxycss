@@ -27,22 +27,22 @@ h6,
 .font-weight-medium {
   font-weight: 500; }
 
-h1, .h1 {
+h1, .h1, .size-h1 {
   font-size: 2.25rem !important; }
   @media (min-width: 768px) {
-    h1, .h1 {
+    h1, .h1, .size-h1 {
       font-size: 3rem !important; } }
   @media (min-width: 1200px) {
-    h1, .h1 {
+    h1, .h1, .size-h1 {
       font-size: 4rem !important; } }
 
-h2, .h2 {
+h2, .h2, .size-h2 {
   font-size: 2.25rem !important; }
 
-h3, .h3 {
+h3, .h3, .size-h3 {
   font-size: 1.75rem !important; }
 
-h4, .h4 {
+h4, .h4, .size-h4 {
   font-size: 1.5rem !important; }
 
 h5, .h5, .size-h5 {
@@ -233,6 +233,9 @@ a {
     background-image: linear-gradient(115.01deg, #18DD96 5.94%, #0FA3A3 63.14%, #23CACA 110%);
     border-color: #15bd80; }
 
+.form-control:disabled {
+  background-color: rgba(136, 136, 136, 0.05); }
+
 .border-box {
   border-color: #EFEFEF !important; }
 
@@ -249,6 +252,9 @@ a {
 
 .bg-active .active, .bg-active.active {
   background-color: #C6FFEB !important; }
+
+.bg-colour-active {
+  background-color: #F2FFFA !important; }
 
 .bg-hover-active:hover, .bg-hover-active:focus, .bg-hover-active:active {
   background-color: #F2FFFA !important; }
@@ -284,6 +290,9 @@ a {
 
 .fill-primary path, .fill-primary polygon, .fill-primary rect, .fill-primary circle, .fill-primary ellipse {
   fill: #18DD96; }
+
+.modal {
+  background-color: rgba(0, 0, 0, 0.7); }
 
 .position-static {
   position: static !important; }
@@ -2583,6 +2592,10 @@ a {
 .w-auto {
   width: auto; }
 
+@media (min-width: 768px) {
+  .w-sm-auto {
+    width: auto; } }
+
 .h-100 {
   height: 100%; }
 
@@ -2600,6 +2613,10 @@ a {
 @media (min-width: 1200px) {
   .w-container-half {
     width: calc((1200px - (1rem * 2)) / 2); } }
+
+@media (min-width: 0) {
+  .w-container-xs {
+    width: calc((0 - (1rem * 2))); } }
 
 @media (min-width: 992px) {
   .w-container-sm {
@@ -3120,3 +3137,30 @@ a {
 
 .flex-basis-0 {
   flex-basis: 0; }
+
+@media (min-width: 768px) {
+  .order-sm-1 {
+    order: 1; } }
+
+.modal.in {
+  display: flex !important;
+  align-items: center; }
+
+.modal .modal-content {
+  display: flex;
+  flex-direction: column; }
+
+.modal .modal-header,
+.modal .modal-footer {
+  flex-shrink: 0; }
+
+.modal .modal-body {
+  max-height: 80vh;
+  overflow: auto;
+  /* WK */
+  -ms-overflow-style: none;
+  /* MS */
+  scrollbar-width: none;
+  /* FF */ }
+  .modal .modal-body::-webkit-scrollbar {
+    display: none; }

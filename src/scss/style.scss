@@ -158,3 +158,37 @@
 .flex-basis-0 {
   flex-basis: 0;
 }
+
+.order-sm-1 {
+  @media (min-width:#{map-get($grid-breakpoints, 'sm')}) {
+    order: 1;
+  }  
+}
+
+.modal {
+  &.in {
+    display: flex !important;
+    align-items: center;
+  }
+
+  .modal-content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .modal-header,
+  .modal-footer {
+    flex-shrink: 0;
+  }
+  
+  .modal-body {
+    max-height: 80vh;
+    overflow: auto;
+    &::-webkit-scrollbar {
+      display: none;
+    } /* WK */
+  
+    -ms-overflow-style: none; /* MS */
+    scrollbar-width: none; /* FF */
+  }
+}
