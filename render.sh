@@ -13,6 +13,7 @@ php dashboard.php > dashboard.html
 php accountsecurity.php > accountsecurity.html
 php trades.php > trades.html
 php adverts.php > adverts.html
+php buy_01.php > buy_01.html
 
 cp *.html ./dump/.
 cp -R css js img ./dump
