@@ -34,6 +34,7 @@ include ('./parts/step.php');
 
     <p class="text-secondary size-input text-center text-md-left">Payment Process Timer</p>
 
+    <!-- transaction timer: -->
     <div class="mx-auto w-container-xs my-4">
       <div class="border bg-colour-active p-4 rounded text-center px-3">
         <div class="d-inline-flex align-items-center mx-n3">
@@ -46,6 +47,7 @@ include ('./parts/step.php');
         </div>
       </div>
     </div>
+    <!-- /transaction timer -->
 
     <div class="my-4 pb-4 border-bottom">
       <form method="post" action="">
@@ -62,15 +64,18 @@ include ('./parts/step.php');
           </div>
         </div>
 
-        <div class="d-sm-flex flex-wrap mx-n3 align-items-start mb-4">
+        <!-- CTA: -->
+        <div class="d-sm-flex flex-wrap mx-n3 mx-sm-0 align-items-start mb-4">
           <div class="px-3 mb-4 mb-sm-0 flex-basis-sm-050 text-center text-sm-left order-sm-1">
             <button type="button" class="btn btn-primary btn-lg px-4 rounded-pill w-100 w-sm-auto" onclick="show_modal_confirm ()">I have paid seller</button>
           </div>
   
           <div class="px-3 mb-4 mb-sm-0 flex-basis-sm-050 text-center text-sm-right">
-            <a href="" class="btn btn-outline-primary px-4 btn-lg rounded-pill w-100 w-sm-auto">Cancel trade</a>
+            <a href="" class="btn btn-outline-primary px-4 btn-lg rounded-pill w-100 w-sm-auto">Cancel Trade</a>
           </div>
         </div>
+        <!-- /CTA -->
+
       </form>
 
     </div>
