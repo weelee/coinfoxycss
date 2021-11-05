@@ -285,6 +285,9 @@ a {
 .fill-white path, .fill-white polygon, .fill-white rect, .fill-white circle, .fill-white ellipse {
   fill: #fff; }
 
+.fill-muted path, .fill-muted polygon, .fill-muted rect, .fill-muted circle, .fill-muted ellipse {
+  fill: #979797; }
+
 .fill-hover-white:hover path, .fill-hover-white:hover polygon, .fill-hover-white:hover rect, .fill-hover-white:hover circle, .fill-hover-white:hover ellipse {
   fill: #fff; }
 
@@ -2614,9 +2617,9 @@ a {
   .w-container-half {
     width: calc((1200px - (1rem * 2)) / 2); } }
 
-@media (min-width: 0) {
-  .w-container-xs {
-    width: calc((0 - (1rem * 2))); } }
+@media (min-width: 576px) {
+  .w-container-xm {
+    width: calc((576px - (1rem * 2))); } }
 
 @media (min-width: 992px) {
   .w-container-sm {

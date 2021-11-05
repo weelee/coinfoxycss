@@ -294,6 +294,12 @@ a {
   }
 }
 
+.fill-muted {
+  path, polygon, rect, circle, ellipse {
+    fill: $colour-muted;
+  }
+}
+
 .fill-hover-white {
   &:hover {
     path, polygon, rect, circle, ellipse {

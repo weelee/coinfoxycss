@@ -37,9 +37,9 @@
   }
 }
 
-.w-container-xs {
-  @media (min-width:#{map-get($grid-breakpoints, 'xs')}) {
-    width: calc((#{map-get($grid-breakpoints, 'xs')} - (#{$spacer} * 2)));
+.w-container-xm {
+  @media (min-width:#{map-get($grid-breakpoints, 'xm')}) {
+    width: calc((#{map-get($grid-breakpoints, 'xm')} - (#{$spacer} * 2)));
   }
 }
 

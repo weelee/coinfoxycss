@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html>
+  <head>
+<title>Complete - CoinFoxy</title>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png">
+<link rel="manifest" href="./site.webmanifest">
+<link rel="mask-icon" href="./safari-pinned-tab.svg" color="#5bbad5">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="theme-color" content="#ffffff">
+<link href="./css/bootstrap.css" rel="stylesheet">
+<link rel="stylesheet" href="./css/style.css">
+<script src="./js/chart.js"></script>
+<script src="./js/togglecss.js"></script>
+  </head>
+  <body>
+
+    <!-- area:top nav bar -->
+    <div class="position-fixed w-100 xy-0 z-1 bg-white">
+      <!--------- navbar: --------->
+<div class="container">
+  <div class="d-grid align-items-center grid-navbar py-2 py-sm-3 py-md-4 mx-n2">
+    
+    <div class="area-brand px-2">
+      <div class="d-flex align-items-center mx-n1">
+        <div class="px-1">
+          <img class="wh-logo" src="./img/logo.svg">
+        </div>
+        <div class="px-1">
+        <img class="wh-brandname" src="./img/brandname.svg">
+        </div>
+      </div>
+    </div>
+
+    <div class="area-toggle px-2 d-md-none">
+      <button data-toggle="classname" data-target="#navmenu" data-classname="open" class="border-0 p-0 bg-transparent">
+        <svg class="wh-toggle bars" id="bars" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 64 64">
+          <defs>
+            <linearGradient id="linear-gradient" x1="22.97" y1="45.78" x2="44.3" y2="13.24"
+              gradientTransform="matrix(1, 0, 0, -1, 0, 64)" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#18dd96" />
+              <stop offset="0.55" stop-color="#0fa3a3" />
+              <stop offset="1" stop-color="#23caca" />
+            </linearGradient>
+            <linearGradient id="linear-gradient-2" x1="22.97" y1="27.77" x2="44.3" y2="-4.76" xlink:href="#linear-gradient" />
+            <linearGradient id="linear-gradient-3" x1="22.97" y1="63.78" x2="44.3" y2="31.24" xlink:href="#linear-gradient" />
+          </defs>
+          <path class="bar mid" id="mid" d="M12,27H52a5,5,0,0,1,5,5h0a5,5,0,0,1-5,5H12a5,5,0,0,1-5-5H7A5,5,0,0,1,12,27Z" style="fill:url(#linear-gradient)" />
+          <path class="bar bottom" id="bottom" d="M12,45H52a5,5,0,0,1,5,5h0a5,5,0,0,1-5,5H12a5,5,0,0,1-5-5H7A5,5,0,0,1,12,45Z" style="fill:url(#linear-gradient-2)" />
+          <path class="bar top" id="top" d="M12,9H52a5,5,0,0,1,5,5h0a5,5,0,0,1-5,5H12a5,5,0,0,1-5-5H7A5,5,0,0,1,12,9Z" style="fill:url(#linear-gradient-3)" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="area-menu mx-n1 position-relative">
+      <div id="navmenu" class="toggle-md-open position-absolute w-100 xy-0 mt-2 mt-sm-3 mt-md-0 position-md-relative px-3 px-md-2 bg-white shadow shadow-md-none">
+        <div class="d-md-flex align-items-center mx-n3 mx-md-n2 py-4 py-md-0">
+
+          <div class="px-4 px-md-2">
+            <div class="d-md-flex align-items-center justify-content-between mx-n3 mx-md-n4">
+              <div class="px-3 px-md-4 my-2 my-md-0">
+                <a href="">Buy & Sell Crypto</a>
+              </div>
+              <div class="px-3 px-md-4 my-2 my-md-0">
+                <a href="">Market</a>
+              </div>
+              <div class="px-3 px-md-4 my-2 my-md-0">
+                <a href="">Trade</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex-grow-1">&nbsp;</div>
+
+          <div class="px-4 px-md-2">
+            <div class="d-md-flex align-items-center justify-content-between mx-n3 mx-md-n4">
+              <div class="px-3 px-md-4 my-2 my-md-0">
+                <a href="login.html">login</a>
+              </div>
+              <div class="px-3 px-md-4 my-2 my-md-0">
+                <a class="btn btn-theme rounded-pill px-4" href="signup.html">Sign Up</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+<!--------- /navbar --------->
+    </div>
+    <!-- /area:top nav bar -->
+
+    <!-- area:page content: -->
+    <div class="position-relative pt-menu z-0">
+
+      <!-- buy:complete: -->
+<div class="container mt-4 mb-5">
+  <div class="text-center my-4">
+    <!-- wizard steps: -->
+<div class="d-flex flex-wrap align-items-start mx-auto w-step">
+    <div class="flex-basis-0 flex-grow-1 px-1 px-sm-3">
+    <div class="h-step rounded-pill bg-primary mb-2"></div>
+    <div class="text-center size-xs text-primary">
+      <span>Buying Amount</span>
+    </div>
+  </div>
+    <div class="flex-basis-0 flex-grow-1 px-1 px-sm-3">
+    <div class="h-step rounded-pill bg-primary mb-2"></div>
+    <div class="text-center size-xs text-primary">
+      <span>Payment</span>
+    </div>
+  </div>
+    <div class="flex-basis-0 flex-grow-1 px-1 px-sm-3">
+    <div class="h-step rounded-pill bg-primary mb-2"></div>
+    <div class="text-center size-xs text-primary">
+      <span>Confirm Transaction</span>
+    </div>
+  </div>
+    <div class="flex-basis-0 flex-grow-1 px-1 px-sm-3">
+    <div class="h-step rounded-pill bg-primary mb-2"></div>
+    <div class="text-center size-xs text-primary">
+      <span>Completed</span>
+    </div>
+  </div>
+  </div>
+<!-- /wizard steps -->
+  </div>
+
+  <div class="my-5 text-center">
+    <h5 class="text-secondary font-weight-normal">Buying BTC from NaQiu168</h5>
+    <div class="size-dec">
+      <span class="text-muted">Last seen 6 minutes ago</span> <span class="text-muted">|</span> <span class="text-primary">999% Completed</span>
+    </div>
+  </div>
+
+  <!-- transaction summary: -->
+  <div class="w-container-sm mx-auto my-5">
+
+    <p class="text-secondary size-input text-center text-md-left mb-5">Transaction Completed</p>
+
+    <div class="my-4 pb-4 border-bottom">
+      
+      <div class="text-center my-5">
+        <div class="d-inline-block">
+          <img class="wh-emblem" src="./img/icon_complete.svg">
+          
+          <div class="my-4">
+            <span class="text-success">Trade Completed</span>
+            <br />
+            <span class="text-dark">You have received 0.009 BTC from NaqQu168</span>
+          </div>
+
+          <div class="my-4">
+            <label class="text-muted size-input font-weight-normal">Your new BTC balance:</label>
+            <div class="border border-input bg-input rounded bg-muted py-2 px-3 size-input text-primary">
+              <span>0.109 BTC</span>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+
+    </div>
+  </div>
+  <!-- /transaction summary -->
+
+  <!-- rate: -->
+  <div class="w-container-sm mx-auto my-5">
+
+    <p class="text-secondary size-input text-center text-md-left mb-5">Rate NaQiu168</p>
+
+    <div class="w-container-xm mx-auto my-4 pb-4">
+
+      <form action="" method="post">
+      
+        <!-- star rating: -->
+        <div class="d-flex justify-content-center mx-n2 mb-4">
+
+          <div class="px-2 fill-primary cursor-pointer">
+            <svg id="star" class="wh-img-profile" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 42 42"><path d="M21,2.46l4.6,14.16H40.5l-12,8.76,4.6,14.16L21,30.79,9,39.54l4.6-14.16-12-8.76H16.4Z" /></svg>
+          </div>
+
+          <div class="px-2 fill-primary cursor-pointer">
+            <svg id="star" class="wh-img-profile" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 42 42"><path d="M21,2.46l4.6,14.16H40.5l-12,8.76,4.6,14.16L21,30.79,9,39.54l4.6-14.16-12-8.76H16.4Z" /></svg>
+          </div>
+
+          <div class="px-2 fill-primary cursor-pointer">
+            <svg id="star" class="wh-img-profile" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 42 42"><path d="M21,2.46l4.6,14.16H40.5l-12,8.76,4.6,14.16L21,30.79,9,39.54l4.6-14.16-12-8.76H16.4Z" /></svg>
+          </div>
+
+          <div class="px-2 fill-primary cursor-pointer">
+            <svg id="star" class="wh-img-profile" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 42 42"><path d="M21,2.46l4.6,14.16H40.5l-12,8.76,4.6,14.16L21,30.79,9,39.54l4.6-14.16-12-8.76H16.4Z" /></svg>
+          </div>
+
+          <div class="px-2 fill-muted cursor-pointer">
+            <svg id="star" class="wh-img-profile" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 42 42"><path d="M21,2.46l4.6,14.16H40.5l-12,8.76,4.6,14.16L21,30.79,9,39.54l4.6-14.16-12-8.76H16.4Z" /></svg>
+          </div>
+
+        </div>
+        <!-- /star rating -->
+
+        <div class="d-flex justify-content-center mx-n3 mb-4 size-dec text-dark">
+          <div class="px-3 cursor-pointer">
+            <span>Good Seller</span>
+          </div>
+          <div class="px-3 cursor-pointer">
+            <span>Excellent</span>
+          </div>
+          <div class="px-3 cursor-pointer">
+            <span>Trusted</span>
+          </div>
+          <div class="px-3 cursor-pointer">
+            <span>Fast</span>
+          </div>
+        </div>
+
+        <div class="my-5">
+          <label for="user-comment" class="font-weight-normal size-input text-muted">Enter your feedback</label>
+          <textarea id="user-comment" class="form-control shadow-0" rows="7" placeholder="Type here"></textarea>
+        </div>
+
+        <div class="my-5 text-center">
+          <button type="submit" class="btn btn-lg btn-primary px-5 rounded-pill">Submit</button>
+        </div>
+
+      </form>
+
+    </div>
+  </div>
+  <!-- /rate -->
+
+</div>
+<!-- /buy:complete -->
+
+      <!--------- footer: --------->
+<div class="py-6 bg-light">
+  <div class="container">
+
+    <div class="d-grid grid-footer mx-n3">
+
+      <div class="px-3 px-md-4 mb-4 mb-md-0 area-corp">
+        <div class="d-inline-block text-center mb-3">
+          <img class="wh-logo" src="./img/logo.svg">
+          <br />
+          <img class="wh-brandname" src="./img/brandname.svg">
+        </div>
+        <p class="small text-muted mb-4">CoinFoxy provides the best and secure platform for you to trade your crypto.</p>
+        <p class="small text-muted mb-4"><a class="text-muted" href="mailto:contact@coinfoxy.com">contact@coinfoxy.com</a></p>
+        <p class="small mb-4">&copy; 2021 CoinFoxy</p>
+      </div>
+
+      <div class="px-3 px-md-4 mb-4 mb-md-0 area-about">
+        <p class="text-primary mb-4">
+          <b>About Us</b>
+        </p>
+        <p class="small">
+          <a class="text-muted" href="">CoinFoxy</a>
+        </p>
+        <p class="small">
+          <a class="text-muted" href="">Careers</a>
+        </p>
+        <p class="small">
+          <a class="text-muted" href="">Escrowed Trade</a>
+        </p>
+        <p class="small">
+          <a class="text-muted" href="">Press</a>
+        </p>
+        <p class="small">
+          <a class="text-muted" href="">Mission</a>
+        </p>
+        <p class="small">
+          <a class="text-muted" href="">CoinFoxy Payment Gateway</a>
+        </p>
+      </div>
+
+      <div class="px-3 px-md-4 mb-4 mb-md-0 area-help">
+        <p class="text-primary mb-4">
+          <b>Help Center</b>
+        </p>
+        <p class="small">
+          <a class="text-muted" href="">FAQ</a>
+        </p>
+        <p class="small">
+          <a class="text-muted" href="">System Status</a>
+        </p>
+        <p class="small">
+          <a class="text-muted" href="">API Reference</a>
+        </p>
+        <p class="small">
+          <a class="text-muted" href="">Security Bug Bounty</a>
+        </p>
+        <p class="small">
+          <a class="text-muted" href="">Feature Requests</a>
+        </p>
+        <p class="small">
+          <a class="text-muted" href="">Our outbound phone number is +61386588805</a>
+        </p>
+      </div>
+
+      <div class="px-3 px-md-4  mb-4 mb-md-0area-news">
+        <p class="text-primary mb-4">
+          <b>Subscribe to Our Newsletter</b>
+        </p>
+        <div class="mb-4 d-flex mx-n1">
+          <div class="px-1 flex-grow-1">
+            <input type="email" placeholder="Your email..." class="form-control h-100 bg-white border-primary shadow-0">
+          </div>
+          <div class="px-1 flex-shrink-0">
+            <button class="btn btn-sm btn-outline-primary fill-primary fill-hover-white">
+              <svg class="d-block wh-coin" id="send" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+                <path d="M18.33,2.46a1.69,1.69,0,0,0-1.11-.3L2.53,3.23A1.73,1.73,0,0,0,.91,5.08v0a1.71,1.71,0,0,0,.66,1.25L6.45,10.2l.88,6.14a1.77,1.77,0,0,0,2,1.49,1.69,1.69,0,0,0,.62-.21,1.87,1.87,0,0,0,.58-.54L18.8,4.9A1.76,1.76,0,0,0,18.33,2.46Zm-8.77,14a.59.59,0,0,1-.82.16h0a.68.68,0,0,1-.25-.41l-.86-6L17.75,4.35ZM7,9.18,2.3,5.44a.55.55,0,0,1-.2-.63.58.58,0,0,1,.52-.41L17.17,3.33Z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+<!--------- /footer --------->
+
+    </div>
+    <!-- /area:page content -->
+
+  </body>
+</html>
