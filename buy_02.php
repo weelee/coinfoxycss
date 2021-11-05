@@ -86,11 +86,11 @@ include ('./parts/head.php');
               <!-- CTA: -->
               <div class="d-sm-flex flex-wrap mx-n3 mx-sm-0 align-items-start justify-content-center mb-4">
                 <div class="px-3 mb-4 mb-sm-0 flex-basis-sm-033 text-center text-sm-left order-sm-1">
-                  <button type="button" class="btn btn-primary btn-lg px-4 btn-block rounded-pill w-100 w-sm-auto" onclick="show_modal_confirm ()">I have paid seller</button>
+                  <button type="button" class="btn btn-primary btn-lg px-4 btn-block rounded-pill" onclick="show_modal_confirm ()">I have paid seller</button>
                 </div>
         
                 <div class="px-3 mb-4 mb-sm-0 flex-basis-sm-033 text-center text-sm-right">
-                  <a href="" class="btn btn-outline-primary px-4 btn-lg btn-block rounded-pill w-100 w-sm-auto">Cancel Trade</a>
+                  <a href="" class="btn btn-outline-primary px-4 btn-lg btn-block rounded-pill">Cancel Trade</a>
                 </div>
               </div>
               <!-- /CTA -->
