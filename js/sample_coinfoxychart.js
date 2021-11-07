@@ -67,6 +67,14 @@
           x : {
             display: false,
           },
+          y: {
+            ticks: {
+              display: false,
+            },
+            grid: {
+              borderWidth: 0,
+            },
+          },
         },
         elements: {
           point:{
