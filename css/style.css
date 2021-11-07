@@ -2994,11 +2994,15 @@ a {
   .wh-chart.chart-lg {
     max-height: 15rem; }
   .wh-chart.chart-sm {
-    max-width: 13.75rem;
     max-height: 4.9rem; }
+    @media (min-width: 992px) {
+      .wh-chart.chart-sm {
+        max-width: 13.75rem; } }
   .wh-chart.chart-xs {
-    max-width: 5rem;
     max-height: 1.5rem; }
+    @media (min-width: 992px) {
+      .wh-chart.chart-xs {
+        max-width: 5rem; } }
 
 select.form-control.input-lg {
   padding-top: .5rem;

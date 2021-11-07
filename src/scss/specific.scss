@@ -458,12 +458,16 @@ $gradient-curr: linear-gradient(90deg, #18DD96 0%, rgba(24, 221, 150, 0) 100%);
   }
 
   &.chart-sm {
-    max-width: 13.75rem; 
+    @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
+      max-width: 13.75rem; 
+    }
     max-height: 4.9rem;
   }
 
   &.chart-xs {
-    max-width: 5rem; 
+    @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
+      max-width: 5rem; 
+    }
     max-height: 1.5rem;
   }
 }
