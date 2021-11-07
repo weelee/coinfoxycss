@@ -15,7 +15,10 @@ function item_trend ($data, $base) {
       <span><?php echo $data['value']; ?></span>
     </div>
     <div class="area-chart">
-      <div id="trend-chart-<?php echo $data['id']; ?>"></div>
+      <div class="wh-chart chart-xs">
+        <canvas id="trend-chart-<?php echo $data['id']; ?>"></canvas>
+      </div>
+      <script> exampleGenerateChartLine ('trend-chart-<?php echo $data['id']; ?>'); </script>
     </div>
     <div class="area-curr small">
       <span class="<?php echo $data['currclass']; ?>"><?php echo $data['curr']; ?></span>

@@ -137,11 +137,10 @@ include ('./parts/card_trans.php');
                       <!-- /chart head -->
 
                       <!-- chart: -->
-                      <div id="chart-transactions wh-chart">
-                        <div class="wh-chart chart-lg">
-                          <span class="text-inactive">(chart)</span>
-                        </div>
+                      <div class="wh-chart chart-lg">
+                        <canvas id="chart-transactions"></canvas>
                       </div>
+                      <script> exampleGenerateChartAreaLg ('chart-transactions'); </script>
                       <!-- /chart -->
 
                     </div>
@@ -157,11 +156,12 @@ include ('./parts/card_trans.php');
                   <div class="mt-3 px-2 flex-basis-sm-033">
                     <?php 
 $cdata = [
-'svg' => "btc.svg",
-'name' => "Bitcoin",
-'curr' => "987,654.32 MYR",
-'change' => "+1.23%",
-'caret' => "caret_up.svg",
+  'id' => "btc",
+  'svg' => "btc.svg",
+  'name' => "Bitcoin",
+  'curr' => "987,654.32 MYR",
+  'change' => "+1.23%",
+  'caret' => "caret_up.svg",
 ];
 include ('./parts/card_vol.php');
                     ?>
@@ -170,11 +170,15 @@ include ('./parts/card_vol.php');
                   <div class="mt-3 px-2 flex-basis-sm-033">
                     <?php 
 $cdata = [
-'svg' => "eth.svg",
-'name' => "Etherium",
-'curr' => "12,345.67 MYR",
-'change' => "-0.98%",
-'caret' => "caret_down.svg",
+  'id' => "eth",
+  'svg' => "eth.svg",
+  'name' => "Etherium",
+  'curr' => "12,345.67 MYR",
+  'change' => "-0.98%",
+  'caret' => "caret_down.svg",
+  'border' => "#FEC567",
+  'colour_start' => "rgba(254, 197, 103, .3)",
+  'colour_end' => "rgba(254, 197, 103, 0)",
 ];
 include ('./parts/card_vol.php');
                     ?>
@@ -183,11 +187,15 @@ include ('./parts/card_vol.php');
                   <div class="mt-3 px-2 flex-basis-sm-033">
                     <?php 
 $cdata = [
-'svg' => "usdt.svg",
-'name' => "Teather",
-'curr' => "999,999.99 MYR",
-'change' => "+9.99%",
-'caret' => "caret_up.svg",
+  'id' => "usdt",
+  'svg' => "usdt.svg",
+  'name' => "Teather",
+  'curr' => "999,999.99 MYR",
+  'change' => "+9.99%",
+  'caret' => "caret_up.svg",
+  'border' => "#2B7AFF",
+  'colour_start' => "rgba(43, 122, 255, .3)",
+  'colour_end' => "rgba(43, 122, 255, 0)",
 ];
 include ('./parts/card_vol.php');
                     ?>
@@ -196,10 +204,13 @@ include ('./parts/card_vol.php');
                   <div class="mt-3 px-2 flex-basis-sm-033">
                     <?php 
 $cdata = [
-'svg' => "ltc.svg",
-'name' => "Litecoin",
-'curr' => "99.99 MYR",
-'change' => "0.00%",
+  'svg' => "ltc.svg",
+  'name' => "Litecoin",
+  'curr' => "99.99 MYR",
+  'change' => "0.00%",
+  'border' => "#26A17B",
+  'colour_start' => "rgba(38, 161, 123, .3)",
+  'colour_end' => "rgba(38, 161, 123, 0)",
 ];
 include ('./parts/card_vol.php');
                     ?>

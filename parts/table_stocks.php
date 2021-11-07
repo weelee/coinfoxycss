@@ -46,7 +46,10 @@ function datarow ($data, $base) {
   </td>
   <td></td>
   <td>
-    <div id="chart-line-<?php echo $data['id']; ?>" class="wh-chart chart-xs"></div>
+    <div class="wh-chart chart-xs">
+      <canvas id="chart-line-<?php echo $data['id']; ?>" class=""></canvas>
+    </div>
+    <script> exampleGenerateChartLine ('chart-line-<?php echo $data['id']; ?>'); </script>
   </td>
   <td>
     <?php flex_btn (); ?>

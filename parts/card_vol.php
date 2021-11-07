@@ -25,8 +25,9 @@
 
   <div class="my-2">
     <div class="wh-chart chart-sm">
-      <span class="size-dec text-inactive">(chart)</span>
+      <canvas id="chart-vol-<?php echo $cdata['id']; ?>"></canvas>
     </div>
+    <script> exampleGenerateChartAreaSm ('chart-vol-<?php echo $cdata['id']; ?>', <?php if (isset ($cdata['border'])) { echo "'" . $cdata['border'] . "'"; } else { echo "undefined"; } ?>, <?php if (isset ($cdata['colour_start'])) { echo "'" . $cdata['colour_start'] . "'"; } else { echo "undefined"; } ?>, <?php if (isset ($cdata['colour_end'])) { echo "'" . $cdata['colour_end'] . "'"; } else { echo "undefined"; } ?> ); </script>
   </div>
 </div>
 <!-- /volume card -->

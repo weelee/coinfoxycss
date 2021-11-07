@@ -2988,14 +2988,17 @@ a {
 .w-step {
   max-width: 40rem; }
 
-.wh-chart.chart-lg {
-  min-height: 12.5rem; }
-
-.wh-chart.chart-sm {
-  min-height: 4.375rem; }
-
-.wh-chart.chart-xs {
-  min-height: 2rem; }
+.wh-chart {
+  width: 100%;
+  height: 100%; }
+  .wh-chart.chart-lg {
+    max-height: 15rem; }
+  .wh-chart.chart-sm {
+    max-width: 13.75rem;
+    max-height: 4.9rem; }
+  .wh-chart.chart-xs {
+    max-width: 5rem;
+    max-height: 1.5rem; }
 
 select.form-control.input-lg {
   padding-top: .5rem;
