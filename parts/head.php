@@ -12,4 +12,5 @@
 <link href="<?php echo $base; ?>/css/bootstrap.css" rel="stylesheet">
 <link rel="stylesheet" href="<?php echo $base; ?>/css/style.css">
 <script src="<?php echo $base; ?>/js/chart.js"></script>
+<script src="<?php echo $base; ?>/js/sample_coinfoxychart.js"></script>
 <script src="<?php echo $base; ?>/js/togglecss.js"></script>

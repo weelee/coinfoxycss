@@ -3001,6 +3001,23 @@ select.form-control.input-lg {
   padding-top: .5rem;
   padding-bottom: .5rem; }
 
+.has-hover-dropdown {
+  position: relative; }
+  .has-hover-dropdown .item-dropdown {
+    display: none;
+    position: relative;
+    margin-top: .25rem;
+    margin-bottom: .5rem; }
+    @media (min-width: 992px) {
+      .has-hover-dropdown .item-dropdown {
+        position: absolute;
+        top: 100%;
+        margin-top: 0;
+        left: 0;
+        min-width: 10rem; } }
+  .has-hover-dropdown:hover .item-dropdown {
+    display: block; }
+
 .bg-size-cover {
   background-size: cover; }
 

@@ -470,3 +470,30 @@ select.form-control.input-lg {
   padding-top: .5rem;
   padding-bottom: .5rem;
 }
+
+.has-hover-dropdown {
+
+  position: relative;
+
+  .item-dropdown {
+    display: none;
+    position: relative;
+    margin-top: .25rem;
+    margin-bottom: .5rem;
+    
+    @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
+      position: absolute;
+      top: 100%;
+      margin-top: 0;
+      left: 0;
+      min-width: 10rem;
+    }
+  }
+
+  &:hover {
+    .item-dropdown {
+      display: block;
+    }
+  }
+
+}
