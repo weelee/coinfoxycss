@@ -20,6 +20,12 @@ body {
   background-color: #fff !important;
 }
 
+.bg-md-white {
+  @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
+    background-color: #fff !important;
+  }
+}
+
 .bg-gradient-y-white {
   background-image: $gradient-y-white;
 }

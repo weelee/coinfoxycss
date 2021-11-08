@@ -3,6 +3,10 @@ $gradient-ethereum: linear-gradient(180deg, #2B7AFF -173.72%, rgba(43, 122, 255,
 $gradient-usdt: linear-gradient(180deg, #26A17B -73.25%, rgba(38, 161, 123, 0) 100%);
 $gradient-curr: linear-gradient(90deg, #18DD96 0%, rgba(24, 221, 150, 0) 100%);
 
+.wh-nav-menu {
+  max-height: 85vh;
+}
+
 .wh-logo {
   height: 2.5rem;
   width: auto;
@@ -489,6 +493,7 @@ select.form-control.input-lg {
     
     @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
       position: absolute;
+      z-index: 99999;
       top: 100%;
       margin-top: 0;
       left: 0;

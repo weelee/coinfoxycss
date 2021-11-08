@@ -1,0 +1,19 @@
+<!-- menu toggle button: -->
+<button data-toggle="classname" data-target="#navmenu" data-classname="open" class="border-0 p-0 bg-transparent">
+  <svg class="wh-toggle bars" id="bars" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 64 64">
+    <defs>
+      <linearGradient id="linear-gradient" x1="22.97" y1="45.78" x2="44.3" y2="13.24"
+        gradientTransform="matrix(1, 0, 0, -1, 0, 64)" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#18dd96" />
+        <stop offset="0.55" stop-color="#0fa3a3" />
+        <stop offset="1" stop-color="#23caca" />
+      </linearGradient>
+      <linearGradient id="linear-gradient-2" x1="22.97" y1="27.77" x2="44.3" y2="-4.76" xlink:href="#linear-gradient" />
+      <linearGradient id="linear-gradient-3" x1="22.97" y1="63.78" x2="44.3" y2="31.24" xlink:href="#linear-gradient" />
+    </defs>
+    <path class="bar mid" id="mid" d="M12,27H52a5,5,0,0,1,5,5h0a5,5,0,0,1-5,5H12a5,5,0,0,1-5-5H7A5,5,0,0,1,12,27Z" style="fill:url(#linear-gradient)" />
+    <path class="bar bottom" id="bottom" d="M12,45H52a5,5,0,0,1,5,5h0a5,5,0,0,1-5,5H12a5,5,0,0,1-5-5H7A5,5,0,0,1,12,45Z" style="fill:url(#linear-gradient-2)" />
+    <path class="bar top" id="top" d="M12,9H52a5,5,0,0,1,5,5h0a5,5,0,0,1-5,5H12a5,5,0,0,1-5-5H7A5,5,0,0,1,12,9Z" style="fill:url(#linear-gradient-3)" />
+  </svg>
+</button>
+<!-- /menu toggle button -->

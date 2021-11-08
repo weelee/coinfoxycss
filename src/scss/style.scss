@@ -80,6 +80,12 @@
   }
 }
 
+.md-shadow {
+  @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
+    box-shadow: 6px 7px 12px 5px rgba(0, 0, 0, 0.07);
+  }
+}
+
 .shadow-hover {
   &:hover {
     box-shadow: 3px 6px 9px 1px rgba(0, 0, 0, 0.08);

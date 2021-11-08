@@ -113,6 +113,10 @@ body {
 .bg-white {
   background-color: #fff !important; }
 
+@media (min-width: 992px) {
+  .bg-md-white {
+    background-color: #fff !important; } }
+
 .bg-gradient-y-white {
   background-image: linear-gradient(180deg, #fff 0%, #fff 85%, rgba(255, 255, 255, 0) 100%); }
 
@@ -2700,6 +2704,9 @@ a {
 .border-width-md {
   border-width: 3px; }
 
+.wh-nav-menu {
+  max-height: 85vh; }
+
 .wh-logo {
   height: 2.5rem;
   width: auto; }
@@ -3018,6 +3025,7 @@ select.form-control.input-lg {
     @media (min-width: 992px) {
       .has-hover-dropdown .item-dropdown {
         position: absolute;
+        z-index: 99999;
         top: 100%;
         margin-top: 0;
         left: 0;
@@ -3078,6 +3086,10 @@ select.form-control.input-lg {
 @media (min-width: 992px) {
   .shadow-md-none {
     box-shadow: none !important; } }
+
+@media (min-width: 992px) {
+  .md-shadow {
+    box-shadow: 6px 7px 12px 5px rgba(0, 0, 0, 0.07); } }
 
 .shadow-hover:hover {
   box-shadow: 3px 6px 9px 1px rgba(0, 0, 0, 0.08); }
