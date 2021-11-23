@@ -11,11 +11,11 @@
     </div>
 
     <div class="area-menu mx-n1 position-relative">
-      <div id="navmenu" class="toggle-md-open wh-nav-menu overflow-auto scrollbar-0 position-absolute w-100 xy-0 mt-2 mt-sm-3 mt-md-0 position-md-relative px-3 px-md-2 bg-white shadow shadow-md-none">
+      <div id="navmenu" class="toggle-md-open wh-nav-menu overflow-auto overflow-md-visible scrollbar-0 position-absolute w-100 xy-0 mt-2 mt-sm-3 mt-md-0 position-md-relative px-3 px-md-2 bg-white shadow shadow-md-none">
         <div class="d-md-flex align-items-center mx-n3 mx-md-n2 py-4 py-md-0">
 
           <div class="px-4 px-md-2">
-            <?php include ('./parts/nav_menu_group_trade.php'); ?>
+            <?php include ('./parts/nav_menu_group_trade_loggedin.php'); ?>
           </div>
 
           <div class="flex-grow-1">&nbsp;</div>

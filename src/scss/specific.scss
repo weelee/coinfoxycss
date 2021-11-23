@@ -497,7 +497,19 @@ select.form-control.input-lg {
       top: 100%;
       margin-top: 0;
       left: 0;
-      min-width: 10rem;
+      max-height: calc(100vh - 5rem);
+      overflow: auto;
+
+      &:not([class*="w-item-dropdown-"]) {
+        min-width: 15rem;
+      }
+    }
+
+    &.dropdown-md-right {
+      @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
+        left: auto;
+        right: 0;
+      }
     }
   }
 
@@ -507,4 +519,10 @@ select.form-control.input-lg {
     }
   }
 
+}
+
+.w-item-dropdown-lg {
+  @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
+    min-width: 22.5rem;
+  }
 }

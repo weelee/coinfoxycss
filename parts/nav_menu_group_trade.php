@@ -6,7 +6,7 @@
     <!--a href="/some-url">Buy & Sell Crypto</a-->
     <span class="text-primary cursor-pointer">Buy & Sell Crypto</span>
 
-    <div class="item-dropdown py-2 bg-md-white border-md rounded md-shadow">
+    <div class="item-dropdown wh-item-dropdown py-2 bg-md-white border-md rounded md-shadow">
       <div class="px-3 py-2">
         <a href="">Buy Crypto</a>
       </div>

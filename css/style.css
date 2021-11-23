@@ -3029,9 +3029,20 @@ select.form-control.input-lg {
         top: 100%;
         margin-top: 0;
         left: 0;
-        min-width: 10rem; } }
+        max-height: calc(100vh - 5rem);
+        overflow: auto; }
+        .has-hover-dropdown .item-dropdown:not([class*="w-item-dropdown-"]) {
+          min-width: 15rem; } }
+    @media (min-width: 992px) {
+      .has-hover-dropdown .item-dropdown.dropdown-md-right {
+        left: auto;
+        right: 0; } }
   .has-hover-dropdown:hover .item-dropdown {
     display: block; }
+
+@media (min-width: 992px) {
+  .w-item-dropdown-lg {
+    min-width: 22.5rem; } }
 
 .bg-size-cover {
   background-size: cover; }
