@@ -2,7 +2,7 @@
 <html>
   <head>
 <?php 
-$title = "Dashboard - CoinFoxy"; 
+$title = "Referral - CoinFoxy"; 
 include ('./parts/head.php'); 
 ?>
   </head>
