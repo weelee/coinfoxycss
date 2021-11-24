@@ -32,6 +32,10 @@ h1, .h1, .size-h1 {
   }
 }
 
+.size-h1-sm {
+  font-size: $size-h1-sm !important;
+}
+
 h2, .h2, .size-h2 { 
   font-size: $size-h2 !important; 
 }

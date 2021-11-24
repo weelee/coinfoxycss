@@ -36,6 +36,9 @@ h1, .h1, .size-h1 {
     h1, .h1, .size-h1 {
       font-size: 4rem !important; } }
 
+.size-h1-sm {
+  font-size: 3rem !important; }
+
 h2, .h2, .size-h2 {
   font-size: 2.25rem !important; }
 
@@ -110,12 +113,18 @@ strong {
 body {
   color: #000; }
 
+.bg-lighttheme {
+  background-color: #EAFFF8 !important; }
+
 .bg-white {
   background-color: #fff !important; }
 
 @media (min-width: 992px) {
   .bg-md-white {
     background-color: #fff !important; } }
+
+.bg-muted {
+  background-color: #f7f7f7 !important; }
 
 .bg-gradient-y-white {
   background-image: linear-gradient(180deg, #fff 0%, #fff 85%, rgba(255, 255, 255, 0) 100%); }
@@ -2642,6 +2651,11 @@ a {
     flex-basis: 50%;
     max-width: 50%; } }
 
+@media (min-width: 992px) {
+  .flex-basis-md-050 {
+    flex-basis: 50%;
+    max-width: 50%; } }
+
 .flex-basis-040 {
   flex-basis: 40%;
   max-width: 40%; }
@@ -2649,6 +2663,21 @@ a {
 .flex-basis-025 {
   flex-basis: 25%;
   max-width: 25%; }
+
+@media (min-width: 992px) {
+  .flex-basis-md-060 {
+    flex-basis: 60%;
+    max-width: 60%; } }
+
+@media (min-width: 1200px) {
+  .flex-basis-lg-040 {
+    flex-basis: 40%;
+    max-width: 40%; } }
+
+@media (min-width: 1200px) {
+  .flex-basis-lg-060 {
+    flex-basis: 60%;
+    max-width: 60%; } }
 
 @media (min-width: 992px) {
   .flex-basis-md-040 {
@@ -2803,6 +2832,9 @@ a {
 .w-item-trend {
   width: 14.5rem; }
 
+.w-form {
+  max-width: 26.25rem; }
+
 .grid-trend {
   grid-template-columns: 50% 10% 40%;
   grid-template-rows: auto;
@@ -2874,6 +2906,10 @@ a {
 .wh-emblem {
   width: 4rem;
   height: 4rem; }
+
+.wh-emblem-lg {
+  width: 6.25rem;
+  height: 6.25rem; }
 
 .wh-icon-btn {
   width: 2rem;
@@ -3104,6 +3140,10 @@ select.form-control.input-lg {
 
 .shadow-hover:hover {
   box-shadow: 3px 6px 9px 1px rgba(0, 0, 0, 0.08); }
+
+.outline-0,
+.outline-none {
+  outline: none !important; }
 
 .xy-0 {
   top: 0;

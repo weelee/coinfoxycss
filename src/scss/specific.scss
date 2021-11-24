@@ -148,6 +148,10 @@ $gradient-curr: linear-gradient(90deg, #18DD96 0%, rgba(24, 221, 150, 0) 100%);
   width: 14.5rem;
 }
 
+.w-form {
+  max-width: 26.25rem;
+}
+
 .grid-trend {
   grid-template-columns: 50% 10% 40%;
   grid-template-rows: auto;
@@ -257,6 +261,11 @@ $gradient-curr: linear-gradient(90deg, #18DD96 0%, rgba(24, 221, 150, 0) 100%);
 .wh-emblem {
   width: 4rem;
   height: 4rem;
+}
+
+.wh-emblem-lg {
+  width: 6.25rem;
+  height: 6.25rem;
 }
 
 .wh-icon-btn {

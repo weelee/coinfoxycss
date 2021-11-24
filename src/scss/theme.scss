@@ -16,6 +16,10 @@ body {
   color: #000;
 }
 
+.bg-lighttheme {
+  background-color: $colour-bg-lightgreen !important;
+}
+
 .bg-white {
   background-color: #fff !important;
 }
@@ -24,6 +28,10 @@ body {
   @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
     background-color: #fff !important;
   }
+}
+
+.bg-muted {
+  background-color: lighten($colour-muted, 37.5%) !important;
 }
 
 .bg-gradient-y-white {

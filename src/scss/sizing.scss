@@ -61,6 +61,13 @@
   }
 }
 
+.flex-basis-md-050 {
+  @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
+    flex-basis: 50%;
+    max-width: 50%;
+  }
+}
+
 .flex-basis-040 {
   flex-basis: 40%;
   max-width: 40%;
@@ -69,6 +76,27 @@
 .flex-basis-025 {
   flex-basis: 25%;
   max-width: 25%;
+}
+
+.flex-basis-md-060 {
+  @media (min-width:#{map-get($grid-breakpoints, 'md')}) {
+    flex-basis: 60%;
+    max-width: 60%;
+  }
+}
+
+.flex-basis-lg-040 {
+  @media (min-width:#{map-get($grid-breakpoints, 'lg')}) {
+    flex-basis: 40%;
+    max-width: 40%;
+  }
+}
+
+.flex-basis-lg-060 {
+  @media (min-width:#{map-get($grid-breakpoints, 'lg')}) {
+    flex-basis: 60%;
+    max-width: 60%;
+  }
 }
 
 .flex-basis-md-040 {
