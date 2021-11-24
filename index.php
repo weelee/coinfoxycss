@@ -9,7 +9,7 @@ include ('./parts/head.php');
   <body>
 
     <!-- area:top nav bar -->
-    <div class="position-fixed w-100 xy-0 z-1 bg-white">
+    <div class="position-fixed w-100 xy-0 z-1 bg-white shadow">
       <?php include ('parts/navbar.php'); ?>
     </div>
     <!-- /area:top nav bar -->
