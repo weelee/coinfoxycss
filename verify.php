@@ -67,10 +67,10 @@ include ('./parts/head.php');
             <div class="px-md-3 px-lg-4">
               <form>
 
-                <p class="size-sm text-dark">1<sup>st</sup> Document</p>
-
                 <div class="row">
                   <div class="col-xs-12 col-lg-10 col-lg-offset-1">
+
+                    <p class="size-sm text-dark">1<sup>st</sup> Document</p>
 
                     <!-- fieldset: -->
                     <div class="mb-3">
@@ -111,16 +111,18 @@ include ('./parts/dropdown_white.php');
                   </div>
                 </div>
 
+                <!-- horizontal rule: -->
                 <div class="row">
                   <div class="col-xs-12 col-lg-10 col-lg-offset-1">
                     <hr class="my-4" />
                   </div>
                 </div>
-
-                <p class="size-sm text-dark">2<sup>nd</sup> Document</p>
+                <!-- /horizontal rule -->
 
                 <div class="row">
                   <div class="col-xs-12 col-lg-10 col-lg-offset-1">
+
+                    <p class="size-sm text-dark">2<sup>nd</sup> Document</p>
 
                     <!-- fieldset: -->
                     <div class="mb-3">
