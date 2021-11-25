@@ -98,22 +98,27 @@ include ('./parts/head.php');
           <h2 class="text-secondary text-center my-5">Invite Your Friends and Earn 40% Cashback in Rewards</h2>
 
           <div class="bg-lighttheme rounded p-4 p-sm-5">
-            <p class="font-weight-medium">My referral progress</p>
+            <p class="font-weight-medium mb-4">My referral progress</p>
 
-            <form class="d-sm-flex my-4 px-lg-4">
-              <div class="flex-basis-sm-050 mb-4 mb-sm-0 px-sm-3 px-md-4">
-                <label for="refer-total" class="text-muted font-weight-normal mb-2">Total Invitees</label>
-                <input id="refer-total" type="text" class="form-control input-lg shadow-0 h-auto bg-muted" value="3215" disabled>
-              </div>
-
-              <div class="flex-basis-sm-050 mb-4 mb-sm-0 px-sm-3 px-md-4">
-                <label for="refer-code" class="text-muted font-weight-normal mb-2">Referral Code</label>
-                <?php $field = array (
-                  'value' => 123915891,
-                  'id' => "refer-code",
-                  'bg' => "white",
-                  'icon' => $base . '/img/icon_copy.svg',
-                ); include ('./parts/input-group-flex.php'); ?>
+            <form>
+              <div class="row">
+                <div class="col-xs-12 col-lg-10 col-lg-offset-1">
+                  <div class="row">
+                    <div class="col-xs-12 col-sm-6 px-md-4 mb-4 mb-sm-0">
+                      <label for="refer-total" class="text-muted font-weight-normal mb-2">Total Invitees</label>
+                      <input id="refer-total" type="text" class="form-control input-lg shadow-0 h-auto bg-muted" value="3215" disabled>
+                    </div>
+                    <div class="col-xs-12 col-sm-6 px-md-4 mb-4 mb-sm-0">
+                      <label for="refer-code" class="text-muted font-weight-normal mb-2">Referral Code</label>
+                      <?php $field = array (
+                        'value' => 123915891,
+                        'id' => "refer-code",
+                        'bg' => "white",
+                        'icon' => $base . '/img/icon_copy.svg',
+                      ); include ('./parts/input-group-flex.php'); ?>
+                    </div>
+                  </div>
+                </div>
               </div>
             </form>
           </div>
