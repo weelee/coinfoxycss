@@ -102,6 +102,7 @@ include ('./parts/dropdown_white.php');
                           <?php $field = array (
                             'id' => "doc-file-1",
                             'filename' => "wd_my_passport_ultra.jpg",
+                            'inputclass' => "input-lg",
                           ); include ('./parts/input_file.php') ?>
                         </div>
                       </div>
@@ -154,6 +155,7 @@ include ('./parts/dropdown_white.php');
                           <?php $field = array (
                             'id' => "doc-file-2",
                             'filename' => "nric_front.jpg",
+                            'inputclass' => "input-lg",
                           ); include ('./parts/input_file.php') ?>
                         </div>
                       </div>
@@ -166,6 +168,7 @@ include ('./parts/dropdown_white.php');
                           <?php $field = array (
                             'id' => "doc-file-3",
                             'filename' => "nric_back.jpg",
+                            'inputclass' => "input-lg",
                           ); include ('./parts/input_file.php') ?>
                         </div>
                       </div>

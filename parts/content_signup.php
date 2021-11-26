@@ -25,11 +25,11 @@
             <form method="post" action="">
 
               <div class="mb-4">
-                <input type="text" class="form-control input-lg shadow-0 size-h6 h-auto bg-hover-active" placeholder="Username">
+                <input type="text" class="form-control input-lg shadow-0 size-h6 bg-hover-active" placeholder="Username">
               </div>
 
               <div class="mb-4">
-                <input type="email" class="form-control input-lg shadow-0 size-h6 h-auto bg-hover-active" placeholder="Email">
+                <input type="email" class="form-control input-lg shadow-0 size-h6 bg-hover-active" placeholder="Email">
               </div>
 
               <div class="mb-4">
@@ -52,17 +52,17 @@ include ('./parts/dropdown_lg.php');
                     ?>
                   </div>
                   <div class="px-1 flex-grow-1">
-                    <input type="number" class="form-control spinner-none input-lg shadow-0 size-h6 h-auto bg-hover-active" placeholder="Phone Number">
+                    <input type="number" class="form-control spinner-none input-lg shadow-0 size-h6 bg-hover-active" placeholder="Phone Number">
                   </div>
                 </div>
               </div>
 
               <div class="mb-4">
-                <input type="password" class="form-control input-lg shadow-0 size-h6 h-auto bg-hover-active" placeholder="Password">
+                <input type="password" class="form-control input-lg shadow-0 size-h6 bg-hover-active" placeholder="Password">
               </div>
 
               <div class="mb-4">
-                <input type="password" class="form-control input-lg shadow-0 size-h6 h-auto bg-hover-active" placeholder="Confirm Password">
+                <input type="password" class="form-control input-lg shadow-0 size-h6 bg-hover-active" placeholder="Confirm Password">
               </div>
 
               <div class="mb-4">

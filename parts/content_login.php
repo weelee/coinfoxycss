@@ -25,11 +25,11 @@
             <form method="post" action="dashboard.<?php echo (strlen ($base) > 0 ? "html" : "php"); ?>">
 
               <div class="mb-4">
-                <input type="text" class="form-control input-lg shadow-0 size-h6 h-auto bg-hover-active" placeholder="Username">
+                <input type="text" class="form-control input-lg shadow-0 size-h6 bg-hover-active" placeholder="Username">
               </div>
 
               <div class="mb-4">
-                <input type="password" class="form-control input-lg shadow-0 size-h6 h-auto bg-hover-active" placeholder="Password">
+                <input type="password" class="form-control input-lg shadow-0 size-h6 bg-hover-active" placeholder="Password">
               </div>
 
               <div class="my-4 text-center text-md-right">

@@ -106,7 +106,7 @@ include ('./parts/head.php');
                   <div class="row">
                     <div class="col-xs-12 col-sm-6 px-md-4 mb-4 mb-sm-0">
                       <label for="refer-total" class="text-muted font-weight-normal mb-2">Total Invitees</label>
-                      <input id="refer-total" type="text" class="form-control input-lg shadow-0 h-auto bg-muted" value="3215" disabled>
+                      <input id="refer-total" type="text" class="form-control input-lg shadow-0 bg-muted" value="3215" disabled>
                     </div>
                     <div class="col-xs-12 col-sm-6 px-md-4 mb-4 mb-sm-0">
                       <label for="refer-code" class="text-muted font-weight-normal mb-2">Referral Code</label>

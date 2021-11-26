@@ -1,7 +1,7 @@
 
 <!-- custom dropdown compact size: -->
 <div class="position-relative d-inline-block">
-  <div class="position-absolute w-100 h-100 xy-0 z-0 border bg-input rounded d-flex align-items-center">
+  <div class="position-absolute w-100 h-100 xy-0 z-0 border border-input bg-input rounded d-flex align-items-center">
     <div class="px-1">
       <?php if ($cdata['svg']): ?><img class="wh-coin" src="<?php echo $base; ?>/img/<?php echo $cdata['svg']; ?>"><?php endif; ?>
     </div>

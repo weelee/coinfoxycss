@@ -38,6 +38,7 @@ $cdata = [
     "Trade",
   ],
   'classname_label' => "size-input",
+  'disabled' => true,
 ];
 include ('./parts/dropdown_form.php');
                 ?>

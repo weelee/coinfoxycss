@@ -485,9 +485,22 @@ $gradient-curr: linear-gradient(90deg, #18DD96 0%, rgba(24, 221, 150, 0) 100%);
   }
 }
 
-select.form-control.input-lg {
-  padding-top: .5rem;
-  padding-bottom: .5rem;
+select {
+  &.form-control {
+    &.input-lg {
+      padding-top: .5rem;
+      padding-bottom: .5rem;
+    }
+
+    /* safari hack */
+    min-width: 5.5rem;
+  }
+
+  &.opacity-0 {
+    &[disabled] {
+      opacity: 0;
+    }
+  }
 }
 
 .has-hover-dropdown {

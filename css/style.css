@@ -68,8 +68,7 @@ strong {
   font-weight: 700; }
 
 .form-control {
-  font-size: 0.9375rem;
-  height: auto; }
+  font-size: 0.9375rem; }
 
 .size-input {
   font-size: 0.9375rem; }
@@ -3047,9 +3046,15 @@ a {
       .wh-chart.chart-xs {
         max-width: 5rem; } }
 
-select.form-control.input-lg {
-  padding-top: .5rem;
-  padding-bottom: .5rem; }
+select.form-control {
+  /* safari hack */
+  min-width: 5.5rem; }
+  select.form-control.input-lg {
+    padding-top: .5rem;
+    padding-bottom: .5rem; }
+
+select.opacity-0[disabled] {
+  opacity: 0; }
 
 .has-hover-dropdown {
   position: relative; }
