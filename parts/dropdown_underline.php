@@ -2,7 +2,7 @@
 <!-- custom dropdown underline: -->
 <div class="position-relative d-inline-block<?php if (isset ($cdata['classname_label'])) echo " " . $cdata['classname_label']; ?>">
   <div class="position-absolute w-100 h-100 xy-0 z-0 input-border-bottom d-flex align-items-center">
-    <?php if ($cdata['svg']): ?>
+    <?php if (isset($cdata['svg'])): ?>
     <div class="px-2">
       <img class="wh-coin" src="<?php echo $base; ?>/img/<?php echo $cdata['svg']; ?>">
     </div>

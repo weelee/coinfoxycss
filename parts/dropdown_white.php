@@ -3,7 +3,7 @@
 <div class="position-relative d-block bg-white">
   <div class="item-hover-active position-absolute w-100 h-100 xy-0 z-0 border border-input rounded d-flex align-items-center">
     <div class="px-2">
-      <?php if ($cdata['svg']): ?><img class="wh-coin" src="<?php echo $base; ?>/img/<?php echo $cdata['svg']; ?>"><?php endif; ?>
+      <?php if (isset ($cdata['svg'])): ?><img class="wh-coin" src="<?php echo $base; ?>/img/<?php echo $cdata['svg']; ?>"><?php endif; ?>
     </div>
     <div class="flex-grow-1 size-input text-truncate text-dark">
       <span><!-- replace label with selected value --><?php echo $cdata['label']; ?></span>

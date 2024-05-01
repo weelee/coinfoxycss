@@ -41,7 +41,7 @@ function datarow ($data, $base) {
   <td></td>
   <td class="text-right">
     <span><?php echo $data['change']; ?></span>
-    <?php if ($data['caret']): ?><img class="wh-caret" src="<?php echo $base; ?>/img/<?php echo $data['caret']; ?>"><?php endif; ?>
+    <?php if (isset($data['caret'])): ?><img class="wh-caret" src="<?php echo $base; ?>/img/<?php echo $data['caret']; ?>"><?php endif; ?>
     <?php if (!isset ($data['caret'])): ?><span>&nbsp;&nbsp;</span><?php endif; ?>
   </td>
   <td></td>
